@@ -1,0 +1,39 @@
+{
+ "_hinweis": "Je Thema eine Google-News-Suche. Boersenmeldungen werden aussortiert.",
+ "max_alter_tage": 7,
+ "ausgaben": [
+  {
+   "datei": "news.json",
+   "hl": "da",
+   "gl": "DK",
+   "ceid": "DK:da",
+   "themen": [
+    {
+     "thema": "Danmark",
+     "suche": "(robot OR robotter OR datacenter OR \"kunstig intelligens\") Danmark"
+    },
+    {
+     "thema": "Robotter",
+     "suche": "\"humanoid robot\" OR \"humanoide robotter\" OR robothund OR robotter"
+    },
+    {
+     "thema": "Selvkørende",
+     "suche": "robotaxi OR \"selvkørende biler\" OR \"selvkørende bus\""
+    },
+    {
+     "thema": "Datacentre",
+     "suche": "datacenter megawatt OR datacenter AI"
+    },
+    {
+     "thema": "Handel",
+     "suche": "Nvidia Kina eksport OR \"AI-chips\""
+    },
+    {
+     "thema": "Pleje og hjem",
+     "suche": "robot plejehjem OR robotstøvsuger OR robotplæneklipper"
+    }
+   ]
+  }
+ ],
+ "max_pro_tag": 5
+}

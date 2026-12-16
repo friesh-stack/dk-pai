@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dk-pai.dk/sitemap.xml
