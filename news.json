@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T16:34:23.588282+00:00",
+ "aktualisiert": "2026-12-16T16:46:59.374354+00:00",
  "meldungen": [
   {
    "titel": "Droppet norsk produsent da de skulle kjøpe nye droner",
@@ -7,6 +7,14 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRmdkNHJsQW9yZVpXeWcyWWVsa2lOcW1jRVpURXdWcW9NeGxQWm14R0NZSlZ5S2xrd0E0b0RHWVBwWHY0cVlqM01tVDVIRnV3emQzNXhhNExJVEt1TU44eGNmQnVEaHE0WmIwQkRhZEUwbGFNOXhzSndPRjVNLUVxU2hOdmFaZVZmVmxvSUFieDJhdkNXbFV0ZkoxaEM4Q0pyOERZMS1GVzdVZUktVTgxN0FrQ3dQMmZoaWJWZkpn?oc=5",
    "datum": "2026-12-16T14:26:00+00:00",
    "thema": "Danmark"
+  },
+  {
+   "titel": "Teslas Robotaxi-tæller passerer 15 millioner estimerede autonome miles",
+   "quelle": "Tesla North",
+   "link": "https://teslanorth.com/2026/12/16/tesla-robotaxi-counter-15-million-estimated-miles/",
+   "datum": "2026-12-16T08:38:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Teslas Robotaxi-tæller har passeret 15 millioner estimerede autonome miles. Tallet var 15.001.642 onsdag morgen, op fra 14.616.250 dagen før. Ifølge Tesla viser tælleren et skøn over kørte miles i flådens nuværende tempo. Tallet er adskilt fra tallene i de offentliggjorte sikkerhedsresultater. Disse dækker cirka 3,1 millioner autonome miles fra 22. januar til 18. oktober."
   },
   {
    "titel": "Så stor er Microsofts danske datacenter-forretning: Omsætter for næsten en milliard kroner",
@@ -33,12 +41,28 @@
    "text": "Ifølge omtalen har TeraWulf leveret 168 MW AI-datacenterkapacitet på sit Lake Mariner-sted i New York. Den årlige leieindtægt er ifølge samme kilde steget til cirka 500 millioner dollar. Ændringen er en del af virksomhedens skift fra bitcoin-mining til AI og højtydende computing. Hele campus forventes at give cirka 700 millioner dollar i årlige leieindtægter."
   },
   {
+   "titel": "TeraWulf leverer 168 MW AI-datacenter i New York",
+   "quelle": "Crypto Briefing",
+   "link": "https://cryptobriefing.com/wulf-delivers-168mw-ai-datacenter-at-lake-mariner-boosts-revenue-to-500m/",
+   "datum": "2026-12-16T05:04:00+00:00",
+   "thema": "Datacentre",
+   "text": "TeraWulf (NASDAQ: WULF) oplyser, at selskabet har leveret 168 MW AI-datacenterkapacitet på sit sted Lake Mariner i New York. Ifølge virksomheden er den årlige leje-omsætning steget til cirka 500 millioner dollar. Selskabet skifter fra bitcoin-minedrift til AI og højtydende computing. Hele campussen forventes at kunne give cirka 700 millioner dollar i årlig leje. Lejeaftaler omfatter blandt andet Fluidstack og Anthropic."
+  },
+  {
    "titel": "Planlagte gaskraftværker til AI-datacentre i USA kan udlede store mængder drivhusgas",
    "quelle": "The Guardian",
    "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
    "datum": "2026-12-16T04:50:00+00:00",
    "thema": "Datacentre",
    "text": "Ifølge en analyse fra Environmental Integrity Project (EIP) planlægges mindst 130 gaskraftværker i USA for at dække energibehovet hos AI-datacentre. Ved fuld kapacitet kan de udlede 864 millioner tons drivhusgas om året, ifølge EIP mere end Canada eller Tyskland udledte i 2024. Analysen anslår også op til 209.000 tons luftforurenende stoffer årligt. Værkerne bygges specifikt til datacentrene."
+  },
+  {
+   "titel": "Nye gaskraftværker til amerikanske datacentre kan udlede lige så meget som Tyskland",
+   "quelle": "The Guardian",
+   "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+   "datum": "2026-12-16T04:50:00+00:00",
+   "thema": "Datacentre",
+   "text": "En ny analyse fra Environmental Integrity Project viser, at mindst 130 gaskraftværker planlægges i USA for at dække datacentres energibehov. Værkerne kan udlede 864 millioner tons drivhusgasser årligt, hvilket ifølge organisationen er mere end Canada eller Tyskland udledte i 2024. Anlæggene kan desuden udlede op til 209.000 tons luftforurenende stoffer hvert år. I april var antallet 74 nye gasværker."
   },
   {
    "titel": "På G20-topmødet i Miami afviser Trump globale regler om kunstig intelligens og åbner for samarbejde med Kina.",
@@ -62,7 +86,7 @@
    "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
    "datum": "2026-12-16T03:54:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "Nogle forældre kobler Aula sammen med AI-modeller for at få overblik over beskeder og ugeplaner. Tjenesten Aula-Assistent koster 39 kroner om måneden, og ifølge selskabet bag den frasorterer et filter følsomme oplysninger, selvom databeskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug siger, at et filter ville være bedre, hvis der var sikkerhed for, at det virkede."
+   "text": "Forældre kan købe en AI-assistent, der kobler beskeder fra Aula sammen med AI-modeller. Tjenesten koster 39 kroner om måneden. Ifølge selskabets tekniske dokumentation er databeskyttelsen ikke 100 procent sikker, selv med et filter, der frasorterer følsomme oplysninger. Professor Thomas Ploug siger, at et filter er fint, men at det ville være bedre med sikkerhed for, at det virker."
   },
   {
    "titel": "En hæsblæsende udvikling får nu alarmklokkerne til at ringe i ny, dansk trusselsvurdering",
@@ -116,7 +140,7 @@
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt ja til Tesla Assisted Driving, og danske Tesla-ejere har brugt systemet siden juni. Tesla siger, at softwaren er klar, og at udrulningen begynder, når EU-Kommissionen offentliggør godkendelsen, ventet i januar. Føreren har ansvaret. I Danmark koster systemet 750 kroner om måneden. Tesla påstår, at kørsel med assistenten er over tre gange sikrere end manuel kørsel."
+   "text": "EU-landene har stemt for at give Teslas delvist selvkørende system, Tesla Assisted Driving, en typegodkendelse, der gælder i hele EU. Tesla siger, at softwaren er klar, og at udrulningen begynder, når EU-Kommissionen har offentliggjort den formelle godkendelse, ventet i januar. Føreren har fortsat ansvaret. Fartmargenen er nu højst 10 procent over fartgrænsen."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",
@@ -257,8 +281,7 @@
    "quelle": "recordere",
    "link": "https://www.recordere.dk/2026/12/videotest-roborock-saros-20-neo-kommer-ind-hvor-andre-robotstovsugere-ma-give-op/",
    "datum": "2026-12-12T08:47:00+00:00",
-   "thema": "Pleje og hjem",
-   "text": "Roborock Saros 20 Neo har samme sugeevne og klatrechassis som topmodellen Saros 20, men et lidar-tårn, der kan sænkes ned i robotten. Det gør det muligt at komme ind under lave møbler, blandt andet køkkenskabe med lave sokler. Robotten er 7,98 centimeter høj, når tårnet er nede. I USA sælges modellen som Qrevo Edge 3 Pro."
+   "thema": "Pleje og hjem"
   },
   {
    "titel": "Zoox-medstifterens leveringsrobot Roobot skal bringe mad ud uden leveringsgebyr",
@@ -324,7 +347,8 @@
    "quelle": "Politiken",
    "link": "https://politiken.dk/internationalt/art11094877/Jensen-Huang-dumpede-ogs%C3%A5-sin-tredje-eksamen",
    "datum": "2026-12-10T22:14:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Nvidias direktør Jensen Huang vidnede sent torsdag foran et efterretningsudvalg. Flere politikere, der kom ud af høringen, fortalte, at de var rystede. Republikaneren Pat Fallon, medlem af Repræsentanternes Hus, beskrev dagen som en af de svære i sit job. Han nævnte, at han havde tilbragt nogle timer sammen med Huang. Artiklen omtaler høringen som et nyt afsnit i Nvidia-skandalen."
   },
   {
    "titel": "Vinduesrobot til 1.500 eller 4.000 kr.? Du skal stadig selv flytte den",
@@ -347,7 +371,7 @@
    "link": "https://www.computerworld.dk/live/37/dagens-it-nyheder-10-december-2026/?art=298083",
    "datum": "2026-12-10T07:28:00+00:00",
    "thema": "Handel",
-   "text": "Time har kåret Anthropic-direktør Dario Amodei til årets mest indflydelsesrige person. Bladet beskriver Amodei som en tilbageholdende forretningsmand. Ministeriet åbner 12 nye it-uddannelser, herunder cybersikkerhed, og forventer 150 nye studerende om året. Systematics omsætning er faldet med omkring 16,6 procent. Ifølge Reuters sigter den kinesiske AI-virksomhed DeepSeek efter en værdiansættelse på omkring 250 milliarder dollar ved børsnotering i Shanghai."
+   "text": "Det amerikanske blad Time har kåret Anthropics direktør Dario Amodei til årets person. Bladet beskriver den 43-årige Amodei som en tilbageholdende forretningsmand. Systematics omsætning er faldet med omkring 50 millioner euro, og overskuddet er mere end halveret. Ministeriet åbner 12 nye it-uddannelser. DeepSeek har mål om at ansøge om børsnotering i Shanghai senest i begyndelsen af februar 2027."
   },
   {
    "titel": "Time kårer topchef fra Anthropic som Årets Person 2026",
