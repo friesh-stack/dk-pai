@@ -1,6 +1,20 @@
 {
- "aktualisiert": "2026-12-17T11:37:59.375890+00:00",
+ "aktualisiert": "2026-12-17T15:56:05.832328+00:00",
  "meldungen": [
+  {
+   "titel": "Reuters: Senatet vil innkalle Nvidias styreleder til høring",
+   "quelle": "Radio Haugaland",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM3lGT2hwZmloVzA5TWlIZms5MHRScHVZbXd1MGEteGYyeUhNMnRaUm9UNWgzQmRYTFZOU2xBeUZ3XzZUb0NyODBqbXptNkYtTG9Ca0hSWFduYlRrSHNQX2dudlN4WGVjYmZkTk1NcHBtY2NVZG9RVWMyVmZ3emt4SkctNA?oc=5",
+   "datum": "2026-12-17T13:32:11+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Handelsministeren i Nvidia-grilling",
+   "quelle": "NRK",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RbWstRnA2SDVBb2d0UmVKdXZlNEVIZkNkX3MycFZ0cEdfcjlGM3RENzBKcVdnNEs3VnpTOF9OaTlhbXFHdHhDend4cDRZSDR6TTlVNjBYYVVuakJ0cTJFWHFJV3VZalg4WTg0dzBmV1FLUVpISVRHYks0OA?oc=5",
+   "datum": "2026-12-17T13:17:30+00:00",
+   "thema": "Handel"
+  },
   {
    "titel": "Syklist stoppet Teslas førerløse Cybercab på strandpromenaden i Miami",
    "quelle": "Martin Cid Magazine",
@@ -14,6 +28,30 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQVEJvY0hoMTJsdDloSUg2VDJialJkcUh5QzhJSEZjeDl1SFBHbkk0c0RLRWwtM3BEQl9JbXNhQUk5aDQtMGJOYWUtdklwSVg0Z1hfN1hGMWVCZ1hhdjFsdmNuQ0NoMHpGWnNpVFdyNlRwM1dHUWc?oc=5",
    "datum": "2026-12-17T07:50:03+00:00",
    "thema": "Selvkørende"
+  },
+  {
+   "titel": "Noget har forandret sig ret markant i FE's årlige trusselsvurdering: Her er de store it-trusler lige nu",
+   "quelle": "Computerworld",
+   "link": "https://www.computerworld.dk/art/298211/noget-har-forandret-sig-ret-markant-i-fes-aarlige-trusselsvurdering-her-er-de-store-it-trusler-lige-nu",
+   "datum": "2026-12-17T07:40:00+00:00",
+   "thema": "Danmark",
+   "text": "FE har udgivet sin årlige trusselsvurdering, som i år hedder De ydre trusler mod Kongeriget Danmark. AI og kvantecomputere har fået mere plads. FE beskriver AI som en aktuel cybertrussel, og tidshorisonten for kryptobrydende kvantecomputere er rykket flere år frem. Sårbarheder er steget kraftigt siden sommer. Regeringen vil bruge 822 millioner kroner over fire år på at styrke sikkerheden."
+  },
+  {
+   "titel": "Lutnick forsvarer eksportkontrollen med AI-chips, mens senatorer kræver håndhævelse",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/da/lutnick-defends-ai-chip-export-controls-as-senators-demand-enforcement/",
+   "datum": "2026-12-17T06:55:00+00:00",
+   "thema": "Handel",
+   "text": "Handelsminister Howard Lutnick forsvarede eksportkontrollen med AI-chips ved en senatshøring i december 2026. Fire senatorer krævede tilbagekaldelse af licenser, efter mistanke om omdirigering af Nvidia-chips. Lutnick sagde, at USA producerede cirka 2 procent af de avancerede chips, landet havde brug for i 2025. Bøderne for overtrædelser steg fra 16 millioner dollars i 2024 til 324 millioner dollars i 2025."
+  },
+  {
+   "titel": "Handelsminister Lutnick skal forklare sig i Senatet om Nvidia-chips til Kina",
+   "quelle": "Dagbladet",
+   "link": "https://www.dagbladet.no/nyheter/venter-tidenes-grilling-vil-kjore-pa/85565957",
+   "datum": "2026-12-17T06:12:00+00:00",
+   "thema": "Handel",
+   "text": "USA's handelsminister Howard Lutnick skal torsdag forklare sig under ed i Senatets bankkomité om smugling af avancerede Nvidia-chips til Kina. Lutnick forventer, at anklager mod Alice Huang og Kang Wei snart rejses. Selskabet Megaspeed, der holder til i Singapore og har været storkunde hos Nvidia, efterforskes og har nægtet anklagerne. Lutnick har afvist at have ignoreret tidligere advarsler."
   },
   {
    "titel": "(+) Tolletaten har ikke sett AI-brikker på vei fra Norge til Kina",
@@ -37,6 +75,14 @@
    "datum": "2026-12-17T03:12:00+00:00",
    "thema": "Selvkørende",
    "text": "Kort efter starten på en førerløs robotaxi-tjeneste i Florida kørte en Tesla Cybercab ind på en gangsti og cykelsti i Miami Beach. En cyklist stillede sig i vejen, og bilen stoppede. Politiet var alarmeret, og myndighederne bad Tesla spærre området i kortmaterialet. En Tesla-medarbejder måtte flytte bilen. Det var ikke klart, om passagerer var i bilen."
+  },
+  {
+   "titel": "Lutnick under kritik i høring om Nvidia og AI-chips",
+   "quelle": "The Guardian",
+   "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+   "datum": "2026-12-17T03:00:00+00:00",
+   "thema": "Datacentre",
+   "text": "Handelsminister Howard Lutnick blev under en høring i Senatets bankudvalg kritiseret for at have gavnet Nvidia. Han sagde, at han forventer, at den kinesiske topleder Alice Huang snart bliver anklaget. Senatorer spørger til, hvordan Kina fik adgang til avancerede AI-chips, og til hvornår datacentre i udlandet fik begrænsninger. Lutnick siger selv, at han ikke har noget at skjule."
   },
   {
    "titel": "Tim Scotts spørgsmål til Lutnick vil fokusere på omdirigering af Nvidias AI-chips",
@@ -71,6 +117,13 @@
    "text": "Eksamensformerne i gymnasiet ændres, fordi kunstig intelligens gør det svært at vurdere elevernes egne evner. Mundtlige oplæg bliver kortere, og den faglige samtale fylder mere. Fra skoleåret 2027/2028 må AI bruges som hjælpemiddel ved større skriftlige opgaver, dog ikke til selve opgaveteksten. Undervisningsminister Magnus Heunicke (S) mener, at eleverne skal lære at tænke selv."
   },
   {
+   "titel": "Teslas populæreste biler får dumpekarakter i Tyskland – ligesom i Danmark",
+   "quelle": "Berlingske",
+   "link": "https://www.berlingske.dk/virksomheder/teslas-populaereste-biler-faar-dumpekarakter-i-tyskland--ligesom-i-danmark",
+   "datum": "2026-12-17T01:34:00+00:00",
+   "thema": "Danmark"
+  },
+  {
    "titel": "Tesla-robotaxi kørte ind på strandpromenade i Miami",
    "quelle": "Kronen Zeitung",
    "link": "https://www.krone.at/4417204",
@@ -91,7 +144,7 @@
    "link": "https://www.unite.ai/da/louisiana-public-service-commission-approves-meta-data-center-power-plan/",
    "datum": "2026-12-16T17:11:00+00:00",
    "thema": "Datacentre",
-   "text": "Louisianas Public Service Commission har godkendt den forsyningsinfrastruktur, der skal forsyne Metas datacenter i Richland Parish med strøm. Kommissionen godkendte også syv produktionsenheder og tre batterier, som ifølge Entergy Louisiana skal levere cirka 5.300 megawatt ny kapacitet. Entergy forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars. Meta har forpligtet sig til minimumsbetalinger i 20 år."
+   "text": "Louisianas Public Service Commission har godkendt strømforsyning til Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier, som forventes at levere cirka 5.300 megawatt ny kapacitet. Entergy Louisiana forventer en årlig gevinst på omkring 100 dollars for privatkunderne. Metas aftale indeholder minimumsbetalinger i 20 år. Lodsejere har gjort indsigelse mod en planlagt transmissionsledning."
   },
   {
    "titel": "Calcore rejser 31 millioner euro til europæiske AI-datacentre",
@@ -178,7 +231,14 @@
    "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
    "datum": "2026-12-16T03:54:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "Forældre kobler i stigende grad Aula sammen med AI-modeller for at få overblik over beskeder. Aula-Assistent koster 39 kroner om måneden og har ifølge tjenesten 80 aktive brugere. Et filter skal frasortere følsomme oplysninger, men dokumentationen siger, at databeskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug siger, at et filter kun er bedre, hvis det med sikkerhed virker."
+   "text": "Produktet Aula-Assistent koster 39 kroner om måneden og kobler forældres AI-tjenester til Aula. Den får adgang til barnets kalender, opgaver, opslag og ugeplaner. Et filter skal frasortere følsomme oplysninger som diagnoser og billeder, men selskabets dokumentation siger, at databeskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug mener, at et filter kun hjælper, hvis det virker."
+  },
+  {
+   "titel": "En hæsblæsende udvikling får nu alarmklokkerne til at ringe i ny, dansk trusselsvurdering",
+   "quelle": "Politiken",
+   "link": "https://politiken.dk/danmark/art11088874/En-h%C3%A6sbl%C3%A6sende-udvikling-f%C3%A5r-nu-alarmklokkerne-til-at-ringe-i-ny-dansk-trusselsvurdering",
+   "datum": "2026-12-16T03:00:00+00:00",
+   "thema": "Danmark"
   },
   {
    "titel": "Anthropic søger verifikationsingeniør til egen AI-chip",
@@ -227,20 +287,12 @@
    "thema": "Danmark"
   },
   {
-   "titel": "Andreas Steno slår alarm: Spår kæmpe AI-konkurs snart",
-   "quelle": "Ekstra Bladet",
-   "link": "https://ekstrabladet.dk/penge/andreas-steno-slaar-alarm-spaar-kaempe-ai-konkurs-snart/11385240",
-   "datum": "2026-12-15T08:48:00+00:00",
-   "thema": "Danmark",
-   "text": "Investor og makrostrateg Andreas Steno Larsen mener, at flere AI-selskaber balancerer på kanten, og han spår en stor AI-konkurs i 2027, muligvis i første kvartal. Han fokuserer på firmaer, der bygger datacentre og udlejer computerkraft. Nscale har sat byggeriet af et datacenter i West Virginia på pause, fordi finansieringen endnu mangler. Steno mener, at udviklingen kan blive bedre end ventet."
-  },
-  {
    "titel": "Sejr for Tesla: EU godkender Teslas delvist selvkørende biler",
    "quelle": "hvilkenbil",
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt for at give Tesla Assisted Driving en typegodkendelse, der gælder i hele EU. EU-Kommissionen forventes at udstede den formelle godkendelse i januar. Tesla siger, at softwaren er klar og at udrulningen starter efter offentliggørelsen. Systemet kan følge en rute, dreje og skifte vognbane, mens føreren stadig har ansvaret. Tesla har desuden begrænset fartmarginen til 10 procent."
+   "text": "EU-landene har stemt for at godkende Tesla Assisted Driving i hele unionen. EU-Kommissionen forventes at udstede den formelle godkendelse i januar. Hastighedsmargenen er nu begrænset til 10 procent over fartgrænsen. I Danmark koster abonnementet 750 kr. om måneden. Ifølge Tesla, som Tryg henviser til, er systemet over tre gange sikrere end manuel kørsel."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",
@@ -354,6 +406,13 @@
    "thema": "Pleje og hjem"
   },
   {
+   "titel": "VIDEOTEST: Roborock Saros 20 gør rent under lave møbler og kravler over høje dørtrin",
+   "quelle": "recordere",
+   "link": "https://www.recordere.dk/2026/12/videotest-roborock-saros-20-neo-kommer-ind-hvor-andre-robotstovsugere-ma-give-op/",
+   "datum": "2026-12-13T05:00:00+00:00",
+   "thema": "Pleje og hjem"
+  },
+  {
    "titel": "LG Displays Real Face gir humanoide roboter programvarestyrte ansiktsuttrykk",
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQTNkaWVsaWduS1VjaUtPcTk2LUgwZUxpZHE1cE5sbGNMQ0o4SmNhYkpNa1l2Wk40eFRuRTZGNTNQLXd2eEFKLXpYY0lCa24yNDRRUVMyd1BuWWtjLTQzUlNIeUM4d3JhNGdKcmhMQmxfalNPRTg2Rk9LVEFndm5ub25Ya1JIRFYzWW03cy1mc0U5ankzbWhJ?oc=5",
@@ -375,13 +434,6 @@
    "datum": "2026-12-12T16:00:00+00:00",
    "thema": "Pleje og hjem",
    "text": "Artiklen omtaler robotplæneklippere under 3.000 kr. Bosch Visimow 18V-100 er angivet til op til 100 m² og leveres i en pakke med batteri og oplader. Bosch Visimow 18V-200 er til op til 200 m², men Solo-udgaven er uden batteri og lader. MOVA ViAX 300 bruger kamera, og ifølge producenten kræves ingen afgrænsningsledning. Sunseeker V3 er angivet til 600 m²."
-  },
-  {
-   "titel": "VIDEOTEST: Roborock Saros 20 Neo kommer ind, hvor andre robotstøvsugere må give op",
-   "quelle": "recordere",
-   "link": "https://www.recordere.dk/2026/12/videotest-roborock-saros-20-neo-kommer-ind-hvor-andre-robotstovsugere-ma-give-op/",
-   "datum": "2026-12-12T08:47:00+00:00",
-   "thema": "Pleje og hjem"
   },
   {
    "titel": "Zoox-medstifterens leveringsrobot Roobot skal bringe mad ud uden leveringsgebyr",
