@@ -1,20 +1,57 @@
 {
- "aktualisiert": "2026-12-16T16:46:59.374354+00:00",
+ "aktualisiert": "2026-12-17T10:29:52.104196+00:00",
  "meldungen": [
+  {
+   "titel": "Tesla tar neste steg mot full selvkjøring",
+   "quelle": "ITavisen",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQVEJvY0hoMTJsdDloSUg2VDJialJkcUh5QzhJSEZjeDl1SFBHbkk0c0RLRWwtM3BEQl9JbXNhQUk5aDQtMGJOYWUtdklwSVg0Z1hfN1hGMWVCZ1hhdjFsdmNuQ0NoMHpGWnNpVFdyNlRwM1dHUWc?oc=5",
+   "datum": "2026-12-17T07:50:03+00:00",
+   "thema": "Selvkørende"
+  },
+  {
+   "titel": "(+) Tolletaten har ikke sett AI-brikker på vei fra Norge til Kina",
+   "quelle": "SHIFTER",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc3J2VkpES2VFMTNzUVpQdEFGWW0zVVYxcDNOWlU0SGVudW1oQjQ3OHdDNDFfY2h4MzdKN1NVaGk1T0lQOGtYb3lCUm92cUlTcnQ1clZfMWZGS09kdkxwUjAxTGNyQjBrUW0xUVpvUWtONDFkN2RjTjNxam1HUkE5M040cnFYa0VsT0t2YVktRU1hWTdJZ2xuQ1BNNU8xWGdU?oc=5",
+   "datum": "2026-12-17T05:01:00+00:00",
+   "thema": "Danmark"
+  },
+  {
+   "titel": "Nye ai-regler ændrer prøverne og undervisningen i gymnasiet",
+   "quelle": "Politiken",
+   "link": "https://politiken.dk/danmark/uddannelse/art11103440/Nye-ai-regler-%C3%A6ndrer-pr%C3%B8verne-og-undervisningen-i-gymnasiet",
+   "datum": "2026-12-17T02:25:00+00:00",
+   "thema": "Danmark",
+   "text": "Eksamensformerne i gymnasiet ændres, fordi kunstig intelligens gør det svært at vurdere elevernes egne evner. Mundtlige oplæg bliver kortere, og faglig samtale fylder mere. Fra skoleåret 2027/2028 må AI bruges ved større skriftlige opgaver, dog ikke til opgaveteksten. En evaluering fra Syddansk Universitet viser, at 37 procent blandt over 10.000 elever har svært ved at komme i gang uden AI."
+  },
+  {
+   "titel": "Tesla-robotaxi kørte ind på strandpromenade i Miami",
+   "quelle": "Kronen Zeitung",
+   "link": "https://www.krone.at/4417204",
+   "datum": "2026-12-17T01:23:00+00:00",
+   "thema": "Selvkørende",
+   "text": "En Tesla-robotaxi kørte i Miami ind på en strandpromenade for fodgængere og cyklister. Politiet sagde, at det kunne have endt tragisk, men ingen blev såret. En cyklist blokerede bilen, indtil den stoppede. Politiet bad Tesla spærre promenaden på kortet. Politibiler fulgte bilen, og en Tesla-medarbejder overtog styringen. Ifølge Tesla kan redningsfolk styre bilen, og den kan styres på afstand."
+  },
+  {
+   "titel": "Nvidia-skandalen kan koste Trump-vennen jobben: – Tar ofte feil – aldri i tvil",
+   "quelle": "Dagens Næringsliv | DN",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUkJZTS1kRXkwTDJ0RV91dFN4cFd3UWZUSnV5M3R0aVhUT1NlRjhNUnlQdGEyZzhKUXhaREJ3ZFptUU5nZFMtZGNObjlzd2JJdU9lZ3J2UDg5dXpIQmZOQTdOSk9vSW5PcHI0ZEhSRFpOel85SFJMZGg4Q2tQQlBRYnhjckd6TTlKOW13SXh2UFhoUk9veTU0Z1FDR2ZDUmp6ZTNSSVR4b1dLaDdwU21IYlQ4Y3MxMmV6VGx4bzBrNmdIWEhzM2Y0RVBsc2ZiOXJRWXc4UERoVVNIX0hZX04xMw?oc=5",
+   "datum": "2026-12-16T18:09:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Louisianas Public Service Commission godkender Metas strømplan for datacenter",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/da/louisiana-public-service-commission-approves-meta-data-center-power-plan/",
+   "datum": "2026-12-16T17:11:00+00:00",
+   "thema": "Datacentre",
+   "text": "Louisianas Public Service Commission har godkendt den strømforsyningsinfrastruktur, der skal støtte Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier, som forventes at give cirka 5.300 megawatt ny kapacitet. Entergy Louisiana forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars. Meta vil desuden bidrage med 3 mio. dollars om året til hjælp til elregninger."
+  },
   {
    "titel": "Droppet norsk produsent da de skulle kjøpe nye droner",
    "quelle": "Dagsavisen",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRmdkNHJsQW9yZVpXeWcyWWVsa2lOcW1jRVpURXdWcW9NeGxQWm14R0NZSlZ5S2xrd0E0b0RHWVBwWHY0cVlqM01tVDVIRnV3emQzNXhhNExJVEt1TU44eGNmQnVEaHE0WmIwQkRhZEUwbGFNOXhzSndPRjVNLUVxU2hOdmFaZVZmVmxvSUFieDJhdkNXbFV0ZkoxaEM4Q0pyOERZMS1GVzdVZUktVTgxN0FrQ3dQMmZoaWJWZkpn?oc=5",
    "datum": "2026-12-16T14:26:00+00:00",
    "thema": "Danmark"
-  },
-  {
-   "titel": "Teslas Robotaxi-tæller passerer 15 millioner estimerede autonome miles",
-   "quelle": "Tesla North",
-   "link": "https://teslanorth.com/2026/12/16/tesla-robotaxi-counter-15-million-estimated-miles/",
-   "datum": "2026-12-16T08:38:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Teslas Robotaxi-tæller har passeret 15 millioner estimerede autonome miles. Tallet var 15.001.642 onsdag morgen, op fra 14.616.250 dagen før. Ifølge Tesla viser tælleren et skøn over kørte miles i flådens nuværende tempo. Tallet er adskilt fra tallene i de offentliggjorte sikkerhedsresultater. Disse dækker cirka 3,1 millioner autonome miles fra 22. januar til 18. oktober."
   },
   {
    "titel": "Så stor er Microsofts danske datacenter-forretning: Omsætter for næsten en milliard kroner",
@@ -39,14 +76,6 @@
    "datum": "2026-12-16T05:04:00+00:00",
    "thema": "Datacentre",
    "text": "Ifølge omtalen har TeraWulf leveret 168 MW AI-datacenterkapacitet på sit Lake Mariner-sted i New York. Den årlige leieindtægt er ifølge samme kilde steget til cirka 500 millioner dollar. Ændringen er en del af virksomhedens skift fra bitcoin-mining til AI og højtydende computing. Hele campus forventes at give cirka 700 millioner dollar i årlige leieindtægter."
-  },
-  {
-   "titel": "TeraWulf leverer 168 MW AI-datacenter i New York",
-   "quelle": "Crypto Briefing",
-   "link": "https://cryptobriefing.com/wulf-delivers-168mw-ai-datacenter-at-lake-mariner-boosts-revenue-to-500m/",
-   "datum": "2026-12-16T05:04:00+00:00",
-   "thema": "Datacentre",
-   "text": "TeraWulf (NASDAQ: WULF) oplyser, at selskabet har leveret 168 MW AI-datacenterkapacitet på sit sted Lake Mariner i New York. Ifølge virksomheden er den årlige leje-omsætning steget til cirka 500 millioner dollar. Selskabet skifter fra bitcoin-minedrift til AI og højtydende computing. Hele campussen forventes at kunne give cirka 700 millioner dollar i årlig leje. Lejeaftaler omfatter blandt andet Fluidstack og Anthropic."
   },
   {
    "titel": "Planlagte gaskraftværker til AI-datacentre i USA kan udlede store mængder drivhusgas",
@@ -86,14 +115,7 @@
    "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
    "datum": "2026-12-16T03:54:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "Forældre kan købe en AI-assistent, der kobler beskeder fra Aula sammen med AI-modeller. Tjenesten koster 39 kroner om måneden. Ifølge selskabets tekniske dokumentation er databeskyttelsen ikke 100 procent sikker, selv med et filter, der frasorterer følsomme oplysninger. Professor Thomas Ploug siger, at et filter er fint, men at det ville være bedre med sikkerhed for, at det virker."
-  },
-  {
-   "titel": "En hæsblæsende udvikling får nu alarmklokkerne til at ringe i ny, dansk trusselsvurdering",
-   "quelle": "Politiken",
-   "link": "https://politiken.dk/danmark/art11088874/En-h%C3%A6sbl%C3%A6sende-udvikling-f%C3%A5r-nu-alarmklokkerne-til-at-ringe-i-ny-dansk-trusselsvurdering",
-   "datum": "2026-12-16T03:00:00+00:00",
-   "thema": "Danmark"
+   "text": "Forældre kan købe en AI-assistent, der kobler Aula sammen med eksterne AI-tjenester som ChatGPT og Claude. Ifølge tjenesten koster den 39 kroner om måneden. Selskabet siger, at et filter frasorterer følsomme oplysninger, men skriver, at databeskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug fra Aalborg Universitet siger, at det kun ville være bedre med sikkerhed for, at filteret virker."
   },
   {
    "titel": "Anthropic søger verifikationsingeniør til egen AI-chip",
@@ -102,6 +124,13 @@
    "datum": "2026-12-16T01:58:00+00:00",
    "thema": "Datacentre",
    "text": "Anthropic har sagt lidt om den specialbyggede chip. Et nyt jobopslag for verifikationsingeniør i chipdesign tyder på, at arbejdet er i gang. Stillingen betaler 405.000 til 485.000 dollar om året. Opslaget beskriver et team, der samarbejder med eksterne chippartnere. Ifølge The Information har Anthropic været i samtaler med Samsung, uden at nogen af parterne har bekræftet en aftale."
+  },
+  {
+   "titel": "Uvitende Nora Mørk om dronevarsel: – Urovekkende",
+   "quelle": "Nettavisen",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSDNvcE1ETGFnT3NHTGQ5U3lFc25scG1XSUw4RUVEX1NEY01rSEJhREFkdkItb21sekM0VFl6MFpqd0dVa0djeGRjUmJ4NzE2NjVqY1VpVTVDMDN4ajJSczRRTURlLUVXcF93WWl4elFsNkdDQktWTjR4YnU0bE1lTmFTYzVvQlBrM3MwdmdZOFFiRkJa?oc=5",
+   "datum": "2026-12-15T21:21:25+00:00",
+   "thema": "Danmark"
   },
   {
    "titel": "Hvem er AI-fabrikken egentlig bygget til?",
@@ -135,12 +164,20 @@
    "thema": "Danmark"
   },
   {
+   "titel": "Andreas Steno slår alarm: Spår kæmpe AI-konkurs snart",
+   "quelle": "Ekstra Bladet",
+   "link": "https://ekstrabladet.dk/penge/andreas-steno-slaar-alarm-spaar-kaempe-ai-konkurs-snart/11385240",
+   "datum": "2026-12-15T08:48:00+00:00",
+   "thema": "Danmark",
+   "text": "Investor Andreas Steno Larsen spår en stor AI-konkurs i 2027 og mener, at flere selskaber balancerer på kanten. Nscale har sat byggeriet af et datacenter i West Virginia på pause, fordi finansieringen mangler. Nscale forventer selv at få finansieringen på plads i første kvartal 2027. Steno mener dog, at store teknologiselskaber kan samle stumperne op."
+  },
+  {
    "titel": "Sejr for Tesla: EU godkender Teslas delvist selvkørende biler",
    "quelle": "hvilkenbil",
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt for at give Teslas delvist selvkørende system, Tesla Assisted Driving, en typegodkendelse, der gælder i hele EU. Tesla siger, at softwaren er klar, og at udrulningen begynder, når EU-Kommissionen har offentliggjort den formelle godkendelse, ventet i januar. Føreren har fortsat ansvaret. Fartmargenen er nu højst 10 procent over fartgrænsen."
+   "text": "EU-landene har stemt for at give Tesla Assisted Driving en godkendelse, der gælder i hele EU. Formel godkendelse ventes i januar. Ifølge Tesla er softwaren klar. Danske Tesla-ejere har kunnet bruge systemet siden juni, og det koster 750 kr. om måneden. Tesla oplyser, at systemet ifølge over 200 millioner kørte kilometer er over tre gange sikrere end manuel kørsel."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",
@@ -158,16 +195,16 @@
    "thema": "Danmark"
   },
   {
-   "titel": "Hverdagsanalysen: »Ja, vi har noget ai inde over«",
+   "titel": "Jeg blev så irriteret, at jeg sendte firmaet en mail. Svaret gjorde mig nærmest rasende",
    "quelle": "Politiken",
-   "link": "https://politiken.dk/danmark/art10969072/%C2%BBJa-vi-har-noget-ai-inde-over%C2%AB",
+   "link": "https://politiken.dk/danmark/art10969072/Jeg-blev-s%C3%A5-irriteret-at-jeg-sendte-firmaet-en-mail.-Svaret-gjorde-mig-n%C3%A6rmest-rasende",
    "datum": "2026-12-15T04:58:00+00:00",
    "thema": "Robotter"
   },
   {
-   "titel": "Jeg blev så irriteret, at jeg sendte firmaet en mail. Svaret gjorde mig nærmest rasende",
+   "titel": "Hverdagsanalysen: »Ja, vi har noget ai inde over«",
    "quelle": "Politiken",
-   "link": "https://politiken.dk/danmark/art10969072/Jeg-blev-s%C3%A5-irriteret-at-jeg-sendte-firmaet-en-mail.-Svaret-gjorde-mig-n%C3%A6rmest-rasende",
+   "link": "https://politiken.dk/danmark/art10969072/%C2%BBJa-vi-har-noget-ai-inde-over%C2%AB",
    "datum": "2026-12-15T04:58:00+00:00",
    "thema": "Robotter"
   },
@@ -304,7 +341,8 @@
    "quelle": "TV 2/Fyn",
    "link": "https://www.tv2fyn.dk/odense/hc-andersen-og-robotter-bringer-odense-til-sydkorea-64f83",
    "datum": "2026-12-11T12:42:00+00:00",
-   "thema": "Robotter"
+   "thema": "Robotter",
+   "text": "En ny særudstilling om H.C. Andersens eventyr åbnede 11. november på RAIM-museum i Seoul i Sydkorea. Robotarme fortæller historierne gennem skyggespil og papirklip. Udstillingen er et samarbejde mellem Odense Kommune, Teknologisk Institut og H.C. Andersens Hus. Odenses borgmester, Peter Rahbæk Juel (S), deltog i åbningen. Han håber, at udstillingen kan lokke turister og folk fra robotbranchen til Fyn."
   },
   {
    "titel": "AI-frykt har gjort meglerfavoritt billig",
@@ -312,6 +350,13 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb1ZjSjFfNWFTbGZkeG5qeHpLNEdNSERraTZ5Skh0aFFtSExqd0k1X05vdkMtVlUwbzFDVm5Xa0VuQzl2cW5ZZkY1RmZwUnN6SEh4SUZyeE9uaXJlN0NrV3Ntam5LVmN5QnBLVFZnNVEwZEZ4eGxiVW1Sa3Z4WDNHcTFpSEhlQW81ZUpMaVRpZ3A5LVdsZXgwRXlTdnZ6UQ?oc=5",
    "datum": "2026-12-11T11:19:16+00:00",
    "thema": "Danmark"
+  },
+  {
+   "titel": "iShowSpeed ​​er forbløffet over den kinesiske roboten.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xUUhwOUxDeDZ3WGtIMVhTOTkxWWk3ckE5b2NBRHZmSXFZWEhOSjEtR1RQZ0dZTDZONVRJQkhjdjhPanpkS1FDcERybzU0S0dDVldIV0hlLV9vZ000VzlRWXBuckpGUGFpeEhTM09nbDRnbk5Y?oc=5",
+   "datum": "2026-12-11T08:00:00+00:00",
+   "thema": "Robotter"
   },
   {
    "titel": "Spar på dyre AI-tokens med din egen pc",
@@ -336,6 +381,13 @@
    "thema": "Selvkørende"
   },
   {
+   "titel": "Musik-forbund kritiserer DR: Hvorfor er AI ikke forbudt til Melodi Grand Prix?",
+   "quelle": "DR",
+   "link": "https://www.dr.dk/musik/musik-forbund-kritiserer-dr-hvorfor-er-ai-ikke-forbudt-til-melodi-grand-prix",
+   "datum": "2026-12-10T23:21:00+00:00",
+   "thema": "Robotter"
+  },
+  {
    "titel": "Medie: Nvidia-chip stiger i pris på det sorte marked i Kina",
    "quelle": "B.T.",
    "link": "https://www.msn.com/da-dk/finans/generelt/medie-nvidia-chip-stiger-i-pris-p%C3%A5-det-sorte-marked-i-kina/ar-AA2jkbl7",
@@ -347,8 +399,7 @@
    "quelle": "Politiken",
    "link": "https://politiken.dk/internationalt/art11094877/Jensen-Huang-dumpede-ogs%C3%A5-sin-tredje-eksamen",
    "datum": "2026-12-10T22:14:00+00:00",
-   "thema": "Handel",
-   "text": "Nvidias direktør Jensen Huang vidnede sent torsdag foran et efterretningsudvalg. Flere politikere, der kom ud af høringen, fortalte, at de var rystede. Republikaneren Pat Fallon, medlem af Repræsentanternes Hus, beskrev dagen som en af de svære i sit job. Han nævnte, at han havde tilbragt nogle timer sammen med Huang. Artiklen omtaler høringen som et nyt afsnit i Nvidia-skandalen."
+   "thema": "Handel"
   },
   {
    "titel": "Vinduesrobot til 1.500 eller 4.000 kr.? Du skal stadig selv flytte den",
@@ -357,29 +408,6 @@
    "datum": "2026-12-10T16:00:00+00:00",
    "thema": "Pleje og hjem",
    "text": "Vinduesrobotter varierer i pris og funktioner, men de skal stadig flyttes selv mellem ruderne. Artiklen viser fire Ecovacs-modeller, fra den kompakte Winbot Mini med ledning til W3 Omni med en station, der hjælper med at skylle moppepuden. Ved prisopslaget lå der over 2.000 kr. mellem de laveste priser for Mini og W3 Omni. Stationer kan ændre arbejdsgang og pris."
-  },
-  {
-   "titel": "Nvidia kutter lønnen til administrerende direktør Jensen Huang til 1 dollar og står overfor flere etterforskninger.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVm1uTWthQkJpV0NiM2FRUDl6SmdpUklrVnNjdGdSdlhlZGktVHNyaDZfWGwzRENFcDY4T0o2bkVDQXFKVUVvc1FKdXg0dVBzSW5MQlBFeWdHVTZmQTN2RXpwWjRKWTFKMGRTZ1FpNERRTGJRTjI4QkRkSlA0bmNNcDBpMERBZ3ZVVl9FVUNFczhsYzhnZDRDTHhZSTdvWERJUWc?oc=5",
-   "datum": "2026-12-10T08:00:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Dagens it-nyheder: 10. december 2026",
-   "quelle": "Computerworld",
-   "link": "https://www.computerworld.dk/live/37/dagens-it-nyheder-10-december-2026/?art=298083",
-   "datum": "2026-12-10T07:28:00+00:00",
-   "thema": "Handel",
-   "text": "Det amerikanske blad Time har kåret Anthropics direktør Dario Amodei til årets person. Bladet beskriver den 43-årige Amodei som en tilbageholdende forretningsmand. Systematics omsætning er faldet med omkring 50 millioner euro, og overskuddet er mere end halveret. Ministeriet åbner 12 nye it-uddannelser. DeepSeek har mål om at ansøge om børsnotering i Shanghai senest i begyndelsen af februar 2027."
-  },
-  {
-   "titel": "Time kårer topchef fra Anthropic som Årets Person 2026",
-   "quelle": "Jyllands-Posten",
-   "link": "https://jyllands-posten.dk/kultur/ECE19915913/time-kaarer-topchef-fra-anthropic-som-aarets-person-2026/",
-   "datum": "2026-12-10T06:41:00+00:00",
-   "thema": "Robotter",
-   "text": "Time Magazine har kåret Anthropics topchef Dario Amodei til årets person 2026. Chefredaktør Sam Jacobs begrunder valget med, at Amodei har banet vejen for en ny form for intelligens og er med til at lede et epokegørende løb. Amodei har i september advaret om, at AI kan komme ud af kontrol, hvis udviklingen ikke bremses. Ifølge Jacobs erkender Amodei, at han ikke kan forudsige alle konsekvenser af AI."
   }
  ]
 }
