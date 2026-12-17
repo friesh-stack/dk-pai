@@ -1,6 +1,16 @@
 {
- "aktualisiert": "2026-12-17T10:16:33.533422+00:00",
+ "aktualisiert": "2026-12-17T10:43:12.179747+00:00",
  "meldungen": [
+  {
+   "titel": "Ifølge kilde tester SF Express robotter fra Moqi Zhineng og investerer i RobotEra",
+   "text": "Logistikkoncernen SF Express har ifølge en kilde testet robotter fra startup-virksomheden Moqi Zhineng i et sorteringslager i Sydkina. Ingen af parterne har sagt noget om det. En investering bliver stadig undersøgt, og en større ordre findes indtil videre ikke. Anderledes er det med RobotEra. Virksomheden oplyser, at SF Express i april 2026 ledede en finansieringsrunde på over 200 millioner US-dollar. Ifølge RobotEra arbejder dets robotter i mere end ti logistikcentre, blandt andet hos China Post og SF Express. SF Express meldte for første halvår 2026 cirka 2.400 førerløse transportkøretøjer (AGV, automatiske vogne i lageret) og 7,4 procent højere effektivitet ved omlastning af varerne. Denne fremgang kommer ikke alene fra menneskelignende robotter.",
+   "art": "Industrie",
+   "bild": "apollo",
+   "original": "独家｜顺丰在具身智能圈当“捕手”  正让墨奇的机器人在华南仓测试",
+   "quelle": "TMTPost",
+   "link": "https://www.tmtpost.com/8244707.html",
+   "datum": "2026-12-17T09:42:35+00:00"
+  },
   {
    "titel": "Seres viser Brio, en firbenet robot med rullefødder til hverdagen",
    "text": "Producenten Seres har på en begivenhed vist sin første firbenede robot til slutkunder, robotten Brio. Ifølge virksomheden skal den fungere som en personlig assistent i hverdagen, på rejser, under sport og i familien. Kroppen minder om en hund, og under fødderne sidder hjul. Forståelse og slutninger ud fra billede og sprog står modellen Doubao for. Ifølge firmaet registrerer enheden omgivelserne og styrer bevægelser direkte i selve enheden, mens komplekse opgaver overtages af skyen, altså fjerne computere. Over tid kan otte personligheder udvikles. Fem databeskyttelsesregler skal blandt andet udelukke skjult aflytning. Udgivelsesdato og tekniske data oplyser firmaet endnu ikke.",
@@ -130,6 +140,16 @@
    "quelle": "Pandaily",
    "link": "https://pandaily.com/noetix-robotics-x-head-1-full-body-bionic-robot",
    "datum": "2026-12-15T07:18:10+00:00"
+  },
+  {
+   "titel": "Kinas produktion af industrirobotter stiger 17,2 procent i november",
+   "text": "Kinas nationale statistikkontor (National Bureau of Statistics) har på en pressekonference tirsdag meddelt, at produktionen af industrirobotter i november steg med 17,2 procent i forhold til samme måned året før. Oplysningerne stammer fra myndigheden selv. Industrirobotter er programmerbare maskiner, der arbejder automatisk i fabrikker. Også produktionen af 3D-printere steg ifølge myndigheden med 75,3 procent, og produktionen af lithium-ion-batterier med 27,7 procent. Lithium-ion-batterier er genopladelige batterier, der bl.a. bruges i elbiler. Ifølge myndigheden hjalp især fremstillingen af maskiner og anlæg samt industriens højteknologi kraftigt i november. Billedet viser industrirobotter i en intelligent fabrik i Nanjing.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "China's industrial robot output rises 17.2% YoY in November",
+   "quelle": "CGTN",
+   "link": "https://news.cgtn.com/news/2026-12-15/China-s-industrial-robot-output-rises-17-2-YoY-in-November-1STbFW0c6Z2/p.html",
+   "datum": "2026-12-15T03:28:35+00:00"
   }
  ]
 }

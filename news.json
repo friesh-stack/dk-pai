@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-17T10:29:52.104196+00:00",
+ "aktualisiert": "2026-12-17T10:42:41.509964+00:00",
  "meldungen": [
   {
    "titel": "Tesla tar neste steg mot full selvkjøring",
@@ -44,7 +44,7 @@
    "link": "https://www.unite.ai/da/louisiana-public-service-commission-approves-meta-data-center-power-plan/",
    "datum": "2026-12-16T17:11:00+00:00",
    "thema": "Datacentre",
-   "text": "Louisianas Public Service Commission har godkendt den strømforsyningsinfrastruktur, der skal støtte Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier, som forventes at give cirka 5.300 megawatt ny kapacitet. Entergy Louisiana forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars. Meta vil desuden bidrage med 3 mio. dollars om året til hjælp til elregninger."
+   "text": "Louisianas Public Service Commission har godkendt den understøttende strømforsyningsinfrastruktur til Metas datacenter i Richland Parish. Samtidig godkendte kommissionen syv produktionsenheder og tre batterier med cirka 5.300 megawatt ny kapacitet. Entergy Louisiana forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars, når centeret er i fuld drift. Metas aftale indeholder minimumsbetalinger i 20 år."
   },
   {
    "titel": "Droppet norsk produsent da de skulle kjøpe nye droner",
@@ -52,6 +52,14 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRmdkNHJsQW9yZVpXeWcyWWVsa2lOcW1jRVpURXdWcW9NeGxQWm14R0NZSlZ5S2xrd0E0b0RHWVBwWHY0cVlqM01tVDVIRnV3emQzNXhhNExJVEt1TU44eGNmQnVEaHE0WmIwQkRhZEUwbGFNOXhzSndPRjVNLUVxU2hOdmFaZVZmVmxvSUFieDJhdkNXbFV0ZkoxaEM4Q0pyOERZMS1GVzdVZUktVTgxN0FrQ3dQMmZoaWJWZkpn?oc=5",
    "datum": "2026-12-16T14:26:00+00:00",
    "thema": "Danmark"
+  },
+  {
+   "titel": "Datacenter i Varde Kommune: Jeg kan ikke gøre noget ved det, men jeg kan fortælle jer, at det sker",
+   "quelle": "Politiken",
+   "link": "https://politiken.dk/debat/debatindlaeg/art11065644/Datacenter-i-Varde-Kommune-Jeg-kan-ikke-g%C3%B8re-noget-ved-det-men-jeg-kan-fort%C3%A6lle-jer-at-det-sker",
+   "datum": "2026-12-16T13:28:00+00:00",
+   "thema": "Datacentre",
+   "text": "Skribenten fortæller, at en skov fra barndommen bliver omdannet til et datacenter få kilometer fra forældrenes hjem. Anlægget skal sikre AI-genererede videoer og tekster. Skribenten ser entreprenører i refleksveste, orange bånd om træerne og lastbiler, der sidder fast i mudderet. Et forladt hus, hvor en mand tidligere boede, står tilbage. Skribenten skriver, at der ikke kan gøres noget ved det."
   },
   {
    "titel": "Så stor er Microsofts danske datacenter-forretning: Omsætter for næsten en milliard kroner",
@@ -115,7 +123,7 @@
    "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
    "datum": "2026-12-16T03:54:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "Forældre kan købe en AI-assistent, der kobler Aula sammen med eksterne AI-tjenester som ChatGPT og Claude. Ifølge tjenesten koster den 39 kroner om måneden. Selskabet siger, at et filter frasorterer følsomme oplysninger, men skriver, at databeskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug fra Aalborg Universitet siger, at det kun ville være bedre med sikkerhed for, at filteret virker."
+   "text": "Forældre kan for 39 kroner om måneden koble private AI-tjenester til Aula med Aula-Assistent. Ifølge udbyderen får den adgang til barnets kalender, opgaver, ugeplaner og beskeder. Et filter skal frasortere følsomme oplysninger, men databeskyttelsen er ikke 100 procent sikker, lyder det i selskabets dokumentation. Professor Thomas Ploug fra Aalborg Universitet siger, at filteret kun hjælper, hvis det sikkert virker."
   },
   {
    "titel": "Anthropic søger verifikationsingeniør til egen AI-chip",
@@ -169,7 +177,7 @@
    "link": "https://ekstrabladet.dk/penge/andreas-steno-slaar-alarm-spaar-kaempe-ai-konkurs-snart/11385240",
    "datum": "2026-12-15T08:48:00+00:00",
    "thema": "Danmark",
-   "text": "Investor Andreas Steno Larsen spår en stor AI-konkurs i 2027 og mener, at flere selskaber balancerer på kanten. Nscale har sat byggeriet af et datacenter i West Virginia på pause, fordi finansieringen mangler. Nscale forventer selv at få finansieringen på plads i første kvartal 2027. Steno mener dog, at store teknologiselskaber kan samle stumperne op."
+   "text": "Investor Andreas Steno Larsen spår i Ekstra Bladets podcast Store Penge en stor AI-konkurs i 2027, muligvis i første kvartal. Han peger på virksomheder der bygger datacentre og udlejer computerkraft. Nscale meddelte at byggeriet af et datacenter i West Virginia sættes på pause, fordi finansieringen mangler. Steno tror, at frygten kan toppe ved en konkurs, hvorefter det kan blive bedre."
   },
   {
    "titel": "Sejr for Tesla: EU godkender Teslas delvist selvkørende biler",
@@ -177,7 +185,7 @@
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt for at give Tesla Assisted Driving en godkendelse, der gælder i hele EU. Formel godkendelse ventes i januar. Ifølge Tesla er softwaren klar. Danske Tesla-ejere har kunnet bruge systemet siden juni, og det koster 750 kr. om måneden. Tesla oplyser, at systemet ifølge over 200 millioner kørte kilometer er over tre gange sikrere end manuel kørsel."
+   "text": "EU-landene har stemt for at godkende Tesla Assisted Driving, som skal gælde i hele EU. EU-Kommissionen ventes at udstede den formelle godkendelse i januar. Systemet har været tilgængeligt i Danmark siden juni. Føreren har fortsat ansvaret. Tesla har sænket den mulige fartmargen til 10 procent. Ifølge Tesla er kørsel med systemet over tre gange sikrere end manuel kørsel."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",
@@ -399,7 +407,8 @@
    "quelle": "Politiken",
    "link": "https://politiken.dk/internationalt/art11094877/Jensen-Huang-dumpede-ogs%C3%A5-sin-tredje-eksamen",
    "datum": "2026-12-10T22:14:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Nvidias direktør Jensen Huang vidnede sent torsdag for et efterretningsudvalg. Det republikanske medlem af Repræsentanternes Hus, Pat Fallon, sagde efterfølgende, at det var en dag, der gav ham dårlig mave. Han havde tilbragt nogle timer sammen med Huang. Artiklen beskriver høringen som endnu et afsnit i Nvidia-skandalen, og politikere kom ud rystede."
   },
   {
    "titel": "Vinduesrobot til 1.500 eller 4.000 kr.? Du skal stadig selv flytte den",
