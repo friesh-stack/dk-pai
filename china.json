@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18T10:48:31.268601+00:00",
+ "aktualisiert": "2026-12-18T11:07:31.914744+00:00",
  "meldungen": [
   {
    "titel": "Horizon Robotics præsenterer chippen Journey 7P til selvkørende biler",
@@ -140,6 +140,16 @@
    "quelle": "Pandaily",
    "link": "https://pandaily.com/action-intelligence-duet-human-robot-shared-deployment-system",
    "datum": "2026-12-16T02:02:15+00:00"
+  },
+  {
+   "titel": "Doktorand fra Kina hævder at have løst KI-arkitekturen JEPA fuldt ud",
+   "text": "En doktorand ved Zhejiang-universitetet har i et kort opslag på sociale medier erklæret, at han har løst JEPA fuldt ud. JEPA står for Joint Embedding Predictive Architecture, en KI-arkitektur, der er et alternativ til store sprogmodeller, og som er beregnet til træning af robotter og selvkørende biler. Han varslede, at en ny, multimodal æra er på vej for den globale KI-branche, altså en tid, hvor KI forbinder forskellige typer data som tekst, billeder og lyd. Udmeldingen har vakt opmærksomhed og skepsis verden over. Også udvikleren af metoden, datalogen Yann LeCun og modtager af Turing Award, har reageret på den. Oplysningerne stammer fra doktoranden selv, og rapporten nævner ikke en uafhængig kontrol.",
+   "art": "KI und Chips",
+   "bild": "labor",
+   "original": "Chinese student claims to have ‘completely solved’ key physical AI problem",
+   "quelle": "South China Morning Post",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3378200/chinese-student-claims-have-completely-solved-key-physical-ai-problem",
+   "datum": "2026-12-15T13:00:10+00:00"
   },
   {
    "titel": "Seres lancerer mærket AIROB, robothund til forbrugere vises frem 17. december",

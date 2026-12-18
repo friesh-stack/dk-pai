@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18T11:06:55.585043+00:00",
+ "aktualisiert": "2026-12-18T11:38:30.818076+00:00",
  "meldungen": [
   {
    "titel": "Financial Times: – Fabrikkgulvet er AI-teknologiens neste frontlinje",
@@ -25,11 +25,27 @@
    "text": "Et flertal i Lolland Kommunes byråd har sat planerne om datacentre på pause, mens de venter på regeringens nationale strategi for datacentre, som ventes inden nytår. Strategien skal vurdere, hvor centrene placeres, så de bedst gavner energinettet og lettest kan forsynes med vedvarende energi. Et datacenter lagrer og driver virksomheders servere og kræver store mængder strøm, nødstrøm og køling."
   },
   {
+   "titel": "WeRide starter produktion af højrestyret robotaxi",
+   "quelle": "The Manila Times",
+   "link": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/weride-unveils-the-worlds-first-mass-produced-right-hand-drive-robotaxi-expanding-its-global-market-reach/2494191",
+   "datum": "2026-12-18T01:48:00+00:00",
+   "thema": "Selvkørende",
+   "text": "WeRide har meddelt, at den første fabriksmonterede og masseproducerede robotaxi med højrestyret rat, GXR, er kommet af produktionslinjen. Selskabet siger, at det er det første selskab inden for selvkørende kørsel med fabriksmonterede robotaxier i både venstre- og højrestyrede udgaver. Første udrulning sker i Singapore og Hong Kong. WeRide forventer 200-300 køretøjer i 2027 og op til titusindvis i 2032."
+  },
+  {
    "titel": "5 bemerkelsesverdige robotstøvsugere under 10 millioner VND",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYzhjc2NBMEk0YThNeWZ5Mnk2OE16aFVMVlJuN0ZuS3hacXNxSEgteTNOWHlKZ1BZUlRsQlByTWJSajhJeXVnei1MY3htTkp1aTJaMGdubGd6NC1iVFhQbDRFS0lyVGhJN2lOUzB1N0ZfQ0VmNVM5ZE02ODlOejJzOV90UEpZdw?oc=5",
    "datum": "2026-12-18T01:25:19+00:00",
    "thema": "Pleje og hjem"
+  },
+  {
+   "titel": "Kina godkender unikke identifikationsnumre til robotter",
+   "quelle": "India Today",
+   "link": "https://www.indiatoday.in/technology/news/story/china-is-struggling-to-track-millions-of-its-robots-to-put-unique-ids-on-each-of-them-3064014-2026-12-18",
+   "datum": "2026-12-17T23:54:00+00:00",
+   "thema": "Robotter",
+   "text": "Kina har godkendt en national ordning, der tildeler hvert robotapparat et unikt 20-tegns identifikationsnummer. Ordningen træder i kraft i februar 2027, og registreringen er indledningsvis frivillig, selvom ministeriet for industri og informationsteknologi har foreslået, at den bliver obligatorisk. Nummeret viser producent, robottype og den enkelte enhed. Kina installerede ifølge International Federation of Robotics 354.000 nye industrielle robotter i 2025."
   },
   {
    "titel": "Roborock rykker ind på Fisketorvet med robotdemoer og ekstra rabat på to modeller",
@@ -46,12 +62,28 @@
    "thema": "Handel"
   },
   {
+   "titel": "Ni kinesiske myndigheder udsender retningslinjer for humanoide robotstandarder",
+   "quelle": "Gasgoo Automotive News",
+   "link": "https://autonews.gasgoo.com/articles/news/nine-departments-issue-guidelines-for-humanoid-robot-standard-system-construction-2133866320445497345",
+   "datum": "2026-12-17T20:05:00+00:00",
+   "thema": "Robotter",
+   "text": "Ni kinesiske statslige organer, herunder MIIT og Cyberspace Administration of China, udsendte 10. december retningslinjer for et nationalt standardsystem for humanoide robotter. Målet er et system inden 2028 med mindst 100 centrale standarder og over 200 deltagende virksomheder og institutioner. Systemet dækker blandt andet computing, lemmer og komponenter samt sikkerhed og etik. Ifølge artiklen skal standarderne give fælles målekriterier."
+  },
+  {
    "titel": "Deloitte-konsulent automatiserede nedtagning af 22.000 serverracks",
    "quelle": "International Business Times Singapore",
    "link": "https://www.ibtimes.sg/what-twenty-two-thousand-rack-decommissions-one-helper-actually-taught-her-97711",
    "datum": "2026-12-17T20:04:00+00:00",
    "thema": "Datacentre",
    "text": "Deloitte-konsulenten Drashti Patel fortæller, at automatisering af de regelbaserede trin i nedtagning af racks i et datacenter reducerede den manuelle indsats med over 50 procent. Ifølge hendes opgørelse faldt tiden pr. rack fra cirka 95 til cirka 45 timer. Hun anslår, at cyklussen sparede cirka 114.800 timer. Hendes team udfasede 22.000 racks for en hyperscale-kunde."
+  },
+  {
+   "titel": "Automatisering skærer over halvdelen af arbejdet ved nedlukning af racks",
+   "quelle": "International Business Times Singapore",
+   "link": "https://www.ibtimes.sg/what-twenty-two-thousand-rack-decommissions-one-helper-actually-taught-her-97711",
+   "datum": "2026-12-17T20:04:00+00:00",
+   "thema": "Datacentre",
+   "text": "Deloitte-konsulenten Drashti Patel har automatiseret de regelbaserede trin i nedlukning af datacenterracks. Ifølge hende reducerede det den manuelle indsats med over 50 procent. Nedlukning af et rack faldt fra ca. 95 til ca. 45 timer. Et program med to personer udfasede 22.000 racks hos en hyperscale-kunde. Undtagelser, migrationer og dialog med driftsteams forblev menneskelige opgaver."
   },
   {
    "titel": "Hva en suksessrate på 96 % ikke forteller deg om humanoide roboter",
@@ -65,7 +97,8 @@
    "quelle": "Ekstra Bladet",
    "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/robotstoevsuger-station-plads-lille-hjem-2027/",
    "datum": "2026-12-17T16:00:00+00:00",
-   "thema": "Pleje og hjem"
+   "thema": "Pleje og hjem",
+   "text": "Artiklen giver råd om, hvor en robotstøvsuger og dens ladestation bedst placeres i hjemmet. Stationen kræver ofte plads i entréen. Før man måler frihøjden under møblerne, bør man finde stedet, hvor robotten lades, tømmes og eventuelt får vand. Teksten nævner modeller fra Roomba, Eufy og Roborock og peger på stik, friplads og vandtanke."
   },
   {
    "titel": "Lutnick gav de andre skylden for Nvidia-kaos",
@@ -159,6 +192,13 @@
    "text": "Handelsminister Howard Lutnick blev afhørt i Senatet om, hvordan avancerede Nvidia-chips kunne havne i Kina. Han forventer snart tiltale mod Alice Huang i Megaspeed-sagen sammen med Kang Wei. Megaspeed, som holder til i Singapore, undersøges for smugling af chips til Kina. Lutnick afviste anklagerne om at have ignoreret advarsler og kaldte dem for falske nyheder."
   },
   {
+   "titel": "Danmark bekræfter ukrainske Skyfalls planer om at producere droner i landet",
+   "quelle": "Carro e Motos",
+   "link": "https://www.msn.com/da-dk/nyheder/other/danmark-bekr%C3%A6fter-ukrainske-skyfalls-planer-om-at-producere-droner-i-landet/ar-AA2jMojs",
+   "datum": "2026-12-17T05:20:48+00:00",
+   "thema": "Danmark"
+  },
+  {
    "titel": "(+) Tolletaten har ikke sett AI-brikker på vei fra Norge til Kina",
    "quelle": "SHIFTER",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc3J2VkpES2VFMTNzUVpQdEFGWW0zVVYxcDNOWlU0SGVudW1oQjQ3OHdDNDFfY2h4MzdKN1NVaGk1T0lQOGtYb3lCUm92cUlTcnQ1clZfMWZGS09kdkxwUjAxTGNyQjBrUW0xUVpvUWtONDFkN2RjTjNxam1HUkE5M040cnFYa0VsT0t2YVktRU1hWTdJZ2xuQ1BNNU8xWGdU?oc=5",
@@ -172,6 +212,14 @@
    "datum": "2026-12-17T04:23:00+00:00",
    "thema": "Handel",
    "text": "Kinas teknologiindeks STAR 50 er faldet næsten 40 procent fra sin top i juni, men Beijing investerer fortsat i kunstig intelligens. Ifølge økonomen Diana Choyleva fra Enodo Economics er Kina mere sårbart, end mange tror, hvis den globale AI-vækst vender. Industriministeriet vil mere end firedoble AI-datakraften inden 2030. USA's eksportrestriktioner på avancerede chips gør datakraft til en mangelvare."
+  },
+  {
+   "titel": "Kinas KI-satsning viser tegn på slid",
+   "quelle": "geopolitika.no",
+   "link": "https://geopolitika.no/kinas-ki-satsing-viser-tegn-til-slitasje/",
+   "datum": "2026-12-17T04:23:00+00:00",
+   "thema": "Handel",
+   "text": "Den kinesiske teknologiindeks STAR 50 steg 64 procent i første halvår, drevet af KI-investeringer og statens satsning på nationale teknologiselskaber, men er faldet næsten 40 procent fra toppen i juni. Diana Choyleva fra Enodo Economics mener, at Kina er mere sårbart, hvis den globale KI-vækst vender om. Industriministeriet har som mål at mere end firedoble KI-datakraften inden 2030. USA's restriktioner gør de mest avancerede KI-chips til en mangelvare."
   },
   {
    "titel": "Mailen begrundede, hvorfor min barndomsegn var velvalgt for et datacenter: Ingen betydningsfuld natur eller fortidsminder",
@@ -230,6 +278,13 @@
    "text": "Eksamensformerne i gymnasiet ændres, fordi kunstig intelligens gør det svært at vurdere elevernes egne evner. Mundtlige oplæg bliver kortere, og den faglige samtale fylder mere. Fra skoleåret 2027/2028 må AI bruges som hjælpemiddel ved større skriftlige opgaver, dog ikke til selve opgaveteksten. Undervisningsminister Magnus Heunicke (S) mener, at eleverne skal lære at tænke selv."
   },
   {
+   "titel": "Teslas populæreste biler får dumpekarakter i Tyskland – ligesom i Danmark",
+   "quelle": "Berlingske",
+   "link": "https://www.berlingske.dk/virksomheder/teslas-populaereste-biler-faar-dumpekarakter-i-tyskland--ligesom-i-danmark",
+   "datum": "2026-12-17T01:34:00+00:00",
+   "thema": "Danmark"
+  },
+  {
    "titel": "Tesla-robotaxi kørte ind på strandpromenade i Miami",
    "quelle": "Kronen Zeitung",
    "link": "https://www.krone.at/4417204",
@@ -258,7 +313,7 @@
    "link": "https://www.unite.ai/da/louisiana-public-service-commission-approves-meta-data-center-power-plan/",
    "datum": "2026-12-16T17:11:00+00:00",
    "thema": "Datacentre",
-   "text": "Louisianas Public Service Commission har godkendt infrastruktur, der skal forsyne Metas datacenter i Richland Parish med strøm, herunder syv produktionsenheder og tre batterier. De forventes at levere cirka 5.300 megawatt. Ifølge Entergy Louisiana vil privatkunderne få en årlig gevinst på omkring 100 dollars. Metas aftale indeholder minimumsbetalinger i 20 år. Lodsejere har samtidig gjort indsigelse mod en planlagt transmissionsledning."
+   "text": "Louisianas Public Service Commission har godkendt den forsyningsinfrastruktur, der skal understøtte Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier, som ventes at levere cirka 5.300 megawatt. Entergy Louisiana forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars. Meta har forpligtet sig til minimumsbetalinger i 20 år."
   },
   {
    "titel": "Calcore rejser 31 millioner euro til europæiske AI-datacentre",
@@ -340,13 +395,6 @@
    "text": "Flere forældre kobler Aula sammen med AI-modeller for at få overblik over beskeder. Produktet Aula-Assistent koster 39 kroner om måneden og har ifølge udbyderen 80 aktive brugere. Selskabet siger, at et filter fjerner følsomme oplysninger, men dets dokumentation oplyser, at beskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug peger på, at data kan bruges til træning af AI. Undervisningsminister Magnus Heunicke vil efter nytår mødes med KL og Kombit om Aula."
   },
   {
-   "titel": "Forældre støvsuger Aula for information: - Dybt bekymrende",
-   "quelle": "TV 2 Nyheder",
-   "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
-   "datum": "2026-12-16T03:54:00+00:00",
-   "thema": "Pleje og hjem"
-  },
-  {
    "titel": "Anthropic søger verifikationsingeniør til egen AI-chip",
    "quelle": "OfficeChai",
    "link": "https://officechai.com/ai/anthropic-lists-a-job-opening-for-chip-design-verification-engineer-hinting-at-its-own-ai-chip-efforts/",
@@ -393,20 +441,12 @@
    "thema": "Danmark"
   },
   {
-   "titel": "Andreas Steno slår alarm: Spår kæmpe AI-konkurs snart",
-   "quelle": "Ekstra Bladet",
-   "link": "https://ekstrabladet.dk/penge/andreas-steno-slaar-alarm-spaar-kaempe-ai-konkurs-snart/11385240",
-   "datum": "2026-12-15T08:48:00+00:00",
-   "thema": "Danmark",
-   "text": "Investor Andreas Steno Larsen vurderer, at en AI-konkurs kan komme snart, muligvis i første kvartal af 2027. Han peger på virksomheder, der bygger datacentre og udlejer computerkraft, blandt andet CoreWeave, Nebius og Iren. Nscale har ifølge selskabet sat byggeriet af et datacenter i West Virginia på pause, fordi finansieringen mangler. Steno mener, at markedets frygt kan toppe ved en konkurs."
-  },
-  {
    "titel": "Sejr for Tesla: EU godkender Teslas delvist selvkørende biler",
    "quelle": "hvilkenbil",
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt for at give Tesla Assisted Driving en typegodkendelse, der gælder i hele EU. Godkendelsen ventes udstedt af EU-Kommissionen i januar. Tesla siger, at softwaren er klar. Systemet, som danske ejere har kunnet bruge siden juni, kan følge en rute, dreje og skifte vognbane, men føreren har stadig ansvaret. I Danmark koster abonnementet 750 kr. om måneden."
+   "text": "EU-landene har stemt for at godkende Tesla Assisted Driving, et delvist selvkørende system, som danske Tesla-ejere allerede har kunnet bruge siden juni. Den formelle godkendelse ventes fra EU-Kommissionen i januar, og Tesla siger, at softwaren er klar. Systemet kræver fortsat, at føreren har ansvaret. Tesla har ændret fartindstillingen og navnet. Abonnementet koster 750 kr. om måneden i Danmark."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",
@@ -452,13 +492,6 @@
    "datum": "2026-12-14T16:00:00+00:00",
    "thema": "Handel",
    "text": "Reuters rapporterede den 15. december 2026, at Nvidia har meddelt kinesiske kunder, at selskabet stopper leverancerne af fire AI-chips, som overholder USA's eksportregler. Chipsene bruges primært til inferens, og produkterne omfatter L20, RTX Pro 5000 og RTX Pro 6000D. De to kilder oplyste ikke grunden eller varigheden. Nvidia svarede ikke på en anmodning om kommentar."
-  },
-  {
-   "titel": "Opsigtsvækkende test er lykkedes i Dubai – flyvende taxa kan debutere allerede næste år",
-   "quelle": "Berlingske",
-   "link": "https://www.berlingske.dk/internationalt/opsigtsvaekkende-test-er-lykkedes-i-dubai--flyvende-taxa-kan-debutere-allerede-naeste-aar",
-   "datum": "2026-12-14T11:10:00+00:00",
-   "thema": "Selvkørende"
   },
   {
    "titel": "AI-roboter skapte furore i gågaten Ho Guom på TECHFEST 2026.",
@@ -517,7 +550,8 @@
    "quelle": "recordere",
    "link": "https://www.recordere.dk/2026/12/videotest-roborock-saros-20-neo-kommer-ind-hvor-andre-robotstovsugere-ma-give-op/",
    "datum": "2026-12-13T05:00:00+00:00",
-   "thema": "Pleje og hjem"
+   "thema": "Pleje og hjem",
+   "text": "Roborock Saros 20 Neo har samme sugeevne og klatrechassis som Saros 20, men med et lidar-tårn, der kan sænkes ned i robotten. Tårnet gør det muligt at køre ind under sofaer, senge og køkkenskabe med lave sokler. Robotten er 7,98 centimeter høj, når tårnet er nede. Dock’en doserer rengøringsmiddel automatisk. Ifølge Roborock kan støvposen holde op til 65 dage."
   },
   {
    "titel": "LG Displays Real Face gir humanoide roboter programvarestyrte ansiktsuttrykk",
@@ -565,13 +599,6 @@
    "datum": "2026-12-11T12:42:00+00:00",
    "thema": "Robotter",
    "text": "En ny særudstilling om H.C. Andersens eventyr åbnede 11. november på RAIM-museum i Seoul i Sydkorea. Robotarme fortæller historierne gennem skyggespil og papirklip. Udstillingen er et samarbejde mellem Odense Kommune, Teknologisk Institut og H.C. Andersens Hus. Odenses borgmester, Peter Rahbæk Juel (S), deltog i åbningen. Han håber, at udstillingen kan lokke turister og folk fra robotbranchen til Fyn."
-  },
-  {
-   "titel": "AI-frykt har gjort meglerfavoritt billig",
-   "quelle": "Finansavisen",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb1ZjSjFfNWFTbGZkeG5qeHpLNEdNSERraTZ5Skh0aFFtSExqd0k1X05vdkMtVlUwbzFDVm5Xa0VuQzl2cW5ZZkY1RmZwUnN6SEh4SUZyeE9uaXJlN0NrV3Ntam5LVmN5QnBLVFZnNVEwZEZ4eGxiVW1Sa3Z4WDNHcTFpSEhlQW81ZUpMaVRpZ3A5LVdsZXgwRXlTdnZ6UQ?oc=5",
-   "datum": "2026-12-11T11:19:16+00:00",
-   "thema": "Danmark"
   }
  ]
 }
