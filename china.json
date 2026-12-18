@@ -1,6 +1,36 @@
 {
- "aktualisiert": "2026-12-17T19:25:43.888494+00:00",
+ "aktualisiert": "2026-12-18T10:48:31.268601+00:00",
  "meldungen": [
+  {
+   "titel": "Horizon Robotics præsenterer chippen Journey 7P til selvkørende biler",
+   "text": "Horizon Robotics har på sin teknologikonference den 18. december 2026 præsenteret processoren Journey 7P til selvkørende biler. Derudover kommer en ny regnearkitektur ved navn BPU Riemann og en billedprocessor, der gør kamerabilleder klar til maskiner. Ifølge virksomheden er markedslanceringen planlagt til 2027. Chippen sælges altså endnu ikke. Ifølge virksomhedens oplysninger giver den sammenlignet med forgængeren tre gange så høj effektivitet på samme chipareal, 16 gange så stor datamængde til genkendelse af omgivelserne og fem gange så høj ydeevne ved AI-modeller. Forsinkelsen ved billedbehandlingen falder ifølge virksomheden til en halvtredsdel. BPU Riemann kan regne med tal fra 2 til 32 bit. Tolv kameraer kører samtidig. Horizon Robotics oplyser desuden, at mere end 17 millioner chips til biler er blevet leveret.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "Horizon Robotics Unveils Journey 7P Autonomous Driving Chip and BPU Riemann Architecture",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/horizon-robotics-journey-7p-autonomous-driving-chip-bpu-riemann",
+   "datum": "2026-12-18T06:49:24+00:00"
+  },
+  {
+   "titel": "Yarbo Y40: Sneryderrobot koster 5.199 dollar i USA i julekampagnen",
+   "text": "Yarbo fra Shenzhen oplyser, at virksomheden har solgt over 50.000 enheder verden over. Robotten kører på larvefødder og skifter mellem tilbehør til sneryd, græsslåning, løvblæsning og kantklipning. Sneryderen Y40 koster normalt 6.199 dollar i USA, men i juletiden 5.199 dollar. Ifølge virksomheden kan den kaste sne op til 40 fod (cirka 12 meter) og arbejder ned til minus 25 grader celsius. Den følger faste ruter og oplader sig selv. En åben platform kan på længere sigt gøre det muligt for tredjeparter at udvikle flere tilbehørsdele. Efter en undersøgelse af magasinet The Verge i maj 2026 blev der fundet sikkerhedshuller. Ifølge Yarbo blev de lukket senest i juni 2026 med enhedsspecifikke loginoplysninger og strengere adgangskontrol.",
+   "art": "Selbstfahrend",
+   "bild": "hund",
+   "original": "Is it worth buying a $5,000 snow removal robot to replace traditional tools and tend your yard year-round?",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/18/is-it-worth-buying-a-5000-snow-removal-robot-to-replace-traditional-tools-and-tend-your-yard-year-round/",
+   "datum": "2026-12-18T03:10:55+00:00"
+  },
+  {
+   "titel": "FEAGINE åbner grænseflade til Fi-1-Preview med 36 milliarder parametre",
+   "text": "Den kinesiske virksomhed FEAGINE åbnede den 17. december en grænseflade (API) til sin model Fi-1-Preview. Modellen har 36 milliarder parametre, altså de regnestørrelser i et neuralt netværk, og den styrer robotter, når de griber fat i genstande. Industripartnere og udviklere får gratis adgang, når deres ansøgning er godkendt, og dertil kommer et online-simuleringsområde. Ifølge QbitAI brugte ét enkelt vægtsæt, altså de lærte modelværdier, i test med rigtige robotter både enarms- og tokarmsdrift uden efterfølgende træning. I prøvetesten LIBERO-Pro 2.0 oplyser FEAGINE en samlet score på 86,5 procent. Styringen er delt op i et langsommere opgaveniveau og et hurtigere bevægelsesniveau. For en grebsopgave på et NVIDIA-H20-grafikkort oplyser virksomheden i gennemsnit 52 sekunder og omkostninger under 0,20 yuan.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "FEAGINE Opens Free API and Simulation Playground for 36B Embodied Model Fi-1-Preview",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/feagine-fi-1-preview-36b-embodied-manipulation-model-free-api-playground",
+   "datum": "2026-12-18T01:48:05+00:00"
+  },
   {
    "titel": "Ifølge kilde tester SF Express robotter fra Moqi Zhineng og investerer i RobotEra",
    "text": "Logistikkoncernen SF Express har ifølge en kilde testet robotter fra startup-virksomheden Moqi Zhineng i et sorteringslager i Sydkina. Ingen af parterne har sagt noget om det. En investering bliver stadig undersøgt, og en større ordre findes indtil videre ikke. Anderledes er det med RobotEra. Virksomheden oplyser, at SF Express i april 2026 ledede en finansieringsrunde på over 200 millioner US-dollar. Ifølge RobotEra arbejder dets robotter i mere end ti logistikcentre, blandt andet hos China Post og SF Express. SF Express meldte for første halvår 2026 cirka 2.400 førerløse transportkøretøjer (AGV, automatiske vogne i lageret) og 7,4 procent højere effektivitet ved omlastning af varerne. Denne fremgang kommer ikke alene fra menneskelignende robotter.",
