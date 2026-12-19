@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T11:20:40.545226+00:00",
+ "aktualisiert": "2026-12-19T11:28:13.747608+00:00",
  "meldungen": [
   {
    "titel": "Kina trapper opp standardiseringen i humanoide robotindustrien.",
@@ -23,12 +23,27 @@
    "thema": "Robotter"
   },
   {
-   "titel": "Indisk humanoid robot TAARA vist frem på Army House i New Delhi",
+   "titel": "Førerløse taxaer kører nu i London med Wayve og Uber",
+   "quelle": "Daily Mail",
+   "link": "https://www.dailymail.com/sciencetech/article-16376917/Driverless-taxis-Londons-safety-test.html",
+   "datum": "2026-12-19T00:42:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Wayve har sammen med Uber startet de første selvkørende taxaer i London, og virksomheden oplyser, at over 140.000 londonere har tilmeldt sig muligheden for at køre med. Flåden består af 15 biler, som er Ford Mustang Mach-E-elbiler. Der sidder en sikkerhedsfører foran, men bilen styres uden for særlige situationer af en AI-fører, som kører på udstyr i bagagerummet."
+  },
+  {
+   "titel": "Indisk hær viser humanoide robotten TAARA, men er ikke taget i brug",
    "quelle": "Indian Masterminds",
    "link": "https://indianmasterminds.com/news/defence/indias-robotics-army-era-starts-with-taara-humanoid-robot-know-its-advanced-capabilities-259656/",
    "datum": "2026-12-19T00:07:00+00:00",
    "thema": "Robotter",
-   "text": "General Autonomy, et robotfirma fra Bengaluru, har udviklet den tobenede humanoide robot TAARA. Den blev vist på Army House i New Delhi sammen med robothunde og droner, og enkelte billeder viser den med et gevær. Det betyder ikke, at den indiske hær har taget robotten i brug. Ifølge specifikationerne kan TAARA gå, klatre ad trapper og åbne døre."
+   "text": "Den indiske hær viste den tohåndede humanoide robot TAARA frem i Army House i New Delhi sammen med robothunde, robotmuler og droner. Showet fandt sted ved Shaurya Sandhya, arrangeret af hærchef general Dhiraj Seth. Ifølge virksomheden General Autonomy fra Bengaluru kan robotten gå, bestige trapper og åbne døre. Visningen betyder dog ikke, at hæren har taget robotten i brug."
+  },
+  {
+   "titel": "Skiltet lovede en perfekt sandwich til 95 kroner: Det her syn fik mig til at gå frustreret derfra",
+   "quelle": "KøbenhavnLIV",
+   "link": "https://kobenhavnliv.dk/danmark/skiltet-lovede-en-perfekt-sandwich-til-95-kroner-det-her-syn-fik-mig-til-at-gaa-frustreret-derfra",
+   "datum": "2026-12-18T22:00:00+00:00",
+   "thema": "Danmark"
   },
   {
    "titel": "NRTG: Robottaxi og førerassistanseteknologi driver nye fremskritt i bilindustrien.",
@@ -62,12 +77,20 @@
    "text": "Datacentre får brug for mere avancerede kølesystemer, fordi AI- og HPC-udstyr genererer meget mere varme. Traditionel luftkøling er ikke længere tilstrækkelig. Direkte væskekøling bliver stadig vigtigere. Will Dutcher, direktør hos Viega, peger på muligheden for at standardisere komponenter, der gentages mange gange. Viega hævder, at dets pressteknologi kan øge installationseffektiviteten og reducere potentielle lækagepunkter."
   },
   {
-   "titel": "Micron-aktien falder efter advarsel om datacenterregler og svagere forbrugermarked",
+   "titel": "Rørsystemer bliver vigtigere for væskekølede datacentre",
+   "quelle": "DatacenterDynamics",
+   "link": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
+   "datum": "2026-12-18T16:00:00+00:00",
+   "thema": "Datacentre",
+   "text": "Artiklen beskriver, at AI og højtydende computere gør kølingen af datacentre mere krævende, så traditionel luftkøling ikke længere er tilstrækkelig. Direkte væskekøling af processorer og grafikkort får derfor større betydning. Will Dutcher fra Viega peger på standardiserede, forudfabrikerede komponenter. Virksomheden hævder, at dens rørteknologi kan forbedre installationen og reducere lækagepunkter. Ombygning af ældre anlæg giver særlige udfordringer."
+  },
+  {
+   "titel": "Micron-aktien falder 7,5 procent på bekymringer om efterspørgsel",
    "quelle": "The Star",
    "link": "https://www.thestar.com.my/tech/tech-news/2026/12/18/micron-slides-as-consumer-market-weakness-looming-data-center-regulations-cloud-outlook",
    "datum": "2026-12-18T14:46:00+00:00",
    "thema": "Datacentre",
-   "text": "Micron's aktie faldt 7,5 procent fredag, efter at den amerikanske hukommelseschipproducent advarede om mulige efterspørgselsproblemer. Årsagerne nævnes som strammere regler for datacentre og svag efterspørgsel på forbrugermarkedet. Analytikere forventer, at priserne på NAND-chips vil blive presset, mens efterspørgslen efter AI-hukommelse ventes at støtte væksten. Virksomheden planlægger investeringer på cirka 24 mia. dollar i første halvår af regnskabsåret 2027."
+   "text": "Micron Technologys aktie faldt 7,5 procent fredag, efter at den amerikanske hukommelseschipproducent advarede om mulig efterspørgselspres fra strammere datacenterregler og svagere forbrugermarkeder. Aktien er mere end tredoblet i år, og virksomheden nævnte finansieringsbegrænsninger og eksportlicenskrav. Micron forventer en omsætning på 68 mia. dollar i andet kvartal, plus eller minus 1,5 mia. dollar. Analytikere venter, at NAND-priserne påvirkes."
   },
   {
    "titel": "Financial Times: – Fabrikkgulvet er AI-teknologiens neste frontlinje",
@@ -75,13 +98,6 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRlRlU3hkRnRmM3pIei1LcTVrSUFFVmJReEEzeTZYaHliX0J4X296VkhRNlI2MEtJTFFhUTQxdHNSSUJWTjR2RVpuSDhTbTQ0UWhCNElOMUpfUmV2MTFodU9BOXBaR1RNSHZZblgwT3ZYRHJzSDBRQjRzYURkYlpVc2xTcFFaMkFqU2hVRnNYOVNPUmpKbTJXcDJhRjNaY2h4eWFUa1Mwd00yT0d4aWN5VjN2M25YcmkwdjZDMQ?oc=5",
    "datum": "2026-12-18T07:42:33+00:00",
    "thema": "Robotter"
-  },
-  {
-   "titel": "Tilmeld dig vores nyhedsbrev",
-   "quelle": "TechRadar",
-   "link": "https://global.techradar.com/da-dk/home/robot-vacuums/roborock-holder-juleudsalg-spar-op-til-4-800-kroner-pa-to-robotstovsugere",
-   "datum": "2026-12-18T05:37:00+00:00",
-   "thema": "Pleje og hjem"
   },
   {
    "titel": "Hyundais plan om et AI-datacenter i Saemangeum vokser til omkring 10 billioner KRW",
@@ -122,6 +138,14 @@
    "datum": "2026-12-18T02:10:00+00:00",
    "thema": "Handel",
    "text": "Kinas statslige myndighed for markedsregulering har godkendt en national standard, der giver hver robot sin egen identitetskode på 20 tegn. Koden skal ligge på en sikker chip i maskinen og være trykt synligt på kroppen. Registreringen er foreløbig frivillig, men industriministeriet har foreslået at gøre den obligatorisk. Ifølge Den Internationale Robotføderation har Kina over to millioner industriroboter."
+  },
+  {
+   "titel": "Kina vil give hver robot en livslang ID-kode på 20 tegn",
+   "quelle": "no.martincid",
+   "link": "https://no.martincid.com/technology-no/kina-vil-gi-hver-robot-en-livslang-id-kode-pa-20-tegn/",
+   "datum": "2026-12-18T02:10:00+00:00",
+   "thema": "Handel",
+   "text": "Kinas øverste markedstilsynsmyndighed har godkendt en national standard, som giver hver robot en egen identitetskode. Koden gemmes på en sikker chip i maskinen, trykkes på kroppen og gengives som QR-kode eller elektronisk chip. Den skal kunne spore robotten tilbage til producent, model og produktionsmåned. Registreringen er foreløbig frivillig, men et ministerium har foreslået at gøre den obligatorisk."
   },
   {
    "titel": "Lolland pauser planerne om datacentre på øen",
@@ -200,6 +224,14 @@
    "text": "Artiklen giver råd om, hvor en robotstøvsuger og dens ladestation bedst placeres i hjemmet. Stationen kræver ofte plads i entréen. Før man måler frihøjden under møblerne, bør man finde stedet, hvor robotten lades, tømmes og eventuelt får vand. Teksten nævner modeller fra Roomba, Eufy og Roborock og peger på stik, friplads og vandtanke."
   },
   {
+   "titel": "Tesla Cybercab udstilles i Johor Bahru fra 18. december 2026",
+   "quelle": "SoyaCincau",
+   "link": "https://soyacincau.com/2026/12/19/tesla-cybercab-showcase-mid-valley-soutkey-johor-bahru/",
+   "datum": "2026-12-17T16:00:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Den selvkørende Tesla Cybercab vises fra 18. december 2026 i Tesla Experience Centre i The Mall, Mid Valley Southkey i Johor Bahru. Bilen har hverken rat, speeder eller bremsepedaler. Ifølge Tesla Malaysia får deltagere, der tager en guidet rundvisning eller prøvekører en Model 3, Model Y eller Model Y L, en overraskelsesgave. Varigheden er endnu ikke oplyst."
+  },
+  {
    "titel": "Lutnick gav de andre skylden for Nvidia-kaos",
    "quelle": "Politiken",
    "link": "https://politiken.dk/internationalt/art11103284/Lutnick-gav-de-andre-skylden-for-Nvidia-kaos",
@@ -219,14 +251,6 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RbWstRnA2SDVBb2d0UmVKdXZlNEVIZkNkX3MycFZ0cEdfcjlGM3RENzBKcVdnNEs3VnpTOF9OaTlhbXFHdHhDend4cDRZSDR6TTlVNjBYYVVuakJ0cTJFWHFJV3VZalg4WTg0dzBmV1FLUVpISVRHYks0OA?oc=5",
    "datum": "2026-12-17T13:17:30+00:00",
    "thema": "Handel"
-  },
-  {
-   "titel": "Kommunal intelligens",
-   "quelle": "Weekendavisen",
-   "link": "https://www.weekendavisen.dk/samfund/kommunal-intelligens",
-   "datum": "2026-12-17T11:48:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Kalundborg Kommune har 27 systemer med kunstig intelligens under udvikling. Tre servere i kommunens kælder styrer den automatiske sagsbehandling. Folketinget planlægger at vedtage en lov om brug af AI i begyndelsen af det nye år, og den kan ændre arbejdslivet for landets godt 900.000 offentligt ansatte. Artiklen nævner, at AI kan redde velfærdssamfundet, men også skabe en jungle af algoritmer."
   },
   {
    "titel": "Syklist stoppet Teslas førerløse Cybercab på strandpromenaden i Miami",
@@ -299,6 +323,13 @@
    "text": "Handelsminister Howard Lutnick blev afhørt i Senatet om, hvordan avancerede Nvidia-chips kunne havne i Kina. Han forventer snart tiltale mod Alice Huang i Megaspeed-sagen sammen med Kang Wei. Megaspeed, som holder til i Singapore, undersøges for smugling af chips til Kina. Lutnick afviste anklagerne om at have ignoreret advarsler og kaldte dem for falske nyheder."
   },
   {
+   "titel": "Danmark bekræfter ukrainske Skyfalls planer om at producere droner i landet",
+   "quelle": "Carro e Motos",
+   "link": "https://www.msn.com/da-dk/nyheder/other/danmark-bekr%C3%A6fter-ukrainske-skyfalls-planer-om-at-producere-droner-i-landet/ar-AA2jMojs",
+   "datum": "2026-12-17T05:20:48+00:00",
+   "thema": "Danmark"
+  },
+  {
    "titel": "(+) Tolletaten har ikke sett AI-brikker på vei fra Norge til Kina",
    "quelle": "SHIFTER",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc3J2VkpES2VFMTNzUVpQdEFGWW0zVVYxcDNOWlU0SGVudW1oQjQ3OHdDNDFfY2h4MzdKN1NVaGk1T0lQOGtYb3lCUm92cUlTcnQ1clZfMWZGS09kdkxwUjAxTGNyQjBrUW0xUVpvUWtONDFkN2RjTjNxam1HUkE5M040cnFYa0VsT0t2YVktRU1hWTdJZ2xuQ1BNNU8xWGdU?oc=5",
@@ -320,6 +351,13 @@
    "datum": "2026-12-17T04:23:00+00:00",
    "thema": "Handel",
    "text": "Den kinesiske teknologiindeks STAR 50 steg 64 procent i første halvår, drevet af KI-investeringer og statens satsning på nationale teknologiselskaber, men er faldet næsten 40 procent fra toppen i juni. Diana Choyleva fra Enodo Economics mener, at Kina er mere sårbart, hvis den globale KI-vækst vender om. Industriministeriet har som mål at mere end firedoble KI-datakraften inden 2030. USA's restriktioner gør de mest avancerede KI-chips til en mangelvare."
+  },
+  {
+   "titel": "Kinas KI-satsing viser tegn til slitasje",
+   "quelle": "geopolitika.no",
+   "link": "https://geopolitika.no/kinas-ki-satsing-viser-tegn-til-slitasje/",
+   "datum": "2026-12-17T04:23:00+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Mailen begrundede, hvorfor min barndomsegn var velvalgt for et datacenter: Ingen betydningsfuld natur eller fortidsminder",
@@ -406,7 +444,7 @@
    "link": "https://www.unite.ai/da/louisiana-public-service-commission-approves-meta-data-center-power-plan/",
    "datum": "2026-12-16T17:11:00+00:00",
    "thema": "Datacentre",
-   "text": "Louisianas Public Service Commission har den 16. december 2026 godkendt forsyningsinfrastrukturen til Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier med cirka 5.300 megawatt ny kapacitet. Entergy Louisiana forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars. Meta har ifølge aftalen forpligtet sig til minimumsbetalinger i 20 år."
+   "text": "Louisianas Public Service Commission godkendte den 16. december 2026 den strømforsyningsinfrastruktur, der skal understøtte Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier, som forventes at levere cirka 5.300 megawatt. Entergy Louisiana forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars. Metas aftale indeholder forpligtelser til minimumsbetalinger i 20 år."
   },
   {
    "titel": "Calcore rejser 31 millioner euro til europæiske AI-datacentre",
@@ -492,7 +530,8 @@
    "quelle": "TV 2 Nyheder",
    "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
    "datum": "2026-12-16T03:54:00+00:00",
-   "thema": "Pleje og hjem"
+   "thema": "Pleje og hjem",
+   "text": "Forældre kobler Aula til AI-modeller for at få overblik. Aula-Assistent koster 39 kroner om måneden og kan få adgang til barnets kalender, opgaver, opslag og ugeplaner. Virksomheden hævder, at et filter fjerner følsomme oplysninger, men ifølge dens dokumentation er databeskyttelsen ikke 100 procent sikker. Forsker Thomas Ploug fra Aalborg Universitet siger, at filtret bør kunne vise, at det virker."
   },
   {
    "titel": "Anthropic søger verifikationsingeniør til egen AI-chip",
@@ -553,7 +592,7 @@
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt for at godkende Tesla Assisted Driving, som danske Tesla-ejere har brugt siden juni. Den formelle godkendelse ventes i januar. Tesla oplyser, at udrulningen starter efter offentliggørelsen. Føreren har stadig ansvaret. Tesla hævder, at systemet er over tre gange sikrere end manuel kørsel. Abonnementet koster 750 kr. om måneden i Danmark."
+   "text": "EU-landene har stemt for at godkende Tesla Assisted Driving, en delvist selvkørende funktion, som danske Tesla-ejere har kunnet bruge siden juni. EU-Kommissionen forventes at udstede den formelle godkendelse i januar. Tesla oplyser, at softwaren er klar. Systemet kan blandt andet dreje og skifte vognbane, men føreren har fortsat ansvaret. Abonnementet koster i Danmark 750 kr. om måneden."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",
@@ -583,13 +622,6 @@
    "link": "https://politiken.dk/danmark/art10969072/%C2%BBJa-vi-har-noget-ai-inde-over%C2%AB",
    "datum": "2026-12-15T04:58:00+00:00",
    "thema": "Robotter"
-  },
-  {
-   "titel": "Tesla fik EU's ja – men Xpeng-kunderne i Danmark venter stadig",
-   "quelle": "meremobil",
-   "link": "https://meremobil.dk/2026/12/tesla-eu-ja-xpeng-kunder-danmark-venter/",
-   "datum": "2026-12-15T03:12:00+00:00",
-   "thema": "Selvkørende"
   },
   {
    "titel": "EU giver grønt lys til Teslas selvkørende teknologi",
