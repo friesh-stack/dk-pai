@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T11:12:29.368330+00:00",
+ "aktualisiert": "2026-12-20T11:27:24.793247+00:00",
  "meldungen": [
   {
    "titel": "Robotgressklipper uten kantledning: 6 merker, 80 % stigning",
@@ -14,6 +14,14 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbGUtU2t6RTEzbmdPZW0tZU1Ia2pIb2JxeEV1WlJ2cDJaa1MyclB2ZVlRVl9MMmRjdVpTWUl6NklLMUpvREp6NWRsZWRDUWRjWGlHU3ZiVWF3cmw4bjlSZk83QTNkOW1ZMkt4TTREMFJsbkVuZGRhZGpRVUM2bkltRQ?oc=5",
    "datum": "2026-12-20T04:13:48+00:00",
    "thema": "Robotter"
+  },
+  {
+   "titel": "Tesla-app viser mulige Cybercab-muligheder, men Tesla har ikke bekræftet dem",
+   "quelle": "shattered.io",
+   "link": "https://shattered.io/tesla-app-4-64-0-cybercab-drop-off-four-options-zero-dates-dec-20/",
+   "datum": "2026-12-20T03:06:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Tesla har i appen version 4.64.0 tilføjet Cybercab-support i versionsnoterne, men har ikke forklaret, hvad det dækker, eller hvornår det kommer. En gennemgang af appens kode, ifølge Electric Vehicles, viste et flow for private ejere med fire muligheder: at finde parkering, køre hjem, køre rundt i nærheden og blive parkeret. Oplysningerne stammer fra kodeanalysen, ikke fra en officiel Tesla-meddelelse."
   },
   {
    "titel": "Kinesisk humanoid robot forbløffer med en trippel salto uten tilløp.",
@@ -37,6 +45,14 @@
    "datum": "2026-12-20T02:21:00+00:00",
    "thema": "Selvkørende",
    "text": "Den californiske forsyningskommission CPUC har vedtaget nye regler, der kræver at operatører offentliggør oplysninger om det område, hvor deres selvkørende køretøjer må færdes. Tesla havde ifølge egen angivelse argumenteret for, at det ville afsløre forretningshemmeligheder. Ifølge officielle lister fra DMV er Tesla Robotaxi LLC ikke godkendt til kørsel uden menneskelig overvågning, kun test med sikkerhedsfører."
+  },
+  {
+   "titel": "Californien skærper krav om gennemsigtighed for selvkørende køretøjer",
+   "quelle": "TecnoAndroid",
+   "link": "https://www.tecnoandroid.it/news/tesla-robotaxi-sconfitta-in-california-sulla-riservatezza-2032264/",
+   "datum": "2026-12-20T02:21:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Den californiske kommission CPUC har godkendt nye regler, der kræver, at udbydere af selvkørende køretøjer offentliggør deres driftsområder. Ændringer godkendt af DMV skal meddeles inden for én arbejdsdag. Tesla mente, at offentliggørelse ville afsløre fortrolige oplysninger. Kommissionen offentliggør kun generelle data og beskytter tekniske detaljer. Tesla Robotaxi har ifølge DMV kun tilladelse til test med sikkerhedsfører."
   },
   {
    "titel": "Tesla planlægger ny produktionshal til robotaxier i Grünheide ved Berlin",
@@ -76,6 +92,14 @@
    "datum": "2026-12-19T14:48:00+00:00",
    "thema": "Robotter",
    "text": "Den kinesiske robotvirksomhed Astribot vil på CES 2027 vise to autonome demonstrationer. Den humanoide robot T1 spiller luftpuck mod besøgende, mens S1 tilbereder drikkevarer. Kabeldrevne led er inspireret af menneskelige sener ifølge virksomheden. Virksomheden oplyser, at reaktionstiden er cirka 0,3 sekunder. Astribot angiver ordrer i tusindeklassen, og messen afholdes i Las Vegas fra 6. til 9. januar."
+  },
+  {
+   "titel": "Astribot viser kabeldrevne humanoide robotter på CES 2027",
+   "quelle": "Robotics & Automation News",
+   "link": "https://roboticsandautomationnews.com/2026/12/19/astribot-to-demonstrate-cable-driven-humanoid-robots-at-ces-2027/109070/",
+   "datum": "2026-12-19T14:48:00+00:00",
+   "thema": "Robotter",
+   "text": "Kinesiske robotvirksomhed Astribot planlægger at vise to autonome anvendelser på CES 2027. Dens T1-robot skal spille lufthockey mod besøgende, og S1-robotten skal tilberede drinks. Ifølge virksomheden reagerer T1 på cirka 0,3 sekunder. Robotterne bruger kabler i stedet for motorer i hver led. Virksomheden oplyser bestillinger i tusindeklassen, men leverancerne er ikke angivet."
   },
   {
    "titel": "DeepSeek kombinerer Nvidia- og Huawei-brikker, samtidig som de holder samme pris.",
@@ -168,6 +192,14 @@
    "text": "Artiklen beskriver, at AI og højtydende computere gør kølingen af datacentre mere krævende, så traditionel luftkøling ikke længere er tilstrækkelig. Direkte væskekøling af processorer og grafikkort får derfor større betydning. Will Dutcher fra Viega peger på standardiserede, forudfabrikerede komponenter. Virksomheden hævder, at dens rørteknologi kan forbedre installationen og reducere lækagepunkter. Ombygning af ældre anlæg giver særlige udfordringer."
   },
   {
+   "titel": "Kina offentliggør standardplan for humanoide robotter",
+   "quelle": "Xinhua",
+   "link": "https://english.news.cn/20261218/9171299853c441a3861531c68aea441a/c.html",
+   "datum": "2026-12-18T12:54:00+00:00",
+   "thema": "Robotter",
+   "text": "Kina har offentliggjort retningslinjer for et nationalt standardsystem for humanoide robotter. Målet er mindst 100 centrale standarder inden 2028, udarbejdet af Industriministeriet og otte andre myndigheder. Over 200 virksomheder og offentlige institutioner skal deltage. Ifølge ministeriet udviklede landet over 400 modeller i første halvår 2026 og producerede over 40.000 enheder. Robotterne testes i over 300 scenarier."
+  },
+  {
    "titel": "Lovforslag skal give gennemsigtighed om AI-datacentres elforbrug og vandforbrug",
    "quelle": "langworthy.house.gov",
    "link": "https://langworthy.house.gov/media/press-releases/congressman-langworthy-senator-gallego-introduce-bipartisan-legislation-bring",
@@ -190,6 +222,14 @@
    "datum": "2026-12-18T11:40:00+00:00",
    "thema": "Datacentre",
    "text": "Den amerikanske kongresmand Nick Langworthy og senator Ruben Gallego har fremsat et tværpolitisk lovforslag, HR 11554, om større gennemsigtighed i elforbrug og vandforbrug fra datacentre til kunstig intelligens. Forslaget ville kræve, at ejere og driftsansvarlige årligt indberetter forbruget til Energy Information Administration. Ifølge de to politikere gør manglende standardiseret rapportering det svært at vurdere konsekvenserne for elpriser og vandtilgængelighed."
+  },
+  {
+   "titel": "Lovforslag skal øge gennemsigtigheden i AI-datacentres energi- og vandforbrug",
+   "quelle": "langworthy.house.gov",
+   "link": "https://langworthy.house.gov/media/press-releases/congressman-langworthy-senator-gallego-introduce-bipartisan-legislation-bring",
+   "datum": "2026-12-18T11:40:00+00:00",
+   "thema": "Datacentre",
+   "text": "Kongresmedlem Nick Langworthy og senator Ruben Gallego har fremlagt et tværpolitisk lovforslag, HR 11554. Den skal skabe gennemsigtighed om elektricitets- og vandforbruget i AI-datacentre. Ejere og operatører skal årligt indberette forbruget til Energy Information Administration. Forslaget begrundes med, at manglende standardiseret rapportering gør det svært for beslutningstagere, forsyningsselskaber og lokalsamfund at vurdere konsekvenserne for elpriser, netstabilitet og vandforsyning."
   },
   {
    "titel": "Financial Times: – Fabrikkgulvet er AI-teknologiens neste frontlinje",
@@ -454,13 +494,6 @@
    "text": "Handelsminister Howard Lutnick blev afhørt i Senatet om, hvordan avancerede Nvidia-chips kunne havne i Kina. Han forventer snart tiltale mod Alice Huang i Megaspeed-sagen sammen med Kang Wei. Megaspeed, som holder til i Singapore, undersøges for smugling af chips til Kina. Lutnick afviste anklagerne om at have ignoreret advarsler og kaldte dem for falske nyheder."
   },
   {
-   "titel": "Danmark bekræfter ukrainske Skyfalls planer om at producere droner i landet",
-   "quelle": "Carro e Motos",
-   "link": "https://www.msn.com/da-dk/nyheder/other/danmark-bekr%C3%A6fter-ukrainske-skyfalls-planer-om-at-producere-droner-i-landet/ar-AA2jMojs",
-   "datum": "2026-12-17T05:20:48+00:00",
-   "thema": "Danmark"
-  },
-  {
    "titel": "(+) Tolletaten har ikke sett AI-brikker på vei fra Norge til Kina",
    "quelle": "SHIFTER",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc3J2VkpES2VFMTNzUVpQdEFGWW0zVVYxcDNOWlU0SGVudW1oQjQ3OHdDNDFfY2h4MzdKN1NVaGk1T0lQOGtYb3lCUm92cUlTcnQ1clZfMWZGS09kdkxwUjAxTGNyQjBrUW0xUVpvUWtONDFkN2RjTjNxam1HUkE5M040cnFYa0VsT0t2YVktRU1hWTdJZ2xuQ1BNNU8xWGdU?oc=5",
@@ -545,13 +578,6 @@
    "datum": "2026-12-17T02:25:00+00:00",
    "thema": "Danmark",
    "text": "Eksamensformerne i gymnasiet ændres, fordi kunstig intelligens gør det svært at vurdere elevernes egne evner. Mundtlige oplæg bliver kortere, og den faglige samtale fylder mere. Fra skoleåret 2027/2028 må AI bruges som hjælpemiddel ved større skriftlige opgaver, dog ikke til selve opgaveteksten. Undervisningsminister Magnus Heunicke (S) mener, at eleverne skal lære at tænke selv."
-  },
-  {
-   "titel": "Teslas populæreste biler får dumpekarakter i Tyskland – ligesom i Danmark",
-   "quelle": "Berlingske",
-   "link": "https://www.berlingske.dk/virksomheder/teslas-populaereste-biler-faar-dumpekarakter-i-tyskland--ligesom-i-danmark",
-   "datum": "2026-12-17T01:34:00+00:00",
-   "thema": "Danmark"
   },
   {
    "titel": "Tesla-robotaxi kørte ind på strandpromenade i Miami",
@@ -668,7 +694,7 @@
    "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
    "datum": "2026-12-16T03:54:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "Forældre kobler Aula til AI-modeller for at få overblik over beskeder. Produktet Aula-Assistent koster 39 kroner om måneden og har ifølge virksomheden 80 aktive brugere. Tjenesten kan ifølge virksomheden få adgang til børnenes kalender og opgaver. Et filter skal frasortere følsomme oplysninger, men selskabets dokumentation siger, at databeskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug efterlyser sikkerhed for, at filteret virker."
+   "text": "Nye AI-løsninger lader forældre koble Aula til eksterne tjenester som ChatGPT, Claude og Mistral. Produktet Aula-Assistent koster 39 kroner om måneden. Selskabet siger, at et filter frasorterer følsomme oplysninger, men medgiver, at databeskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug siger, at et filter er godt, hvis det virker. En far med GDPR-erfaring er bekymret."
   },
   {
    "titel": "Anthropic søger verifikationsingeniør til egen AI-chip",
@@ -724,12 +750,20 @@
    "thema": "Danmark"
   },
   {
+   "titel": "Andreas Steno slår alarm: Spår kæmpe AI-konkurs snart",
+   "quelle": "Ekstra Bladet",
+   "link": "https://ekstrabladet.dk/penge/andreas-steno-slaar-alarm-spaar-kaempe-ai-konkurs-snart/11385240",
+   "datum": "2026-12-15T08:48:00+00:00",
+   "thema": "Danmark",
+   "text": "Investor Andreas Steno Larsen spår i Ekstra Bladets podcast Store Penge en stor AI-konkurs i 2027, muligvis i første kvartal. Han retter blikket mod virksomheder, der bygger datacentre og udlejer computerkraft. Nscale har sat byggeriet af et datacenter i West Virginia på pause, fordi finansieringen mangler. Steno mener at markedet kan blive bedre efter en konkurs."
+  },
+  {
    "titel": "Sejr for Tesla: EU godkender Teslas delvist selvkørende biler",
    "quelle": "hvilkenbil",
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt ja til Tesla Assisted Driving, som danske Tesla-ejere har kunnet bruge siden juni. Den formelle godkendelse ventes udstedt af EU-Kommissionen i januar, og Tesla siger, at softwaren er klar. Føreren har fortsat ansvaret og skal kunne gribe ind. Fartindstillingen har fået et loft på 10 procent. I Danmark koster abonnementet 750 kr. om måneden."
+   "text": "EU-landene har stemt for at godkende Tesla Assisted Driving, som danske Tesla-ejere har brugt siden juni. Den formelle godkendelse forventes i januar, og Tesla siger, at softwaren er klar. Ifølge Tesla Danmark er systemet over tre gange sikrere end manuel kørsel, målt på over 200 millioner kørte kilometer. En test fra den tyske organisation ADAC viste dog fejl."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",
