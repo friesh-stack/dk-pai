@@ -1,6 +1,56 @@
 {
- "aktualisiert": "2026-12-20T10:58:17.138910+00:00",
+ "aktualisiert": "2026-12-21T12:20:22.472346+00:00",
  "meldungen": [
+  {
+   "titel": "IM Motors LS9 får testtilladelse til selvkørende kørsel i byen",
+   "text": "Bilen IM Motors LS9 har ifølge IT Home fået en testtilladelse til automatisk kørsel på niveau L4 på bygader. Ved niveau L4 kører bilen i et afgrænset område uden at føreren griber ind. Modellen kom på markedet 17. december i fire varianter. Tre laser-sensorer (lidar) registrerer omgivelserne. En chip fra NVIDIA med 700 TOPS, en nøgletal for regnekraft, behandler dataene. En rækkeviddeforlænger, altså en lille motor, der producerer strøm til batteriet, supplerer drivlinjen. Versionen med tre motorer yder ifølge angivelsen 550 kilowatt og accelererer til 100 km/t på 3,9 sekunder. Prisen ved markedslancering ligger ifølge kilden på 319.800 til 369.800 yuan, med lanceringsfordele.",
+   "art": "Selbstfahrend",
+   "bild": "robotaxi",
+   "original": "智己 LS9 获批 L4 级自动驾驶牌照，搭载 Momenta 世界模型三激光",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/045/188.htm",
+   "datum": "2026-12-21T08:56:39+00:00"
+  },
+  {
+   "titel": "GENISOM AI starter serieproduktion af led til robotter",
+   "text": "Datterselskabet af GENISOM AI i Gui'an i provinsen Guizhou producerer nu led i serie til firbenede robotter og humanoide robotter. En virksomhedsrepræsentant sagde ifølge Guiyang Evening News, at en firbenet robot har brug for tolv af dem. Linjen til modellen P65 skal yde cirka 1.500 stk. dagligt og 300.000 om året. En fuldautomatisk linje til den stærkere P85MAX-S skal fremover kunne levere 800 moduler om dagen. Ifølge rapporten skal modulerne afhjælpe en flaskehals ved vigtige komponenter. Ifølge producenten når P65 et drejningsmoment, altså drejekraft, på 48 newtonmeter ved 520 gram. P85MAX-S når 220 newtonmeter ved 1,01 kilogram. Frem til juni 2026 har virksomheden ifølge egen oplysning bygget over 15.000 robotter, der har AI i en krop.",
+   "art": "Industrie",
+   "bild": "werkbank",
+   "original": "GENISOM AI's Gui'an Subsidiary Ramps Up CHAMP Joint Module Production for Robots",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/genisom-ai-guian-champ-joint-module-production-quadruped-humanoid-robots",
+   "datum": "2026-12-21T06:59:39+00:00"
+  },
+  {
+   "titel": "TaichuAI udgiver open source-modellen ZDTaichu5.1-4B til robotstyring",
+   "text": "TaichuAI har udgivet modellen ZDTaichu5.1-4B som en open source-version, altså med frit tilgængelige vægte (de lærte parametre). Ifølge virksomheden kombinerer den opfattelse, planlægning og robotstyring. Med 4 milliarder parametre har den under halvdelen af forgængerens 9 milliarder. Input er tekst, billeder og video, og output er planer og Python-kode til styring. I gennemsnit scorer den 71,06 point i 14 benchmarks, altså standardiserede tests, hvilket er 8,93 point mere end Qwen3.5-4B. I simulationen RoboDojo nåede en særligt optimeret version en succesrate på 34,17 procent. Disse specialvægte er ikke åbne. Vægtene findes på Hugging Face og ModelScope, og koden findes på GitHub.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Embodied Foundation Model for Robot Tasks",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/taichuai-zdtaichu5-1-4b-multimodal-embodied-foundation-model-open-source",
+   "datum": "2026-12-21T06:59:37+00:00"
+  },
+  {
+   "titel": "Datalager for robot-AI åbnet i Yizhuang, handel med data er muligt",
+   "text": "Den 18. december blev datalageret hos virksomheden Kaiwang Shuju åbnet i bydelen Yizhuang i Beijing. Ifølge virksomheden er det verdens første færdige datalager for AI i robotter og biler i reel brug, og det er åbent for markedet. Besøgende kan udføre en enkel opgave, for eksempel en betjeningsopgave på en enhed. Deres bevægelser gemmes som læringsmateriale. Fire områder viser vejen fra indsamling over træning og anvendelse til handel. Dataene behandles automatisk, mærkes, kontrolleres og udvælges. Ifølge virksomheden er der allerede indsamlet 890.000 timers reelle arbejdsdata. De stammer fra 10 brancher, 94 hovedområder, 322 underområder og 3.251 opgaver.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html",
+   "datum": "2026-12-21T06:18:00+00:00"
+  },
+  {
+   "titel": "6G-test i Wuhan skal trådløst forbinde robotter og maskiner i fabrik",
+   "text": "I Wuhan er der gået i gang med en test, der undersøger, hvordan den sjette mobilgeneration (6G) kan bruges i fabrikker. Den følger et pilotprogram fra det kinesiske ministerium for industri og informationsteknologi. Mobilselskabet China Mobile gennemfører forsøget i TCL's klimaanlægsfabrik. Det eksisterende produktionsnetværk forbliver uændret. Der testes styring af maskiner, intelligent logistik og digitale tvillinger, altså virtuelle kopier af fysiske anlæg. Målet er at forbinde robotarme og robotter uden kabler, så produktionslinjer kan ombygges fleksibelt. Ifølge rapporten viste forbindelsen i testmiljøet næsten ingen forsinkelse, høj pålidelighed og små udsving. Regnekraften sidder direkte i sendemasterne, ikke i skyen. Eksperter understreger dog, at 6G stadig er under forskning, under fastlæggelse af standarder og i afprøvning.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "让生产线上的机械臂和机器人摆脱有线连接，6G 工业场景技术试验在湖北武汉启动",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/044/806.htm",
+   "datum": "2026-12-20T10:57:00+00:00"
+  },
   {
    "titel": "UBTECH præsenterer Thinker-RSI: Humanoide robotter skal lære af erfaring",
    "text": "UBTECH har ifølge egne oplysninger præsenteret et nyt system ved navn Thinker-RSI. Idéen bag er, at robotter gradvist kan forbedre sig selv. Før hver bevægelse vurderer den menneskelignende robot, hvordan dens omgivelser sandsynligvis vil ændre sig. Under arbejdet retter den fejl ud fra de målte resultater. Her bruger en AI-assistent ved navn Astra en hukommelse, hvor tidligere vellykkede forløb er gemt. Ifølge virksomheden steg Walker C1-robotens succesrate ved at gribe og placere genstande fra 6 til 44 procent. I computersimulationer blev resultaterne afhængigt af testen markant bedre, for eksempel i RoboColiseum, hvor de gik fra 14 til 32 procent. Metoden skal desuden kunne reducere forbruget af tokens, altså små tekstenheder til AI-modeller, med cirka 90 procent.",
