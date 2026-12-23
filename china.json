@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T11:50:11.614944+00:00",
+ "aktualisiert": "2026-12-23T11:54:34.409331+00:00",
  "meldungen": [
   {
    "titel": "Unitree-robotten G1-D hjælper med at laste og losse på en fabrik for bildele",
@@ -120,6 +120,16 @@
    "quelle": "Leiphone",
    "link": "https://www.leiphone.com/category/transportation/ZJBwdrMhikG8GhUm.html",
    "datum": "2026-12-22T08:34:00+00:00"
+  },
+  {
+   "titel": "Rundbordssamtale: Store sprogmodelvirksomheder satser på fysisk KI",
+   "text": "Ved et panel drøftede repræsentanter for flere robot- og AI-virksomheder, hvordan store udbydere af sprogmodeller begynder at gå ind i fysisk KI (KI, der arbejder i en robotkrop). Ifølge deltagerne bidrager disse især med sprogforståelse, opgaveplanlægning og viden, men de bygger ikke selv robotkroppe. Der nævnes modellerne Astra, Faber og Skydive, som skal kunne skabe bevægelser direkte ud fra en model. En repræsentant for X Square Robot fortæller, at hans virksomhed allerede bruger sorteringsopgaver i logistik i stor skala. En anden deltager vurderer, at det kan tage to til tre år, før fysiske opgaver løses pålideligt. Meningerne om konkurrencen er delte.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html",
+   "datum": "2026-12-22T08:14:00+00:00"
   },
   {
    "titel": "XPENG åbner robotaxi-tjeneste i Guangzhou for offentligheden",

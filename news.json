@@ -1,6 +1,14 @@
 {
- "aktualisiert": "2026-12-23T11:53:43.616292+00:00",
+ "aktualisiert": "2026-12-23T12:42:45.485483+00:00",
  "meldungen": [
+  {
+   "titel": "Offers AI-bot holdt tale ved sin morders domsafsigelse",
+   "quelle": "DR",
+   "link": "https://www.dr.dk/nyheder/dr-lyd/reels/offers-ai-bot-holdt-tale-ved-sin-morders-domsafsigelse",
+   "datum": "2026-12-23T04:10:00+00:00",
+   "thema": "Robotter",
+   "text": "Det bliver stadig lettere at lave AI-baserede kopier, der ligner mennesker. Teknologien kan bruges til at genskabe afdøde familiemedlemmer og venner, og den kan hjælpe med at bearbejde sorg. I USA brugte en kvinde teknologien til at få sin afdøde bror til at tale ved domsafsigelsen over den mand, der dræbte ham."
+  },
   {
    "titel": "Verne, Pony.ai og Uber planlægger robottaxier i Berlin fra 2027",
    "quelle": "El Periódico de la Energía",
@@ -32,11 +40,27 @@
    "text": "Ericsson udvider sin forretning med cloud- og AI-infrastruktur, fordi efterspørgslen fra datacentre stiger med AI. Ifølge Ericsson har virksomheden indgået nye aftaler med store globale hyperscalere. Aftalerne dækker blandt andet indkøb, systemintegration, test, levering og service på stedet. Jenny Lindqvist fra Ericsson siger, at der er gode muligheder for vækst de kommende år."
   },
   {
+   "titel": "Ericsson udvider cloud- og AI-infrastruktur med nye aftaler til hyperscalere",
+   "quelle": "Cyprus Shipping News",
+   "link": "https://cyprusshippingnews.com/2026/12/23/ericsson-expands-cloud-and-ai-infrastructure-solutions-business-with-new-agreements-as-datacenter-demand-grows/",
+   "datum": "2026-12-22T19:13:00+00:00",
+   "thema": "Datacentre",
+   "text": "Ericsson udvider sin forretning med cloud- og AI-infrastruktur, da efterspørgslen efter datacentre stiger med AI. Virksomheden har indgået nye aftaler med store globale hyperscalere, der dækker produktindkøb, systemintegration, test, levering og planlægning. Ifølge Ericsson kan kunderne tage ny kapacitet i brug hurtigere. Jenny Lindqvist, chef for Cloud Software & Services, siger, at virksomheden ser gode muligheder for vækst fremover."
+  },
+  {
    "titel": "AI-kappløpet: Tøffe amerikanske lover provoserer Kina",
    "quelle": "Finansavisen",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY0dBQUJHa2w5QXg4ZTRiTXAtUzNnRHJLU3Z2ZW5nS0VNQUNLanFyMG5Scy16SlNLY2lQQThsQ0FoT3Y3cjEzNGY1MnlYZkl0VlNLUGFhV2hkNVZXN3FsUG9oZDF4NUZxRWpZcng5azdkMG9ndldFdFJWN0h5TE9pSlJpQXAwZGJxRHhpNWJJLTZjSlFDQ05YWlNGWDVCaTVwZ1EyUVJPbGx2dw?oc=5",
    "datum": "2026-12-22T17:28:51+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Sikkerhedsfirma opdager tusindvis af skadelige AI-værktøjer: Kan stjæle oplysninger fra Windows",
+   "quelle": "Computerworld",
+   "link": "https://www.computerworld.dk/live/46/dagens-it-nyheder-23-december-2026/?art=298291",
+   "datum": "2026-12-22T15:30:00+00:00",
+   "thema": "Handel",
+   "text": "Sikkerhedsfirmaet JFrog har fundet tusindvis af skadelige AI-værktøjer, som kan bruges til at stjæle data. Ifølge firmets analyse har hackere oversvømmet kataloget skills.sh med omkring 10.000 skadelige udvidelser til AI-agenter som Claude Code, Cursor og Codex. Når en udvikler installerer en falsk udvidelse, køres et script, der installerer malware. Malwaren kan stjæle adgangskoder, cookies og logins fra Windows."
   },
   {
    "titel": "Kina kaller amerikanske eksportrestriksjoner for brikker «alvorlige».",
@@ -71,8 +95,7 @@
    "quelle": "Computerworld",
    "link": "https://www.computerworld.dk/live/45/dagens-it-nyheder-22-december-2026/?art=298261",
    "datum": "2026-12-22T07:00:00+00:00",
-   "thema": "Datacentre",
-   "text": "Ifølge kilder til Reuters har Intel vundet flere store salgsaftaler for sine nye AI-mikrochips til Kina, til en samlet værdi på 16 til 22 milliarder dollar. Blandt kunderne er ByteDance, Alibaba og Tencent. Det danske firma Repodo har ifølge sin egen meddelelse lanceret verdens første MCP-server til regnskabsrevision, som kan bruges med ChatGPT og Claude."
+   "thema": "Datacentre"
   },
   {
    "titel": "Strateg om fornyet salgspres: 'AI-usikkerheden ser ikke ud til at gå på juleferie'",
@@ -81,6 +104,14 @@
    "datum": "2026-12-22T06:01:00+00:00",
    "thema": "Handel",
    "text": "Strateg Lars Skovgaard Andersen fra Danske Bank mener, at usikkerheden omkring AI fortsat præger markedet. Den amerikanske Kongres har vedtaget nye restriktioner på eksport af avancerede halvledere og produktionsudstyr til Kina, hvilket presser teknologiaktierne. I den udvidede handel falder Nasdaq med 1,6 procent, mens S&P 500 falder 0,6 procent. Det brede Stoxx 600 stiger 0,4 procent."
+  },
+  {
+   "titel": "AI skal tænkes ind i markedsføringen af Danmark",
+   "quelle": "standby",
+   "link": "https://standby.dk/ai-skal-taenkes-ind-i-markedsfoeringen-af-danmark/",
+   "datum": "2026-12-22T05:29:00+00:00",
+   "thema": "Danmark",
+   "text": "Det Nationale Turismeforum peger i en ny statusanalyse på, at kunstig intelligens stiller nye krav til markedsføringen af Danmark som feriemål. Turismeomsætningen lå i 2025 på 171 milliarder kroner og 66,6 millioner overnatninger, tæt på målsætningen om 200 milliarder kroner og 74 millioner overnatninger. Analysen peger også på, at medarbejdertilfredsheden skal op fra 69 til 80 procent."
   },
   {
    "titel": "Frykter kunstig intelligens kan svekke tenkeevnen",
@@ -131,7 +162,7 @@
   {
    "titel": "Tesla lukker Cybertruck-produktionen: Nu er den hurtigst solgte brugte pickup i USA",
    "quelle": "Trend",
-   "link": "https://www.msn.com/da-dk/biler/lastbiler/tesla-lukker-cybertruck-produktionen-nu-er-den-hurtigst-solgte-brugte-pickup-i-usa/ar-AA2k6lYK",
+   "link": "https://www.msn.com/da-dk/nyheder/other/tesla-lukker-cybertruck-produktionen-nu-er-den-hurtigst-solgte-brugte-pickup-i-usa/ar-AA2k6lYK",
    "datum": "2026-12-22T01:47:56+00:00",
    "thema": "Selvkørende"
   },
@@ -141,7 +172,7 @@
    "link": "https://jyllands-posten.dk/international/ECE19949111/kina-varsler-modsvar-over-for-usa/",
    "datum": "2026-12-21T23:02:00+00:00",
    "thema": "Handel",
-   "text": "Den amerikanske kongres vedtog mandag lovgivning, der strammer eksportkontrollen med avancerede mikrochips til AI. Loven giver kongressen beføjelser til at kontrollere eksport af avancerede chips og kræver, at virksomheder sporer deres chips for at bekæmpe smugling. USA's allierede skal begrænse salg af chipproduktionsudstyr til Kina. Kina har varslet et resolut modsvar, hvis loven gennemføres."
+   "text": "USA's Kongres har vedtaget et lovforslag, der strammer kontrollen med eksport af avancerede mikrochips til AI. Loven giver Kongressen beføjelser til at styre eksporten og pålægger virksomheder at spore deres chips for at bekæmpe smugling. USA's allierede skal begrænse salg af chipproduktionsudstyr til Kina. Kina varsler et resolut modsvar, og handelsministeriet opfordrer USA til at standse praksissen."
   },
   {
    "titel": "Efter Nvidia-sag: Kongressen vedtager strammere regler for chipsalg",
@@ -164,7 +195,8 @@
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/da/house-passes-ai-chip-export-bill-with-cloud-access-and-security-rules/",
    "datum": "2026-12-21T14:22:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Repræsentanternes Hus stemte 331-0 den 21. december 2026 for skærpet kontrol med eksport af avancerede AI-chips og fjernadgang via cloud. Senatet vedtog det samme den 20. december. Lovforslaget kræver licenser til datacenterchips. Handelsministeriet skal inden for 60 dage udstede regler for fjernadgang. Brian Mast beskriver loven som et middel til at holde avancerede chips som NVIDIAs Blackwell ude af Kina."
   },
   {
    "titel": "Jensen Huang sender besked til ansatte: 'Jeg svigtede jer'",
@@ -202,6 +234,13 @@
    "link": "https://www.berlingske.dk/virksomheder/business-update-nye-tal-afsloerer-en-grusom-sandhed-om-andelsboligmarkedet",
    "datum": "2026-12-21T07:26:00+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "De skulle optimere en chip. I stedet skabte de kunst, poesi og holdt et bryllup",
+   "quelle": "Jyllands-Posten",
+   "link": "https://jyllands-posten.dk/international/ECE19946035/de-skulle-optimere-en-chip-i-stedet-skabte-de-kunst-poesi-og-holdt-et-bryllup/",
+   "datum": "2026-12-21T07:01:00+00:00",
+   "thema": "Danmark"
   },
   {
    "titel": "Mand tiltalt for forsøg på terror ved indkøb af droner",
@@ -706,6 +745,13 @@
    "thema": "Selvkørende"
   },
   {
+   "titel": "Forslag om forbud mod datacentre på Lolland bliver nedstemt",
+   "quelle": "Berlingske",
+   "link": "https://www.berlingske.dk/danmark/forslag-om-forbud-mod-datacentre-paa-lolland-bliver-nedstemt",
+   "datum": "2026-12-17T10:30:00+00:00",
+   "thema": "Danmark"
+  },
+  {
    "titel": "Tesla blokerer robotaxi-service i Texas efter Cybercab-påkørsel af autoværn",
    "quelle": "Yahoo",
    "link": "https://www.yahoo.com/news/us/articles/tesla-blocks-robotaxi-texas-cybercab-181233318.html",
@@ -728,6 +774,13 @@
    "datum": "2026-12-17T09:12:00+00:00",
    "thema": "Danmark",
    "text": "Gymnasieelever skal fremover bruge kortere tid på mundtlige oplæg og mere tid på faglig samtale ved eksamen. Fra skoleåret 2027/2028 må AI bruges som hjælpemiddel ved større skriftlige opgaver, dog ikke til at skrive opgavens tekst. En evaluering fra Syddansk Universitet viser, at 37 procent af eleverne har svært ved at komme i gang uden AI."
+  },
+  {
+   "titel": "Rektorer om ny strakspakke: Tak, men det slutter ikke her",
+   "quelle": "Politiken",
+   "link": "https://politiken.dk/danmark/uddannelse/art11103744/Rektorer-om-ny-strakspakke-Tak-men-det-slutter-ikke-her",
+   "datum": "2026-12-17T08:55:00+00:00",
+   "thema": "Danmark"
   },
   {
    "titel": "Teknikere hos OVHcloud strejker over løn og varme i datacentre",
@@ -899,7 +952,7 @@
    "link": "https://www.unite.ai/da/louisiana-public-service-commission-approves-meta-data-center-power-plan/",
    "datum": "2026-12-16T17:11:00+00:00",
    "thema": "Datacentre",
-   "text": "Louisianas Public Service Commission godkendte den 16. december 2026 den strømforsyningsinfrastruktur, som skal understøtte Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier med cirka 5.300 megawatt ny kapacitet. Entergy Louisiana forventer ifølge eget udsagn, at privatkunderne får en årlig gevinst på omkring 100 dollars. Metas aftale indeholder minimumsbetalinger i 20 år."
+   "text": "Louisianas Public Service Commission har den 16. december 2026 godkendt den strøminfrastruktur, der skal forsyne Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier, som ifølge Entergy Louisiana skal give cirka 5.300 megawatt ny kapacitet. Entergy forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars. Aftalen indeholder minimumsbetalinger i 20 år fra Meta."
   },
   {
    "titel": "Calcore rejser 31 millioner euro til europæiske AI-datacentre",
