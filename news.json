@@ -1,6 +1,67 @@
 {
- "aktualisiert": "2026-12-24T12:49:02.992354+00:00",
+ "aktualisiert": "2026-12-25T12:39:29.267327+00:00",
  "meldungen": [
+  {
+   "titel": "Pony.ai og Uber planlægger over 2000 robotaxier i Europa, Berlin er næste by",
+   "quelle": "e-cars.hu",
+   "link": "https://e-cars.hu/2026/12/25/robotaxi-berlin-verne-pony-ai-uber-2000/",
+   "datum": "2026-12-25T02:50:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Det kinesiske selskab Pony.ai og Uber vil ifølge artiklen sætte over 2000 robotaxier i drift i fem europæiske byer, og Berlin er den næste. Den kroatiske virksomhed Verne skal drive flåden, mens Pony.ai leverer den selvkørende teknologi. Verne har fået en national tysk tilladelse til at teste systemer på niveau fire, og Berlin-testene starter tidligt i 2027."
+  },
+  {
+   "titel": "Tesla Cybercab trækker opmærksomheden væk fra Waymo i 2026",
+   "quelle": "Insider",
+   "link": "https://www.businessinsider.com/waymo-vs-tesla-cybercab-robotaxi-issues-2027-expansion-plans-2026-12",
+   "datum": "2026-12-25T01:39:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Tesla Cybercab begyndte kørsel uden fører i Austin i september og kom til Dallas 19. november og Miami 10. december. Ved midten af december havde Tesla registreret 2.295 køretøjer i Texas. Tesla har ikke oplyst, hvor mange der er tilgængelige til passagerer. Waymo havde over 7.000 biler og 925.000 betalte ture i den foregående uge."
+  },
+  {
+   "titel": "Lucid bygger elbiler og robotaxier på samme samlebånd i Arizona",
+   "quelle": "Báo điện tử VTC News",
+   "link": "https://vtcnews.vn/ben-trong-nha-may-lucid-san-xuat-chung-suv-dien-hang-sang-va-robotaxi-ar1059740.html",
+   "datum": "2026-12-24T20:34:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Lucid bygger både Gravity-elbilen til kunder og robotaxier til Uber på samme samlebånd i Casa Grande i Arizona. Ifølge TechCrunch er den første serieproducerede robotaxi-leverance sendt til Californien. Lucid siger, at bilen ikke kræver store ændringer for at opfylde kravene til selvkørende niveau 4. Gratis kørsel for passagerer er planlagt til at åbne for offentligheden i første kvartal 2027."
+  },
+  {
+   "titel": "Hochul signerer lov som krever at hyperskala-datasentre bidrar til lokalsamfunn",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU3dxVFhqb3NsN1BidXVIeFY4WF9tVXlIN0hmeHRqeHRjb0d6TEJyS0xlbGVReWxMYUcxUHkzQXloeHRzaHM3N1l5enhPeXZIcmdVMUg1OW9GME9iNzFBWTdrdF8wdHdCdkkxc3lBZXNiQVAyaU5jbVFsZlo2ZW9Dcjk3Y1dUeGRSTHN5a0EyLVFHQVhHZ3dmdA?oc=5",
+   "datum": "2026-12-24T20:18:01+00:00",
+   "thema": "Datacentre"
+  },
+  {
+   "titel": "Trump dropper veto mot databrikke-lov",
+   "quelle": "Nettavisen",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFNoSU1MTnN2VjQ3Q1hVTWpBQVdqQ3JIRU9BcXk4cVNIUHd4UjVVT3ZGbjhZMmM1bUxaQ29BNkl1U045QXY3ZzFfTm5QUThtTHp4aWZDcnpPd1Y5eXlQNXdRTURLRnFZSGpJN2pTZmd1a293c2k0S0JaSkFTeHhvbnpicmJ1SDVaUWRQNmxSYm5hOHAyMjZ5LU5NMHFhUHdCdnpIelM2cldLVmxSZnRUVXZKOFFwODM0Y3c?oc=5",
+   "datum": "2026-12-24T19:50:41+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Trump vil underskrive chiplov trods frygt for handelskrig",
+   "quelle": "DR",
+   "link": "https://www.dr.dk/nyheder/udland/trump-vil-underskrive-chiplov-trods-frygt-handelskrig",
+   "datum": "2026-12-24T10:43:00+00:00",
+   "thema": "Handel",
+   "text": "USA's præsident Donald Trump vil underskrive et lovforslag om strammere kontrol med eksport af avancerede mikrochips og chipproduktionsudstyr, så snart det sendes til ham. Han mener, at loven vil skabe mange problemer. Kina har varslet et modsvar, og ifølge Reuters overvejer landet restriktioner på sjældne jordarter, herunder et totalt eksportforbud. Formanden for EU-Kommissionen har kritiseret lovforslaget."
+  },
+  {
+   "titel": "Datacentre på havet kan mindske miljøskader, hævder virksomheder",
+   "quelle": "The Guardian",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+   "datum": "2026-12-24T06:07:00+00:00",
+   "thema": "Datacentre",
+   "text": "Virksomheder, der bygger datacentre på havet, hævder, at det kan mindske skaderne fra datacentre på land. Eksperter peger på lokale risici for fugle og hvaler. Panthalassa bygger flydende noder drevet af bølgeenergi. Pilotnoden skal ifølge selskabet ud i Stillehavet i januar. CEO'en håber dog på tusindvis af noder i den sydlige halvkugle."
+  },
+  {
+   "titel": "Tech-boss advarer mod akut situation: AI er nu »klogere end mennesker på flere vigtige områder«",
+   "quelle": "Berlingske",
+   "link": "https://www.berlingske.dk/business/tech-boss-advarer-mod-akut-situation-aier-nu-klogere-end-mennesker-paa-flere-vigtige-omraader",
+   "datum": "2026-12-24T04:05:00+00:00",
+   "thema": "Danmark"
+  },
   {
    "titel": "Havbaserede datacentre skal ifølge virksomheder mindske miljøskader",
    "quelle": "AOL.co.uk",
@@ -45,7 +106,8 @@
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/da/asml-to-lobby-for-chip-tool-servicing-in-china-under-match-act/",
    "datum": "2026-12-23T09:08:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "ASML planlægger ifølge CNBC at lobbye hos amerikanske lovgivere for at ændre implementeringen af MATCH Act. Målet er at bevare servicering af chipmaskiner, der allerede står i Kina, og at få eksportlicenser vurderet fra sag til sag. Loven er endnu ikke vedtaget. ASML siger i en udtalelse, at den kan svække virksomhedens evne til at servicere maskinerne i Kina."
   },
   {
    "titel": "Europas AI-håb er blevet taget som gidsel af USA. Nu står Trump med en ny hovedpine",
@@ -165,7 +227,7 @@
    "link": "https://www.computerworld.dk/live/45/dagens-it-nyheder-22-december-2026/?art=298261",
    "datum": "2026-12-22T07:00:00+00:00",
    "thema": "Datacentre",
-   "text": "Intel har ifølge artiklen vundet flere store salgsaftaler for sine nye AI-chips til Kina. Aftalerne løber op til en værdi på mellem 16 og 22 milliarder dollar. Kunder som ByteDance, Alibaba og Tencent skal have forpligtet sig til at købe over 2 millioner Crescent Island-chips. Intel er i dialog med flere kinesiske selskaber om flere ordrer, fortæller kilder til Reuters."
+   "text": "Intel har ifølge artiklen vundet flere store salgsaftaler for sine nye AI-mikrochips til Kina, med en samlet værdi på mellem 16 og 22 milliarder dollar. Kunderne omfatter ByteDance, Alibaba og Tencent, som har forpligtet sig til at købe over 2 millioner Crescent Island-chips. Ifølge kilder til Reuters er Intel i dialog om yderligere ordrer."
   },
   {
    "titel": "Strateg om fornyet salgspres: 'AI-usikkerheden ser ikke ud til at gå på juleferie'",
@@ -239,7 +301,7 @@
   {
    "titel": "Tesla lukker Cybertruck-produktionen: Nu er den hurtigst solgte brugte pickup i USA",
    "quelle": "Trend",
-   "link": "https://www.msn.com/da-dk/biler/lastbiler/tesla-lukker-cybertruck-produktionen-nu-er-den-hurtigst-solgte-brugte-pickup-i-usa/ar-AA2k6lYK",
+   "link": "https://www.msn.com/da-dk/nyheder/other/tesla-lukker-cybertruck-produktionen-nu-er-den-hurtigst-solgte-brugte-pickup-i-usa/ar-AA2k6lYK",
    "datum": "2026-12-22T01:47:56+00:00",
    "thema": "Selvkørende"
   },
@@ -250,6 +312,14 @@
    "datum": "2026-12-21T22:11:00+00:00",
    "thema": "Handel",
    "text": "Repræsentanternes Hus har stemt for et lovforslag med 331 stemmer for og ingen imod, og Senatet har allerede vedtaget det. Forslaget indebærer et forbud mod salg af de mest avancerede AI-chips til Kina og andre omfattede lande. Visse eksporterede chips skal have sikkerhedsmekanismer, så deres placering kan kontrolleres. Loven afventer nu præsident Donald Trumps underskrift."
+  },
+  {
+   "titel": "Kina varsler modsvar efter amerikansk eksportkontrol med mikrochips",
+   "quelle": "Berlingske",
+   "link": "https://www.berlingske.dk/internationalt/kina-varsler-modsvar-efter-amerikansk-eksportkontrol-med-mikrochips",
+   "datum": "2026-12-21T21:57:00+00:00",
+   "thema": "Handel",
+   "text": "Den amerikanske Kongres har vedtaget lovgivning, der strammer eksportkontrollen med avancerede mikrochips. Lovforslaget giver Kongressen beføjelser til at kontrollere eksporten af avancerede chips og kræver, at virksomheder sporer deres chips for at bekæmpe smugling. USA's allierede skal begrænse salg af chipudstyr til Kina. Kina varsler et resolut modsvar og siger, at det vil forsvare sin suverænitet og sikkerhed."
   },
   {
    "titel": "Kongressen strammer eksportkontrol med mikrochips efter Nvidia-skandale",
@@ -319,6 +389,13 @@
    "text": "Google har ifølge artiklen købt en grund i Danmark for et trecifret millionbeløb. Det er angiveligt ikke afgjort, om der skal opføres et datacenter på grunden. I 2020 etablerede techgiganten et stort datacenter i Taulov ved Fredericia. Virksomheden arbejder også på at udvide anlægget med en hal på 30.000 kvadratmeter."
   },
   {
+   "titel": "Business-update: Nye tal afslører en grusom sandhed om andelsboligmarkedet",
+   "quelle": "Berlingske",
+   "link": "https://www.berlingske.dk/virksomheder/business-update-nye-tal-afsloerer-en-grusom-sandhed-om-andelsboligmarkedet",
+   "datum": "2026-12-21T07:26:00+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "De skulle optimere en chip. I stedet skabte de kunst, poesi og holdt et bryllup",
    "quelle": "Jyllands-Posten",
    "link": "https://jyllands-posten.dk/international/ECE19946035/de-skulle-optimere-en-chip-i-stedet-skabte-de-kunst-poesi-og-holdt-et-bryllup/",
@@ -353,7 +430,7 @@
    "link": "https://www.tv2ostjylland.dk/aarhus/aarhus-forskere-giver-nanorobot-panser-fbc21",
    "datum": "2026-12-21T01:44:00+00:00",
    "thema": "Robotter",
-   "text": "Forskere ved Aarhus Universitet har lavet en lille robot af RNA med et panser af fluor. Universitetet skriver på LinkedIn, at robotten stadig kunne lyse grønt efter en halv time med enzymer, der ellers klipper RNA over på få minutter. Panseret blev afprøvet i søvand. Forskerne håber at bruge robotter til at lede efter tegn på sygdom i blodprøver."
+   "text": "En meget lille RNA-robot kunne stadig lyse grønt efter en halv time med enzymer, som normalt klipper RNA i stykker på få minutter. Et panser af fluor gør den mere holdbar. Forskerne testede panseret i vand fra en sø i Universitetsparken. På sigt håber de at bruge lignende robotter til at lede efter tegn på sygdom i blodprøver."
   },
   {
    "titel": "12 afsindige AI-episoder, der gjorde 2026 til et vildt år for kunstig intelligens",
@@ -582,237 +659,6 @@
    "datum": "2026-12-18T16:00:00+00:00",
    "thema": "Datacentre",
    "text": "Artiklen beskriver, at AI og højtydende computere gør kølingen af datacentre mere krævende, så traditionel luftkøling ikke længere er tilstrækkelig. Direkte væskekøling af processorer og grafikkort får derfor større betydning. Will Dutcher fra Viega peger på standardiserede, forudfabrikerede komponenter. Virksomheden hævder, at dens rørteknologi kan forbedre installationen og reducere lækagepunkter. Ombygning af ældre anlæg giver særlige udfordringer."
-  },
-  {
-   "titel": "Lovforslag skal give gennemsigtighed om AI-datacentres elforbrug og vandforbrug",
-   "quelle": "langworthy.house.gov",
-   "link": "https://langworthy.house.gov/media/press-releases/congressman-langworthy-senator-gallego-introduce-bipartisan-legislation-bring",
-   "datum": "2026-12-18T11:40:00+00:00",
-   "thema": "Datacentre",
-   "text": "Den amerikanske kongresmand Nick Langworthy og senator Ruben Gallego har fremsat et lovforslag, HR 11554, om gennemsigtighed i AI-datacentres energi og vandforbrug. Loven ville kræve, at ejere og operatører årligt indberetter deres elforbrug og vandforbrug til Energy Information Administration. Forslaget skal ifølge politikerne give beslutningstagere, forsyningsselskaber og lokalsamfund et billede af, hvad efterspørgslen betyder for elpriser, netstabilitet og vandforsyning."
-  },
-  {
-   "titel": "Lovforslag om gennemsigtighed i AI-datacentres energi- og vandforbrug",
-   "quelle": "langworthy.house.gov",
-   "link": "https://langworthy.house.gov/media/press-releases/congressman-langworthy-senator-gallego-introduce-bipartisan-legislation-bring",
-   "datum": "2026-12-18T11:40:00+00:00",
-   "thema": "Datacentre",
-   "text": "Kongresmand Nick Langworthy og senator Ruben Gallego har fremsat et tværpolitisk lovforslag, HR 11554, om gennemsigtighed i AI-datacentres forbrug af elektricitet og vand. Forslaget mangler standardiseret rapportering, hvilket gør det svært for myndigheder og lokalsamfund at vurdere effekterne. Loven ville kræve, at ejere og operatører årligt rapporterer deres elforbrug og vandforbrug til Energy Information Administration."
-  },
-  {
-   "titel": "Lovforslag i USA skal øge gennemsigtigheden om datacentres strøm- og vandforbrug",
-   "quelle": "langworthy.house.gov",
-   "link": "https://langworthy.house.gov/media/press-releases/congressman-langworthy-senator-gallego-introduce-bipartisan-legislation-bring",
-   "datum": "2026-12-18T11:40:00+00:00",
-   "thema": "Datacentre",
-   "text": "Den amerikanske kongresmand Nick Langworthy og senator Ruben Gallego har fremsat et tværpolitisk lovforslag, HR 11554, om større gennemsigtighed i elforbrug og vandforbrug fra datacentre til kunstig intelligens. Forslaget ville kræve, at ejere og driftsansvarlige årligt indberetter forbruget til Energy Information Administration. Ifølge de to politikere gør manglende standardiseret rapportering det svært at vurdere konsekvenserne for elpriser og vandtilgængelighed."
-  },
-  {
-   "titel": "Lovforslag skal øge gennemsigtigheden i AI-datacentres energi- og vandforbrug",
-   "quelle": "langworthy.house.gov",
-   "link": "https://langworthy.house.gov/media/press-releases/congressman-langworthy-senator-gallego-introduce-bipartisan-legislation-bring",
-   "datum": "2026-12-18T11:40:00+00:00",
-   "thema": "Datacentre",
-   "text": "Kongresmedlem Nick Langworthy og senator Ruben Gallego har fremlagt et tværpolitisk lovforslag, HR 11554. Den skal skabe gennemsigtighed om elektricitets- og vandforbruget i AI-datacentre. Ejere og operatører skal årligt indberette forbruget til Energy Information Administration. Forslaget begrundes med, at manglende standardiseret rapportering gør det svært for beslutningstagere, forsyningsselskaber og lokalsamfund at vurdere konsekvenserne for elpriser, netstabilitet og vandforsyning."
-  },
-  {
-   "titel": "Financial Times: – Fabrikkgulvet er AI-teknologiens neste frontlinje",
-   "quelle": "Finansavisen",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRlRlU3hkRnRmM3pIei1LcTVrSUFFVmJReEEzeTZYaHliX0J4X296VkhRNlI2MEtJTFFhUTQxdHNSSUJWTjR2RVpuSDhTbTQ0UWhCNElOMUpfUmV2MTFodU9BOXBaR1RNSHZZblgwT3ZYRHJzSDBRQjRzYURkYlpVc2xTcFFaMkFqU2hVRnNYOVNPUmpKbTJXcDJhRjNaY2h4eWFUa1Mwd00yT0d4aWN5VjN2M25YcmkwdjZDMQ?oc=5",
-   "datum": "2026-12-18T07:42:33+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Tilmeld dig vores nyhedsbrev",
-   "quelle": "TechRadar",
-   "link": "https://global.techradar.com/da-dk/home/robot-vacuums/roborock-holder-juleudsalg-spar-op-til-4-800-kroner-pa-to-robotstovsugere",
-   "datum": "2026-12-18T05:37:00+00:00",
-   "thema": "Pleje og hjem"
-  },
-  {
-   "titel": "Hyundais plan om et AI-datacenter i Saemangeum vokser til omkring 10 billioner KRW",
-   "quelle": "Unite.AI",
-   "link": "https://www.unite.ai/da/hyundais-saemangeum-ai-data-center-plan-grows-to-about-krw-10-trillion/",
-   "datum": "2026-12-18T05:33:00+00:00",
-   "thema": "Datacentre",
-   "text": "Hyundai Motor Groups investering i et AI-datacenter i Saemangeum er ifølge artiklen steget fra 5,8 billioner KRW til cirka 10 billioner KRW. Aftalerne, underskrevet 18. december 2026, fordeler ansvaret for byggeri, drift og GPU-baserede computertjenester. Byggeriet er planlagt til marts 2027 og skal støtte forskning i autonom kørsel og robotteknologi. Hyundai sigter mod at færdiggøre det i 2029."
-  },
-  {
-   "titel": "Medieforlig begrænser brug af kunstig intelligens hos støttede medier",
-   "quelle": "B.T.",
-   "link": "https://www.bt.dk/politik/medieforlig-begraenser-brug-af-kunstig-intelligens-hos-stoettede-medier",
-   "datum": "2026-12-18T02:40:00+00:00",
-   "thema": "Danmark",
-   "text": "Medieforliget for 2027-2030 stiller krav om, at medier med statsstøtte oplyser, hvordan de bruger kunstig intelligens. Hvis de overvejende udgiver indhold genereret af teknologien, kan de udelukkes fra mediestøtte. Medierne skal årligt erklære, at indholdet er underlagt menneskelig redaktionel kontrol. En model for brugen skal udvikles i 2027. Fra 2028 samles tre støtteordninger i én på 481 millioner kroner årligt."
-  },
-  {
-   "titel": "Warren kritiserer Lutnick i sag om Nvidia-chips til Kina",
-   "quelle": "The Times of India",
-   "link": "https://timesofindia.indiatimes.com/videos/international/and-you-provide-refreshments-warren-rips-lutnick-over-nvidia-china-chip-scandal/videoshow/136840064.cms",
-   "datum": "2026-12-18T02:32:00+00:00",
-   "thema": "Robotter",
-   "text": "Elizabeth Warren kritiserede handelsminister Howard Lutnick under en høring i Senatets bankudvalg om Nvidia-chipskandalen. Hun beskyldte ham for at skyde skylden over på andre, mens milliarder af dollars angiveligt nåede Kina. Lutnick pegede på finansminister Scott Bessent og handelsrepræsentant Jamieson Greer og mente, at andre traf de centrale Kina-beslutninger. Warren kaldte ham en risiko for den nationale sikkerhed."
-  },
-  {
-   "titel": "Kina indfører identitetskode på 20 tegn til hver robot",
-   "quelle": "no.martincid",
-   "link": "https://no.martincid.com/technology-no/kina-vil-gi-hver-robot-en-livslang-id-kode-pa-20-tegn/",
-   "datum": "2026-12-18T02:10:00+00:00",
-   "thema": "Handel",
-   "text": "Kinas øverste markedstilsynsmyndighed har godkendt en national standard, der giver hver robot en egen identitetskode på 20 tegn. Koden gemmes i en sikker chip og trykkes på maskinen. Registreringen er frivillig foreløbig, men ministeriet for industri og informationsteknologi har foreslået at gøre den obligatorisk. Ifølge Den internationale robotføderation har Kina over to millioner industriroboter, cirka 40 procent af verdens antal."
-  },
-  {
-   "titel": "Kina godkender identitetskode på 20 tegn til hver robot",
-   "quelle": "no.martincid",
-   "link": "https://no.martincid.com/technology-no/kina-vil-gi-hver-robot-en-livslang-id-kode-pa-20-tegn/",
-   "datum": "2026-12-18T02:10:00+00:00",
-   "thema": "Handel",
-   "text": "Kinas statslige myndighed for markedsregulering har godkendt en national standard, der giver hver robot sin egen identitetskode på 20 tegn. Koden skal ligge på en sikker chip i maskinen og være trykt synligt på kroppen. Registreringen er foreløbig frivillig, men industriministeriet har foreslået at gøre den obligatorisk. Ifølge Den Internationale Robotføderation har Kina over to millioner industriroboter."
-  },
-  {
-   "titel": "Kina vil give hver robot en livslang ID-kode på 20 tegn",
-   "quelle": "no.martincid",
-   "link": "https://no.martincid.com/technology-no/kina-vil-gi-hver-robot-en-livslang-id-kode-pa-20-tegn/",
-   "datum": "2026-12-18T02:10:00+00:00",
-   "thema": "Handel",
-   "text": "Kinas øverste markedstilsynsmyndighed har godkendt en national standard, som giver hver robot en egen identitetskode. Koden gemmes på en sikker chip i maskinen, trykkes på kroppen og gengives som QR-kode eller elektronisk chip. Den skal kunne spore robotten tilbage til producent, model og produktionsmåned. Registreringen er foreløbig frivillig, men et ministerium har foreslået at gøre den obligatorisk."
-  },
-  {
-   "titel": "Kina indfører ID-kode på 20 tegn til hver robot",
-   "quelle": "no.martincid",
-   "link": "https://no.martincid.com/technology-no/kina-vil-gi-hver-robot-en-livslang-id-kode-pa-20-tegn/",
-   "datum": "2026-12-18T02:10:00+00:00",
-   "thema": "Handel",
-   "text": "Kinas markedstilsyn har godkendt en national standard, der giver hver robot en identitetskode på 20 tegn. Koden gemmes i en sikker chip, trykkes på robotten og står i dokumenter. Den skal kunne spore maskinen tilbage til producent, model og produktionsmåned. Formålet er at gøre det tydeligt, hvem der har ansvaret, når en maskine svigter. Registreringen er foreløbig frivillig."
-  },
-  {
-   "titel": "Kina vil give hver robot en livslang ID-kode på 20 tegn",
-   "quelle": "no.martincid",
-   "link": "https://no.martincid.com/technology-no/kina-vil-gi-hver-robot-en-livslang-id-kode-pa-20-tegn/",
-   "datum": "2026-12-18T02:10:00+00:00",
-   "thema": "Handel",
-   "text": "Kinas øverste markedstilsyn har godkendt en national standard, som giver hver robot sin egen identitetskode på 20 tegn. Koden gemmes på en sikker chip i maskinen og trykkes på kabinettet. Den angiver blandt andet producent, produkt og produktionstidspunkt. Registreringen er frivillig foreløbig, men industriministeriet har foreslået at gøre den obligatorisk. Kina har over to millioner industrirobotter."
-  },
-  {
-   "titel": "Kina vil gi hver robot en livslang ID-kode på 20 tegn",
-   "quelle": "no.martincid",
-   "link": "https://no.martincid.com/technology-no/kina-vil-gi-hver-robot-en-livslang-id-kode-pa-20-tegn/",
-   "datum": "2026-12-18T02:10:00+00:00",
-   "thema": "Handel",
-   "text": "Kinas øverste markedstilsynsmyndighed har godkendt en national standard, der giver hver robot en egen identitetskode på 20 tegn. Koden gemmes på en sikker chip i maskinen og trykkes på kabinettet. Registreringen er foreløbig frivillig, men Industri- og informationsteknologiministeriet har foreslået at gøre den obligatorisk med en national database. Koden kan spore en maskine tilbage til producent, model og byggemåned."
-  },
-  {
-   "titel": "Lolland pauser planerne om datacentre på øen",
-   "quelle": "Politiken",
-   "link": "https://politiken.dk/danmark/art11105363/Lolland-pauser-planerne-om-datacentre-p%C3%A5-%C3%B8en",
-   "datum": "2026-12-18T02:00:00+00:00",
-   "thema": "Danmark",
-   "text": "Et flertal i Lolland Kommunes byråd har sat planerne om datacentre på pause, mens de venter på regeringens nationale strategi for datacentre, som ventes inden nytår. Strategien skal vurdere, hvor centrene placeres, så de bedst gavner energinettet og lettest kan forsynes med vedvarende energi. Et datacenter lagrer og driver virksomheders servere og kræver store mængder strøm, nødstrøm og køling."
-  },
-  {
-   "titel": "WeRide starter produktion af højrestyret robotaxi",
-   "quelle": "The Manila Times",
-   "link": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/weride-unveils-the-worlds-first-mass-produced-right-hand-drive-robotaxi-expanding-its-global-market-reach/2494191",
-   "datum": "2026-12-18T01:48:00+00:00",
-   "thema": "Selvkørende",
-   "text": "WeRide har meddelt, at den første fabriksmonterede og masseproducerede robotaxi med højrestyret rat, GXR, er kommet af produktionslinjen. Selskabet siger, at det er det første selskab inden for selvkørende kørsel med fabriksmonterede robotaxier i både venstre- og højrestyrede udgaver. Første udrulning sker i Singapore og Hong Kong. WeRide forventer 200-300 køretøjer i 2027 og op til titusindvis i 2032."
-  },
-  {
-   "titel": "5 bemerkelsesverdige robotstøvsugere under 10 millioner VND",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYzhjc2NBMEk0YThNeWZ5Mnk2OE16aFVMVlJuN0ZuS3hacXNxSEgteTNOWHlKZ1BZUlRsQlByTWJSajhJeXVnei1MY3htTkp1aTJaMGdubGd6NC1iVFhQbDRFS0lyVGhJN2lOUzB1N0ZfQ0VmNVM5ZE02ODlOejJzOV90UEpZdw?oc=5",
-   "datum": "2026-12-18T01:25:19+00:00",
-   "thema": "Pleje og hjem"
-  },
-  {
-   "titel": "Kina godkender unikke identifikationsnumre til robotter",
-   "quelle": "India Today",
-   "link": "https://www.indiatoday.in/technology/news/story/china-is-struggling-to-track-millions-of-its-robots-to-put-unique-ids-on-each-of-them-3064014-2026-12-18",
-   "datum": "2026-12-17T23:54:00+00:00",
-   "thema": "Robotter",
-   "text": "Kina har godkendt en national ordning, der tildeler hvert robotapparat et unikt 20-tegns identifikationsnummer. Ordningen træder i kraft i februar 2027, og registreringen er indledningsvis frivillig, selvom ministeriet for industri og informationsteknologi har foreslået, at den bliver obligatorisk. Nummeret viser producent, robottype og den enkelte enhed. Kina installerede ifølge International Federation of Robotics 354.000 nye industrielle robotter i 2025."
-  },
-  {
-   "titel": "Roborock rykker ind på Fisketorvet med robotdemoer og ekstra rabat på to modeller",
-   "quelle": "RalleKJ Content",
-   "link": "https://www.msn.com/da-dk/teknologi/forbrugerelektronik/roborock-rykker-ind-p%C3%A5-fisketorvet-med-robotdemoer-og-ekstra-rabat-p%C3%A5-to-modeller/ar-AA2jPCG2",
-   "datum": "2026-12-17T23:16:10+00:00",
-   "thema": "Pleje og hjem"
-  },
-  {
-   "titel": "Lutnick foreslår regel som skal deaktivere AI-brikker smuglet til Kina",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLWxlM053clpvY0dnM3k5anZ3cDBOODFMUU95eDlsbmdvdUxMZ2FRNndrYUM5eTJuMGltQlVYZG8zZ3Vnd0pqRTBUZ3BvOVhXUFZ1aW1rUXYtS24zMnVoX0RDdEhKOXFzX1NzdFd4MVU4V1doYzVDWHhsXzZXMWdveHNCS241Rm4ydmVSMGg2bw?oc=5",
-   "datum": "2026-12-17T20:17:09+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Lutnick foreslår regel for å deaktivere KI-brikker smuglet til Kina",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLWxlM053clpvY0dnM3k5anZ3cDBOODFMUU95eDlsbmdvdUxMZ2FRNndrYUM5eTJuMGltQlVYZG8zZ3Vnd0pqRTBUZ3BvOVhXUFZ1aW1rUXYtS24zMnVoX0RDdEhKOXFzX1NzdFd4MVU4V1doYzVDWHhsXzZXMWdveHNCS241Rm4ydmVSMGg2bw?oc=5",
-   "datum": "2026-12-17T20:17:09+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Deloitte-konsulent automatiserede nedtagning af 22.000 serverracks",
-   "quelle": "International Business Times Singapore",
-   "link": "https://www.ibtimes.sg/what-twenty-two-thousand-rack-decommissions-one-helper-actually-taught-her-97711",
-   "datum": "2026-12-17T20:04:00+00:00",
-   "thema": "Datacentre",
-   "text": "Deloitte-konsulenten Drashti Patel fortæller, at automatisering af de regelbaserede trin i nedtagning af racks i et datacenter reducerede den manuelle indsats med over 50 procent. Ifølge hendes opgørelse faldt tiden pr. rack fra cirka 95 til cirka 45 timer. Hun anslår, at cyklussen sparede cirka 114.800 timer. Hendes team udfasede 22.000 racks for en hyperscale-kunde."
-  },
-  {
-   "titel": "Automatisering skærer over halvdelen af arbejdet ved nedlukning af racks",
-   "quelle": "International Business Times Singapore",
-   "link": "https://www.ibtimes.sg/what-twenty-two-thousand-rack-decommissions-one-helper-actually-taught-her-97711",
-   "datum": "2026-12-17T20:04:00+00:00",
-   "thema": "Datacentre",
-   "text": "Deloitte-konsulenten Drashti Patel har automatiseret de regelbaserede trin i nedlukning af datacenterracks. Ifølge hende reducerede det den manuelle indsats med over 50 procent. Nedlukning af et rack faldt fra ca. 95 til ca. 45 timer. Et program med to personer udfasede 22.000 racks hos en hyperscale-kunde. Undtagelser, migrationer og dialog med driftsteams forblev menneskelige opgaver."
-  },
-  {
-   "titel": "Hva en suksessrate på 96 % ikke forteller deg om humanoide roboter",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GT0JIbjJ6RThDZnVaY0xNQkN2UmV4cV9KNTBKTTNvcWJBTC1pbWMzaFRFa1hVNGwtUTRnM3pGLTJYNUxQMVVaZkNfZmVFLURCbEJvQzEtckM1b3VRZ2xHdzZWVGJqaXJOa2k0SEhnN3Zydm82cW13eg?oc=5",
-   "datum": "2026-12-17T19:14:31+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Robotten passer under sofaen. Hvor skal du gøre af stationen?",
-   "quelle": "Ekstra Bladet",
-   "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/robotstoevsuger-station-plads-lille-hjem-2027/",
-   "datum": "2026-12-17T16:00:00+00:00",
-   "thema": "Pleje og hjem",
-   "text": "Artiklen giver råd om, hvor en robotstøvsuger og dens ladestation bedst placeres i hjemmet. Stationen kræver ofte plads i entréen. Før man måler frihøjden under møblerne, bør man finde stedet, hvor robotten lades, tømmes og eventuelt får vand. Teksten nævner modeller fra Roomba, Eufy og Roborock og peger på stik, friplads og vandtanke."
-  },
-  {
-   "titel": "Tesla Cybercab udstilles i Johor Bahru fra 18. december 2026",
-   "quelle": "SoyaCincau",
-   "link": "https://soyacincau.com/2026/12/19/tesla-cybercab-showcase-mid-valley-soutkey-johor-bahru/",
-   "datum": "2026-12-17T16:00:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Den selvkørende Tesla Cybercab vises fra 18. december 2026 i Tesla Experience Centre i The Mall, Mid Valley Southkey i Johor Bahru. Bilen har hverken rat, speeder eller bremsepedaler. Ifølge Tesla Malaysia får deltagere, der tager en guidet rundvisning eller prøvekører en Model 3, Model Y eller Model Y L, en overraskelsesgave. Varigheden er endnu ikke oplyst."
-  },
-  {
-   "titel": "Lutnick gav de andre skylden for Nvidia-kaos",
-   "quelle": "Politiken",
-   "link": "https://politiken.dk/internationalt/art11103284/Lutnick-gav-de-andre-skylden-for-Nvidia-kaos",
-   "datum": "2026-12-17T13:44:00+00:00",
-   "thema": "Handel",
-   "text": "USA's handelsminister Howard Lutnick blev spurgt i Senatet, hvordan Nvidia-chips kom uden om eksportforbuddet og ind i Kina. Ifølge artiklen pegede han på andre frem for sig selv og sagde, at andre havde gjort noget forkert. Resten af teksten består af abonnementstilbud og andet indhold uden for historien."
-  },
-  {
-   "titel": "Reuters: Senatet vil innkalle Nvidias styreleder til høring",
-   "quelle": "Radio Haugaland",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM3lGT2hwZmloVzA5TWlIZms5MHRScHVZbXd1MGEteGYyeUhNMnRaUm9UNWgzQmRYTFZOU2xBeUZ3XzZUb0NyODBqbXptNkYtTG9Ca0hSWFduYlRrSHNQX2dudlN4WGVjYmZkTk1NcHBtY2NVZG9RVWMyVmZ3emt4SkctNA?oc=5",
-   "datum": "2026-12-17T13:32:11+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Handelsministeren i Nvidia-grilling",
-   "quelle": "NRK",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RbWstRnA2SDVBb2d0UmVKdXZlNEVIZkNkX3MycFZ0cEdfcjlGM3RENzBKcVdnNEs3VnpTOF9OaTlhbXFHdHhDend4cDRZSDR6TTlVNjBYYVVuakJ0cTJFWHFJV3VZalg4WTg0dzBmV1FLUVpISVRHYks0OA?oc=5",
-   "datum": "2026-12-17T13:17:30+00:00",
-   "thema": "Handel"
   }
  ]
 }

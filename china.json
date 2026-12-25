@@ -1,6 +1,26 @@
 {
- "aktualisiert": "2026-12-24T11:56:59.521525+00:00",
+ "aktualisiert": "2026-12-25T11:48:31.589067+00:00",
  "meldungen": [
+  {
+   "titel": "Light Origins præsenterer LightManip-0, en model til mange robottyper",
+   "text": "Virksomheden Light Origins præsenterede LightManip-0 den 24. december. Modellen skal kunne styre robotter med forskellig konstruktion og kan ifølge virksomheden fungere uden særskilt træning til hver enkelt opgave. Udviklere og forskere kan desuden bruge en offentlig testversion af programmeringsgrænsefladen. Modellet behandler instruktion, kamerabillede og plan i rækkefølge, hvorefter nye billeder og bevægelsestrin skiftes til at følge efter hinanden. En oversætterkomponent omdanner bevægelser til tal og tilbage til robotkommandoer. Ifølge virksomheden opnåede en version i gennemsnit 43,8 procent succes på seks opgaver i tre digitale modeller af robotter med to arme. Den bedste sammenligningsværdi lå på 19,9 procent. I en intern simulation hos virksomheden steg succesraten ved forstærkningslæring fra 50,9 procent med den hidtil bedste metode til 67,1 procent.",
+   "art": "KI und Chips",
+   "bild": "werkbank",
+   "original": "Light Origins Unveils LightManip-0, a Generalist Manipulation Model for Cross-Embodiment Robots",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/light-origins-lightmanip-0-generalist-robot-manipulation-model",
+   "datum": "2026-12-25T06:54:11+00:00"
+  },
+  {
+   "titel": "Phancy udgiver planlægningsmodellen Phai-E1 for robotter som open source",
+   "text": "Phancy, tidligere 4Paradigm, har udgivet planlægningsmodellen Phai-E1 og gjort den tilgængelig som open source-model. Den har 4 milliarder parametre og er beregnet til at køre lokalt på enheder uden netforbindelse. Ifølge modelkortet er den baseret på Qwen3.5-4B Instruct. Ifølge virksomheden blev den trænet med over 100.000 bevægelsesforløb fra rigtige robotter samt simuleringsdata. Modellen planlægger opgaver, opdeler dem i deltrin og sender kommandoer videre til andre programmer, for eksempel bevægelsesplanlæggere eller modeller for billede, sprog og handling. Den styrer ikke motorerne direkte. Melder udførelsen en fejl, tilpasser den planen. Sammen med den åbne model Pi0.5 steg succesraten i fire delprøver af LIBERO ifølge virksomheden fra 0,53 til 0,75, uden at Pi0.5 blev efteruddannet. Phancy anbefaler menneskelig kontrol og sikkerhedsforanstaltninger ved rigtige robotter.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "Phancy Open-Sources Phai-E1, a 4B On-Device Planner for Robot Task Planning",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/phancy-phai-e1-4b-on-device-robot-planner-open-source",
+   "datum": "2026-12-25T06:54:08+00:00"
+  },
   {
    "titel": "Moonshot AI opbygger team for fysisk KI og tester robotarme",
    "text": "Den kinesiske KI-udvikler Moonshot AI, bag chatbotten Kimi, har ifølge LatePost opbygget et forskningsteam for fysisk KI. Der er tale om KI-systemer, som arbejder i en robotkrop. Kerneteamet tæller omkring 10 personer, og mange af dem kommer fra et team, der arbejder med tekst-, billed- og lydmodeller. Virksomheden har anskaffet robotarme, en 3D-printer og et eget testlokale. Her undersøger den, om en generel sprogmodel kan styre robotarme, for eksempel når de skriver eller flytter genstande. Træningsdata skal komme fra computersimuleringer og fra optagelser af rigtige robotter. En ny forsker har tidligere arbejdet med styringsprogrammer til avancerede robothænder. Ifølge en tidligere rapport fra magasinet Caijing søger virksomheden i det stille målrettet efter fagfolk med erfaring fra rigtige robotter.",
