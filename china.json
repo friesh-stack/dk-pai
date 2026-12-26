@@ -1,6 +1,36 @@
 {
- "aktualisiert": "2026-12-25T11:48:31.589067+00:00",
+ "aktualisiert": "2026-12-26T11:16:24.712158+00:00",
  "meldungen": [
+  {
+   "titel": "ACE Robotics præsenterer tre robotter med to hjerner",
+   "text": "ACE Robotics fra Shanghai præsenterede den 25. december tre robotter: XiaoMan, XiaoXin og XiaoTu. Alle tre bruger to styringsniveauer. En generel model forstår opgaver og planlægger dem. En anden model, Kairos 3.2, registrerer omgivelserne og styrer bevægelserne direkte i enheden. Ifølge China Youth Daily er tilslutningen til Huawei Cloud gennemført. XiaoMan er beregnet til små butikker. Ifølge C114 arbejder ACE Robotics sammen med en operatør om at sætte flere tusinde robotter i drift. XiaoXin skal håndtere hotellinned, da omkring 80 procent af behovet opstår om natten. XiaoTu er en firbenet robot til patruljering og bypleje. Ifølge C114 har den allerede været i brug i Shanghai og Tianjin.",
+   "art": "KI und Chips",
+   "bild": "laden",
+   "original": "ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/ace-robotics-xiaoman-xiaoxin-xiaotu-robots-dual-brain-architecture",
+   "datum": "2026-12-26T07:11:27+00:00"
+  },
+  {
+   "titel": "Kina: Over 90 procent af de globale leverancer af humanoide robotter i 2026",
+   "text": "Ifølge en rapport fra et kinesisk forskningsinstitut har Kina nået en ny rekord i produktionen af humanoide robotter i 2026. Andelen af de globale leverancer ligger over 90 procent. I første halvår var der over 400 færdige modeller af humanoide robotter, og produktionen lå på mere end 40.000 stk. For hele året forventes en produktion på over 100.000 enheder. Nøgledele som servomotorer, præcisionsgear og sensorer fremstilles i stigende grad i landet. I de første ni måneder blev der eksporteret næsten 17.000 intelligente robotter til en værdi af 1,417 milliarder yuan. Eksperter forventer, at masseproduktion fra 2027 sænker omkostningerne yderligere. Industri og lagerlogistik kan blive de første til at tjene penge. Et boom i kommerciel brug forventes efter 2030.",
+   "art": "Humanoide",
+   "bild": "halle",
+   "original": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/047/869.htm",
+   "datum": "2026-12-26T06:02:19+00:00"
+  },
+  {
+   "titel": "Geely viser robotladesystem og KI-agenter på CES 2027",
+   "text": "Den kinesiske bilproducent Geely oplyser, at virksomheden på CES 2027 i Las Vegas vil vise et robotstyret ladesystem. Ifølge virksomheden præsenterer Geely desuden sin platform Super EVA, en KI-agent (software til automatiserede opgaver) til bilbranchen. Derudover er nye elektriske drivsystemer og batteriteknologien Golden Brick planlagt. Der udstilles biler fra mærkerne Zeekr og Galaxy, blandt andet SUV'erne Zeekr 9X og 8X, den elektriske minivan Zeekr 009 og modellen Galaxy Battleship 700. Messen i januar er Geelys fjerde deltagelse i træk på CES. Producenten viser dermed i stigende grad teknologi fra sine bilmærker, fra drev og batteri til KI i bilen. Oplysningerne kommer fra Geely og beskriver en messepræsentation, ikke en salgsstart.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "Geely to showcase robotic EV charging and AI agents at CES 2027",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/26/geely-to-showcase-robotic-ev-charging-and-ai-agents-at-ces-2027/",
+   "datum": "2026-12-25T16:05:53+00:00"
+  },
   {
    "titel": "Light Origins præsenterer LightManip-0, en model til mange robottyper",
    "text": "Virksomheden Light Origins præsenterede LightManip-0 den 24. december. Modellen skal kunne styre robotter med forskellig konstruktion og kan ifølge virksomheden fungere uden særskilt træning til hver enkelt opgave. Udviklere og forskere kan desuden bruge en offentlig testversion af programmeringsgrænsefladen. Modellet behandler instruktion, kamerabillede og plan i rækkefølge, hvorefter nye billeder og bevægelsestrin skiftes til at følge efter hinanden. En oversætterkomponent omdanner bevægelser til tal og tilbage til robotkommandoer. Ifølge virksomheden opnåede en version i gennemsnit 43,8 procent succes på seks opgaver i tre digitale modeller af robotter med to arme. Den bedste sammenligningsværdi lå på 19,9 procent. I en intern simulation hos virksomheden steg succesraten ved forstærkningslæring fra 50,9 procent med den hidtil bedste metode til 67,1 procent.",

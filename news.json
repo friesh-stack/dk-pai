@@ -1,6 +1,38 @@
 {
- "aktualisiert": "2026-12-25T12:39:29.267327+00:00",
+ "aktualisiert": "2026-12-26T11:57:39.104650+00:00",
  "meldungen": [
+  {
+   "titel": "Japan fjerner krav om rat i førerløse køretøjer fra 27. december",
+   "quelle": "shattered.io",
+   "link": "https://shattered.io/japan-drops-steering-wheel-rule-dec-27-cybercab-not-approved-6-kmh-dec-26/",
+   "datum": "2026-12-26T02:15:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Japans transportministerium MLIT har offentliggjort ændringer i sikkerhedsstandarderne, der gælder fra 27. december 2026. Kvalificerede førerløse køretøjer behøver ikke rat, pedaler eller bakspejle. Køretøjet skal kunne flyttes i hånden med højst 6 km/t. Ændringen godkender ikke Teslas Cybercab i Japan. Ifølge Teslarati har Japan ikke godkendt køretøjet, og Tesla har ikke oplyst en lanceringsplan for landet."
+  },
+  {
+   "titel": "New York forlænger moratorium på nye datacentre til udgangen af 2027",
+   "quelle": "The Guardian",
+   "link": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+   "datum": "2026-12-25T12:14:00+00:00",
+   "thema": "Datacentre",
+   "text": "Guvernør Kathy Hochul har forlænget delstatens moratorium på udvikling af nye store datacentre til udgangen af 2027. Lovforslaget kræver, at datacentre bruger 70 procent vedvarende energi i 2040, og det begrænser skatteincitamenter. Miljøaktivister mener, at loven ikke går langt nok, fordi den ikke giver mulighed for et totalt forbud. Grænsen for moratoriet sænkes fra 50 MW til 36 MW."
+  },
+  {
+   "titel": "Ericsson udvider AI-datacenterforretning uden at navngive hyperscaler-kunder",
+   "quelle": "shattered.io",
+   "link": "https://shattered.io/ericsson-cloud-ai-infrastructure-solutions-hyperscaler-agreements-zero-named-dec-25/",
+   "datum": "2026-12-25T07:27:00+00:00",
+   "thema": "Datacentre",
+   "text": "Ericsson har den 21. december 2026 meddelt, at selskabet udvider forretningsområdet Cloud and AI Infrastructure Solutions, fordi efterspørgslen efter datacentre stiger med AI. Ifølge virksomheden har den indgået aftaler med store globale hyperscalere, men har ikke navngivet kunderne eller oplyst antal, værdi eller tidspunkt. Ifølge Ericsson skal enheden hjælpe kunder med at planlægge, indkøbe, installere og supportere datacenterkapacitet."
+  },
+  {
+   "titel": "Robotstøvsugerproducenten Dreame får investering fra JD.com",
+   "quelle": "Tek.no",
+   "link": "https://www.tek.no/nyheter/nyhet/i/Vx1BK1/robotstoevsuger-kjempe-i-troebbel-faar-krisehjelp",
+   "datum": "2026-12-25T03:15:00+00:00",
+   "thema": "Pleje og hjem",
+   "text": "Den kinesiske robotstøvsugerproducent Dreame er havnet i økonomiske problemer, og JD.com investerer i selskabet, ifølge Reuters. Investeringen skal holde driften i gang og sikre arbejdspladser, ifølge JD.com. I årets første ni måneder var Dreame nummer to i verden, med 4,2 millioner solgte enheder, men leverancerne faldt med 42 procent fra andet til tredje kvartal. Konsekvenserne for norske kunder er uvisse."
+  },
   {
    "titel": "Pony.ai og Uber planlægger over 2000 robotaxier i Europa, Berlin er næste by",
    "quelle": "e-cars.hu",
@@ -16,6 +48,13 @@
    "datum": "2026-12-25T01:39:00+00:00",
    "thema": "Selvkørende",
    "text": "Tesla Cybercab begyndte kørsel uden fører i Austin i september og kom til Dallas 19. november og Miami 10. december. Ved midten af december havde Tesla registreret 2.295 køretøjer i Texas. Tesla har ikke oplyst, hvor mange der er tilgængelige til passagerer. Waymo havde over 7.000 biler og 925.000 betalte ture i den foregående uge."
+  },
+  {
+   "titel": "Trump vil ikke legge ned veto mot eksportrestriksjoner på databrikker",
+   "quelle": "Dagens Næringsliv | DN",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX25nOXFJQk1ueGw1dTU1S1lFUzBsQWQyWVpUTWl0bDRJTHQweHlWV0puNWVJLVJmRWZld2dWSGJLTFEtTWp0UUs2Nm14SlVGYnB4V1Zhc1NpekdVcnhBaE9vSjA0OTYwOUVqSEZBaGZ3eVFid3NRZ3pndmc1dFluQjVOYjZ0ei00RVR6QktDc1JodW8wOGpWdEZQaWpvOEFwSkt0NUkzWnk3VjU2ei1KeldzWUdDdUJrWmtUUQ?oc=5",
+   "datum": "2026-12-24T22:22:00+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Lucid bygger elbiler og robotaxier på samme samlebånd i Arizona",
@@ -38,6 +77,13 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFNoSU1MTnN2VjQ3Q1hVTWpBQVdqQ3JIRU9BcXk4cVNIUHd4UjVVT3ZGbjhZMmM1bUxaQ29BNkl1U045QXY3ZzFfTm5QUThtTHp4aWZDcnpPd1Y5eXlQNXdRTURLRnFZSGpJN2pTZmd1a293c2k0S0JaSkFTeHhvbnpicmJ1SDVaUWRQNmxSYm5hOHAyMjZ5LU5NMHFhUHdCdnpIelM2cldLVmxSZnRUVXZKOFFwODM0Y3c?oc=5",
    "datum": "2026-12-24T19:50:41+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Tech-leder efterlyser AI-myndighed til at beskytte mennesket",
+   "quelle": "Avisen Danmark",
+   "link": "https://avisendanmark.dk/udland/tech-leder-efterlyser-ai-myndighed-til-at-beskytte-mennesket",
+   "datum": "2026-12-24T16:29:00+00:00",
+   "thema": "Danmark"
   },
   {
    "titel": "Trump vil underskrive chiplov trods frygt for handelskrig",
@@ -141,6 +187,22 @@
    "text": "Tesla deltog i december i et møde med myndighederne i Hamborg om test af selvkørende taxier. Ifølge Hamburgs trafikmyndighed var ni andre virksomheder og to taxaselskaber også med, herunder Waymo, Uber og Lyft. Trafikborgmester Anjes Tjarks vil i første omgang give operatørerne tilladelse til at køre med 100 køretøjer hver. Det er endnu ikke oplyst, hvornår forsøgene kan begynde."
   },
   {
+   "titel": "Dagens it-nyheder: 23. december 2026",
+   "quelle": "Computerworld",
+   "link": "https://www.computerworld.dk/live/46/dagens-it-nyheder-23-december-2026/?art=298289",
+   "datum": "2026-12-23T07:00:00+00:00",
+   "thema": "Handel",
+   "text": "Donald Trump kritiserer et lovforslag om eksportstop af mikrochips til Kina, som Kongressen og Repræsentanternes Hus har stemt for. Ifølge ham vil loven skade den amerikanske chipindustri. Sikkerhedsfirmaet JFrog har identificeret tusindvis af ondsindede AI-værktøjer. Ifølge analysen er omkring 10.000 skadelige udvidelser blevet listet i et katalog for AI-agenter, og malwaren kan stjæle adgangskoder og andre oplysninger fra Windows-maskiner."
+  },
+  {
+   "titel": "Offers AI-bot holdt tale ved sin morders domsafsigelse",
+   "quelle": "DR",
+   "link": "https://www.dr.dk/nyheder/dr-lyd/reels/offers-ai-bot-holdt-tale-ved-sin-morders-domsafsigelse",
+   "datum": "2026-12-23T04:10:00+00:00",
+   "thema": "Robotter",
+   "text": "Artiklen beskriver, at det bliver nemmere at skabe AI-kopier, der ligner mennesker. Teknologien kan bruges til at genskabe afdøde familiemedlemmer og venner og til at bearbejde sorg. I USA brugte en kvinde den til at få sin døde bror til at tale ved domsafsigelsen over den mand, der selv havde dræbt ham."
+  },
+  {
    "titel": "Verne, Pony.ai og Uber planlægger robottaxier i Berlin fra 2027",
    "quelle": "El Periódico de la Energía",
    "link": "https://elperiodicodelaenergia.com/verne-pony-ai-y-uber-llevaran-sus-robotaxis-electricos-a-berlin-en-2027/",
@@ -222,12 +284,12 @@
    "thema": "Handel"
   },
   {
-   "titel": "Dagens it-nyheder: 22. december 2026",
+   "titel": "Intel vinder store ordrer på AI-chips fra kinesiske kunder",
    "quelle": "Computerworld",
    "link": "https://www.computerworld.dk/live/45/dagens-it-nyheder-22-december-2026/?art=298261",
    "datum": "2026-12-22T07:00:00+00:00",
    "thema": "Datacentre",
-   "text": "Intel har ifølge artiklen vundet flere store salgsaftaler for sine nye AI-mikrochips til Kina, med en samlet værdi på mellem 16 og 22 milliarder dollar. Kunderne omfatter ByteDance, Alibaba og Tencent, som har forpligtet sig til at købe over 2 millioner Crescent Island-chips. Ifølge kilder til Reuters er Intel i dialog om yderligere ordrer."
+   "text": "Intel har vundet flere store salgsaftaler for sine nye AI-mikrochips til det kinesiske marked. Aftalerne lyder på mellem 16 og 22 milliarder dollar i samlet værdi. Kunderne ByteDance, Alibaba og Tencent har ifølge artiklen forpligtet sig til at købe over 2 millioner Crescent Island-chips. Ifølge kilder til Reuters er Intel i dialog med flere kinesiske selskaber om nye ordrer."
   },
   {
    "titel": "Strateg om fornyet salgspres: 'AI-usikkerheden ser ikke ud til at gå på juleferie'",
@@ -306,6 +368,14 @@
    "thema": "Selvkørende"
   },
   {
+   "titel": "Plan for håndtering af datacentre er forsinket",
+   "quelle": "DR",
+   "link": "https://www.dr.dk/nyheder/politik/plan-haandtering-af-datacentre-er-forsinket",
+   "datum": "2026-12-21T22:48:00+00:00",
+   "thema": "Danmark",
+   "text": "En national handlingsplan for datacentre, der var ventet inden jul, er forsinket og forventes i begyndelsen af 2027, oplyser erhvervsminister Martin Lidegaard. Planen skal afklare behovet for datacentre og hvordan de tilsluttes elnettet. Flere kommuner har sat projekter på pause efter protester. Energinet oplyser, at store datacentre ikke kan tilsluttes elnettet her og nu på grund af manglende kapacitet."
+  },
+  {
    "titel": "Efter Nvidia-sag: Kongressen vedtager strammere regler for chipsalg",
    "quelle": "DR",
    "link": "https://www.dr.dk/nyheder/udland/efter-nvidia-sag-kongressen-vedtager-strammere-regler-chipsalg",
@@ -342,13 +412,21 @@
    "quelle": "Jyllands-Posten",
    "link": "https://jyllands-posten.dk/international/ECE19948887/jensen-huang-til-nvidias-ansatte-jeg-svigtede-jer/",
    "datum": "2026-12-21T11:21:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Nvidias topchef Jensen Huang skriver i en nytårshilsen til de ansatte, at han har svigtet dem. Han vil fremover bestræbe sig på at være en bedre leder. Det sker efter en sag om en affære med en mistænkt kinesisk spion. Ifølge New York Times ansætter Nvidia en compliancechef og har oprettet et udvalg under bestyrelsen, der skal føre tilsyn med indsatsen."
   },
   {
    "titel": "Jensen Huang sender besked til ansatte: 'Jeg svigtede jer'",
    "quelle": "B.T.",
    "link": "https://www.bt.dk/udland/jensen-huang-sender-besked-til-ansatte-jeg-svigtede-jer",
    "datum": "2026-12-21T11:17:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Jensen Huang efter utroskabsskandale: - Jeg fortryder inderligt mine fejl",
+   "quelle": "SE og HØR",
+   "link": "https://www.seoghoer.dk/nyheder/jensen-huang-efter-utroskabsskandale-jeg-fortryder-inderligt-mine-fejl",
+   "datum": "2026-12-21T11:16:00+00:00",
    "thema": "Handel"
   },
   {
@@ -389,13 +467,6 @@
    "text": "Google har ifølge artiklen købt en grund i Danmark for et trecifret millionbeløb. Det er angiveligt ikke afgjort, om der skal opføres et datacenter på grunden. I 2020 etablerede techgiganten et stort datacenter i Taulov ved Fredericia. Virksomheden arbejder også på at udvide anlægget med en hal på 30.000 kvadratmeter."
   },
   {
-   "titel": "Business-update: Nye tal afslører en grusom sandhed om andelsboligmarkedet",
-   "quelle": "Berlingske",
-   "link": "https://www.berlingske.dk/virksomheder/business-update-nye-tal-afsloerer-en-grusom-sandhed-om-andelsboligmarkedet",
-   "datum": "2026-12-21T07:26:00+00:00",
-   "thema": "Handel"
-  },
-  {
    "titel": "De skulle optimere en chip. I stedet skabte de kunst, poesi og holdt et bryllup",
    "quelle": "Jyllands-Posten",
    "link": "https://jyllands-posten.dk/international/ECE19946035/de-skulle-optimere-en-chip-i-stedet-skabte-de-kunst-poesi-og-holdt-et-bryllup/",
@@ -429,8 +500,7 @@
    "quelle": "TV2 Østjylland",
    "link": "https://www.tv2ostjylland.dk/aarhus/aarhus-forskere-giver-nanorobot-panser-fbc21",
    "datum": "2026-12-21T01:44:00+00:00",
-   "thema": "Robotter",
-   "text": "En meget lille RNA-robot kunne stadig lyse grønt efter en halv time med enzymer, som normalt klipper RNA i stykker på få minutter. Et panser af fluor gør den mere holdbar. Forskerne testede panseret i vand fra en sø i Universitetsparken. På sigt håber de at bruge lignende robotter til at lede efter tegn på sygdom i blodprøver."
+   "thema": "Robotter"
   },
   {
    "titel": "12 afsindige AI-episoder, der gjorde 2026 til et vildt år for kunstig intelligens",
@@ -569,96 +639,6 @@
    "datum": "2026-12-19T14:48:00+00:00",
    "thema": "Robotter",
    "text": "Kinesiske robotvirksomhed Astribot planlægger at vise to autonome anvendelser på CES 2027. Dens T1-robot skal spille lufthockey mod besøgende, og S1-robotten skal tilberede drinks. Ifølge virksomheden reagerer T1 på cirka 0,3 sekunder. Robotterne bruger kabler i stedet for motorer i hver led. Virksomheden oplyser bestillinger i tusindeklassen, men leverancerne er ikke angivet."
-  },
-  {
-   "titel": "DeepSeek kombinerer Nvidia- og Huawei-brikker, samtidig som de holder samme pris.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWVBoRHNrSGNjeGVhZ29TRXJvdWRHRWVBV3BOVjR2SVUySEFRbndRRjZ1TzYyU1lEdV9KNW5HX2xWc2VJYVBYZkk2SE1ZRFJHWXpzOTFNYWRtcFVWWkRST3RnYTh6VTlGQ1kxM2Rnd1Q0SkVTemRsRkYxVDdOa1dPMXFBUDFvTi1kRmo0?oc=5",
-   "datum": "2026-12-19T07:01:13+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Kina trapper opp standardiseringen i humanoide robotindustrien.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM00yb1BoR2V3dDZxbnk5dW4tRWZJUE1zZ0pfU3JBRHdXYnZWNEtnUTItOHFCdmI1Wk9KWXM4RUczeEZZNHN2a0xtV0ZSdmYyYURiRkd3RWxIX1IxcmIwRFZaTzJvcVI4MEtNRTRZREtGWjhtX1k0WFl6SXAtMFdyenR5Nm1wX2VKODR0eHpYdHd1OHpYWjQxLW9Ucw?oc=5",
-   "datum": "2026-12-19T07:01:10+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "En historie om AI, krig og renter",
-   "quelle": "Finansavisen",
-   "link": "https://www.finansavisen.no/finans/2026/12/19/8404983/investeringsaret-2026-en-historie-om-ai-krig-og-renter",
-   "datum": "2026-12-19T07:01:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Russisk humanoid robot demonstrerer imponerende evner.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWElTU0pOQlhyekVOZmxKamZ6OWlJck5OaXFDMEV0VC0xdVJfdmVHNXlYLWxJTG16OXBMNkViclFvMmFsYjVnSDFueUJrRG10ZG1HcTc2bkdGN0VfTnJkclVSR2k0eWxZbEJUSzhHMmpjQW5sRl93Vm00Z1JRUnhycGp3WQ?oc=5",
-   "datum": "2026-12-19T02:12:14+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Måske er det hesten Calypso, der afgør menneskehedens fremtid",
-   "quelle": "Berlingske",
-   "link": "https://www.berlingske.dk/kommentatorer/maaske-er-det-hesten-calypso-der-afgoer-menneskehedens-fremtid",
-   "datum": "2026-12-19T01:33:00+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Førerløse taxaer kører nu i London med Wayve og Uber",
-   "quelle": "Daily Mail",
-   "link": "https://www.dailymail.com/sciencetech/article-16376917/Driverless-taxis-Londons-safety-test.html",
-   "datum": "2026-12-19T00:42:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Wayve har sammen med Uber startet de første selvkørende taxaer i London, og virksomheden oplyser, at over 140.000 londonere har tilmeldt sig muligheden for at køre med. Flåden består af 15 biler, som er Ford Mustang Mach-E-elbiler. Der sidder en sikkerhedsfører foran, men bilen styres uden for særlige situationer af en AI-fører, som kører på udstyr i bagagerummet."
-  },
-  {
-   "titel": "Indisk hær viser humanoide robotten TAARA, men er ikke taget i brug",
-   "quelle": "Indian Masterminds",
-   "link": "https://indianmasterminds.com/news/defence/indias-robotics-army-era-starts-with-taara-humanoid-robot-know-its-advanced-capabilities-259656/",
-   "datum": "2026-12-19T00:07:00+00:00",
-   "thema": "Robotter",
-   "text": "Den indiske hær viste den tohåndede humanoide robot TAARA frem i Army House i New Delhi sammen med robothunde, robotmuler og droner. Showet fandt sted ved Shaurya Sandhya, arrangeret af hærchef general Dhiraj Seth. Ifølge virksomheden General Autonomy fra Bengaluru kan robotten gå, bestige trapper og åbne døre. Visningen betyder dog ikke, at hæren har taget robotten i brug."
-  },
-  {
-   "titel": "NRTG: Robottaxi og førerassistanseteknologi driver nye fremskritt i bilindustrien.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdFNjSHRyUkxpaWtNR3VwbTNST0RNa2xPTEI5MXNqRFNEeTVNZVZtVW1Ha054aWlLUWNoZkM5cVNGd0E5S2EwclhPc2VmVU00RVFmeUtLc1RiMUJsNWJuWElkMWZYQmpEck9JQXpjellvNUpNNjBzQmxlYUQ3OUtTSFFSVlBNM0ZDZjRWT09VY2c5WVA4QlBrak82ejVrcWhseURR?oc=5",
-   "datum": "2026-12-18T16:54:25+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "Robotten kan klippe begge plæner. Kan den komme fra den ene til den anden?",
-   "quelle": "Ekstra Bladet",
-   "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/robotplaeneklipper-to-plaener-passage-vinterkoeb-2027/",
-   "datum": "2026-12-18T16:00:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Artiklen gennemgår robotplæneklippere, der kan klippe flere græsarealer adskilt af en passage. MOVA ViAX 300 bruger kamera og understøtter kort og flere zoner, og er relevant for et samlet areal på højst 300 m². Segway Navimow i105E bruger virtuel afgrænsning, og ANTHBOT Genie 800 kombinerer satellitbaseret positionering med kamera. Passagen skal tjekkes mod modellens krav."
-  },
-  {
-   "titel": "Rørsystemer skal understøtte væskekøling i datacentre",
-   "quelle": "DatacenterDynamics",
-   "link": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
-   "datum": "2026-12-18T16:00:00+00:00",
-   "thema": "Datacentre",
-   "text": "AI- og HPC-applikationer skaber mere varme i datacentre, og traditionel luftkøling bliver derfor utilstrækkelig. Direkte væskekøling til chips, kaldet DLC, fjerner varme direkte fra processorer og grafikprocessorer. Will Dutcher, direktør for industri hos Viega, peger på standardiserede samlinger og tidlig planlægning af rørsystemet. Han nævner, at ældre datacentre skal tilpasses. Viega hævder, at deres pressteknologi kan understøtte installation og pålidelighed."
-  },
-  {
-   "titel": "Rørsystemer bliver vigtigere i datacentre med AI og væskekøling",
-   "quelle": "DatacenterDynamics",
-   "link": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
-   "datum": "2026-12-18T16:00:00+00:00",
-   "thema": "Datacentre",
-   "text": "Datacentre får brug for mere avancerede kølesystemer, fordi AI- og HPC-udstyr genererer meget mere varme. Traditionel luftkøling er ikke længere tilstrækkelig. Direkte væskekøling bliver stadig vigtigere. Will Dutcher, direktør hos Viega, peger på muligheden for at standardisere komponenter, der gentages mange gange. Viega hævder, at dets pressteknologi kan øge installationseffektiviteten og reducere potentielle lækagepunkter."
-  },
-  {
-   "titel": "Rørsystemer bliver vigtigere for væskekølede datacentre",
-   "quelle": "DatacenterDynamics",
-   "link": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
-   "datum": "2026-12-18T16:00:00+00:00",
-   "thema": "Datacentre",
-   "text": "Artiklen beskriver, at AI og højtydende computere gør kølingen af datacentre mere krævende, så traditionel luftkøling ikke længere er tilstrækkelig. Direkte væskekøling af processorer og grafikkort får derfor større betydning. Will Dutcher fra Viega peger på standardiserede, forudfabrikerede komponenter. Virksomheden hævder, at dens rørteknologi kan forbedre installationen og reducere lækagepunkter. Ombygning af ældre anlæg giver særlige udfordringer."
   }
  ]
 }
