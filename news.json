@@ -155,14 +155,6 @@
    "thema": "Danmark"
   },
   {
-   "titel": "Havbaserede datacentre skal ifølge virksomheder mindske miljøskader",
-   "quelle": "AOL.co.uk",
-   "link": "https://www.aol.co.uk/articles/could-placing-datacenters-sea-avoid-120022000.html",
-   "datum": "2026-12-24T04:02:00+00:00",
-   "thema": "Datacentre",
-   "text": "Virksomheder hævder, at datacentre på havet kan undgå de miljøskader, som landbaserede centre medfører, fordi de drives af havets energi og køles med havvand. Eksperter siger, at havbaserede centre lokalt kan skade fugle og hvaler, men at den samlede skade er mindre end ved fossile brændsler. Panthalassa bygger flydende noder drevet af bølgeenergi. Pilotnoden Ocean-3 er testet nær Seattle."
-  },
-  {
    "titel": "TSMC er næsten fuldt udnyttet, da AI-datacentre øger efterspørgslen",
    "quelle": "Wccftech",
    "link": "https://wccftech.com/tsmc-2nm-3nm-5nm-nodes-hit-97-percent-utilization-ai-demand/",
@@ -241,14 +233,6 @@
    "text": "Det bliver nemmere at skabe AI-kopier, der ligner mennesker. Teknologien kan bruges til at genskabe afdøde familiemedlemmer og venner og til at bearbejde sorg. I USA har en kvinde brugt den til at få sin afdøde bror til at fremstå som talende ved domsafsigelsen i sagen mod manden, der dræbte ham. Ingen af personerne nævnes ved navn."
   },
   {
-   "titel": "Verne, Pony.ai og Uber planlægger robottaxier i Berlin fra 2027",
-   "quelle": "El Periódico de la Energía",
-   "link": "https://elperiodicodelaenergia.com/verne-pony-ai-y-uber-llevaran-sus-robotaxis-electricos-a-berlin-en-2027/",
-   "datum": "2026-12-23T03:35:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Verne, Pony.ai og Uber vil ifølge virksomhederne indføre selvkørende robottaxier i Berlin. Ikke-kommersielle tests skal begynde i begyndelsen af 2027 i bymidten og senere udvides til andre områder. Verne skal drive flåden med Pony.ai's teknologi, og ture kan bestilles i Verne- og Uber-appene. Verne har allerede fået en national testtilladelse på niveau 4 fra den tyske myndighed KBA."
-  },
-  {
    "titel": "Nyt forskningprojekt om datacentre ser dagens lys – får millionbeløb fra fond",
    "quelle": "Computerworld",
    "link": "https://www.computerworld.dk/live/46/dagens-it-nyheder-23-december-2026/?art=298286",
@@ -269,14 +253,6 @@
    "datum": "2026-12-22T19:13:00+00:00",
    "thema": "Datacentre",
    "text": "Ericsson udvider sin forretning med cloud- og AI-infrastruktur, fordi efterspørgslen fra datacentre stiger med AI. Ifølge Ericsson har virksomheden indgået nye aftaler med store globale hyperscalere. Aftalerne dækker blandt andet indkøb, systemintegration, test, levering og service på stedet. Jenny Lindqvist fra Ericsson siger, at der er gode muligheder for vækst de kommende år."
-  },
-  {
-   "titel": "Ericsson udvider cloud- og AI-infrastruktur med nye aftaler til hyperscalere",
-   "quelle": "Cyprus Shipping News",
-   "link": "https://cyprusshippingnews.com/2026/12/23/ericsson-expands-cloud-and-ai-infrastructure-solutions-business-with-new-agreements-as-datacenter-demand-grows/",
-   "datum": "2026-12-22T19:13:00+00:00",
-   "thema": "Datacentre",
-   "text": "Ericsson udvider sin forretning med cloud- og AI-infrastruktur, da efterspørgslen efter datacentre stiger med AI. Virksomheden har indgået nye aftaler med store globale hyperscalere, der dækker produktindkøb, systemintegration, test, levering og planlægning. Ifølge Ericsson kan kunderne tage ny kapacitet i brug hurtigere. Jenny Lindqvist, chef for Cloud Software & Services, siger, at virksomheden ser gode muligheder for vækst fremover."
   },
   {
    "titel": "AI-kappløpet: Tøffe amerikanske lover provoserer Kina",
@@ -436,14 +412,6 @@
    "datum": "2026-12-21T21:57:00+00:00",
    "thema": "Handel",
    "text": "Den amerikanske Kongres har vedtaget lovgivning, der strammer eksportkontrollen med avancerede mikrochips. Lovforslaget giver Kongressen beføjelser til at kontrollere eksporten af avancerede chips og kræver, at virksomheder sporer deres chips for at bekæmpe smugling. USA's allierede skal begrænse salg af chipudstyr til Kina. Kina varsler et resolut modsvar og siger, at det vil forsvare sin suverænitet og sikkerhed."
-  },
-  {
-   "titel": "Kongressen strammer eksportkontrol med mikrochips efter Nvidia-skandale",
-   "quelle": "Jyllands-Posten",
-   "link": "https://jyllands-posten.dk/international/ECE19949019/kongressen-strammer-eksportkontrol-med-mikrochips-efter-nvidiaskandale/",
-   "datum": "2026-12-21T21:15:00+00:00",
-   "thema": "Danmark",
-   "text": "Den amerikanske Kongres har vedtaget et lovforslag, der skal stramme eksportkontrollen med mikrochips til kunstig intelligens. Både Repræsentanternes Hus og Senatet har godkendt det. Forslaget mangler nu kun præsident Trumps underskrift. Det giver Kongressen beføjelser til at kontrollere eksport af avancerede chips og kræver, at virksomheder sporer deres chips. Tilhængere mener, at det fastholder USA's forspring over for Kina."
   },
   {
    "titel": "Repræsentanternes Hus vedtager lovforslag om eksport af AI-chips med regler for cloudadgang og sikkerhed",
