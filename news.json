@@ -1,6 +1,60 @@
 {
- "aktualisiert": "2026-12-26T11:57:39.104650+00:00",
+ "aktualisiert": "2026-12-27T12:08:46.787632+00:00",
  "meldungen": [
+  {
+   "titel": "Sør-Korea avduker en humanoid robot som er i stand til å løfte 600 kg.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMVpwZkw5SWxqQ0JwS3FfdHFQbGpfNkwyMHZ0Nk9wenVOYWpMMWJYZDUxaXVha214dWN4NjRqYWFNeDFzUU5FbW5jTThHT1RNSGJFby1JQ0lRaGQxVWpfaS10bkRCRm9aLTRQOFppaHhJY0lyQmhPYmhVeVhIMU5CQndUQUtKZnZhSFE?oc=5",
+   "datum": "2026-12-27T07:31:37+00:00",
+   "thema": "Robotter"
+  },
+  {
+   "titel": "Jalopnik forklarer forskellen mellem selvkørende og autonome biler",
+   "quelle": "shattered.io",
+   "link": "https://shattered.io/self-driving-vs-autonomous-difference-six-sae-levels-nhtsa-jalopnik-dec-27/",
+   "datum": "2026-12-27T03:12:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Shattered beskriver en forklaring fra Jalopnik, offentliggjort 27. december 2026, om forskellen mellem selvkørende og autonome biler. Ifølge Jalopnik er det ofte ord, folk bruger om hinanden. Forskellen ligger i, hvor meget kontrol køretøjet har, og om en fører skal være til stede. Artiklen peger også på NHTSA, som bruger betegnelsen automatiske kørselssystemer og undgår ordet selvkørende."
+  },
+  {
+   "titel": "Kawasakis topchef: Humanoide robotter er næsten meningsløse på fabrikken",
+   "quelle": "da.martincid",
+   "link": "https://da.martincid.com/technology-da/kawasakis-topchef-humanoide-robotter-er-naesten-meningslose-pa-fabrikken/",
+   "datum": "2026-12-26T22:08:00+00:00",
+   "thema": "Robotter",
+   "text": "Kawasakis administrerende direktør Yasuhiko Hashimoto mener, at kapløbet om humanoide robotter på samlebånd er næsten meningsløst, fordi fabriksarbejde består af gentagelser. Han siger, at ingen humanoid endnu udfører rigtigt arbejde i masseproduktion. Ifølge BMW hjalp robotten Figure 02 i ti måneder med at producere over 30.000 X3-biler i Spartanburg, hvilket virksomheden beskriver som et afsluttet pilotprojekt."
+  },
+  {
+   "titel": "Ikke fejlfri men imponerende - første test af Tesla's delvist selvkørende køreassistent",
+   "quelle": "hvilkenbil",
+   "link": "https://hvilkenbil.dk/hvilkenbil-tester-selvkoerende-tesla-med-tad/",
+   "datum": "2026-12-26T16:00:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Hvilkenbil har testet en Tesla Model Y med Tesla Assisted Driving, TAD, som tidligere hed FSD. Systemet er ifølge artiklen selvkørende på niveau 2, så føreren skal være klar til at gribe ind. I trafikken i Aarhus klarede bilen sig godt, men den tøvede i et venstresving og blev forvirret ved et vejarbejde. Føreren måtte selv styre eller bremse."
+  },
+  {
+   "titel": "Anthropic-ingeniør mener, at overdragelse til superintelligens ligner nutidens samfund",
+   "quelle": "OfficeChai",
+   "link": "https://officechai.com/ai/the-elite-who-are-in-control-dont-need-to-be-human-anthropic-employee-michael-graczyk/",
+   "datum": "2026-12-26T16:00:00+00:00",
+   "thema": "Datacentre",
+   "text": "En ingeniør hos Anthropic skrev i en tråd på X, at det at overdrage styringen af civilisationen til en superintelligens ikke er principielt anderledes end den overdragelse, mennesker allerede foretager i moderne samfund. Indlægget, der endte med en påstand om, at dem der kontrollerer ikke behøver at være mennesker, er set over 284.000 gange."
+  },
+  {
+   "titel": "Analyse ser stort marked for AI-datacentre i rummet",
+   "quelle": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/technology/ai/articles/data-centers-space-could-worth-150000077.html",
+   "datum": "2026-12-26T07:00:00+00:00",
+   "thema": "Datacentre",
+   "text": "Boston Consulting Group vurderer, at satellitter i deres mest sandsynlige scenarie kan tage 10 til 15 procent af det globale marked for AI-datacentre i 2040. Det svarer til 240 til 320 milliarder dollar årligt. FCC har givet SpaceX betinget godkendelse til op til én million satellitter. James Altucher mener, at kommunikationsforbindelser er afgørende."
+  },
+  {
+   "titel": "Hva skal den første AI-roboten «kvinnelige politibetjenten» i Ninh Binh gjøre?",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOTNDNGE0a1lJN0h5ald0SVhZTFNCX1pKTVpJaFVZTi15TlpXdHJQTzBzUWRGT09USWpueDNJbkphbmVvSkdnQS1PNmFEdW9wc2x6d0ZlRERsUzdXZUFkVEtleHU3Ml9vWDNvb2NXX2FrMVpSUzBLMlFKdm1vTl9ValI3SzdPZEpGWEVqWWJiVk1RV2tMVzU2cg?oc=5",
+   "datum": "2026-12-26T02:16:11+00:00",
+   "thema": "Robotter"
+  },
   {
    "titel": "Japan fjerner krav om rat i førerløse køretøjer fra 27. december",
    "quelle": "shattered.io",
@@ -16,14 +70,6 @@
    "datum": "2026-12-25T12:14:00+00:00",
    "thema": "Datacentre",
    "text": "Guvernør Kathy Hochul har forlænget delstatens moratorium på udvikling af nye store datacentre til udgangen af 2027. Lovforslaget kræver, at datacentre bruger 70 procent vedvarende energi i 2040, og det begrænser skatteincitamenter. Miljøaktivister mener, at loven ikke går langt nok, fordi den ikke giver mulighed for et totalt forbud. Grænsen for moratoriet sænkes fra 50 MW til 36 MW."
-  },
-  {
-   "titel": "Ericsson udvider AI-datacenterforretning uden at navngive hyperscaler-kunder",
-   "quelle": "shattered.io",
-   "link": "https://shattered.io/ericsson-cloud-ai-infrastructure-solutions-hyperscaler-agreements-zero-named-dec-25/",
-   "datum": "2026-12-25T07:27:00+00:00",
-   "thema": "Datacentre",
-   "text": "Ericsson har den 21. december 2026 meddelt, at selskabet udvider forretningsområdet Cloud and AI Infrastructure Solutions, fordi efterspørgslen efter datacentre stiger med AI. Ifølge virksomheden har den indgået aftaler med store globale hyperscalere, men har ikke navngivet kunderne eller oplyst antal, værdi eller tidspunkt. Ifølge Ericsson skal enheden hjælpe kunder med at planlægge, indkøbe, installere og supportere datacenterkapacitet."
   },
   {
    "titel": "Robotstøvsugerproducenten Dreame får investering fra JD.com",
@@ -187,20 +233,12 @@
    "text": "Tesla deltog i december i et møde med myndighederne i Hamborg om test af selvkørende taxier. Ifølge Hamburgs trafikmyndighed var ni andre virksomheder og to taxaselskaber også med, herunder Waymo, Uber og Lyft. Trafikborgmester Anjes Tjarks vil i første omgang give operatørerne tilladelse til at køre med 100 køretøjer hver. Det er endnu ikke oplyst, hvornår forsøgene kan begynde."
   },
   {
-   "titel": "Dagens it-nyheder: 23. december 2026",
-   "quelle": "Computerworld",
-   "link": "https://www.computerworld.dk/live/46/dagens-it-nyheder-23-december-2026/?art=298289",
-   "datum": "2026-12-23T07:00:00+00:00",
-   "thema": "Handel",
-   "text": "Donald Trump kritiserer et lovforslag om eksportstop af mikrochips til Kina, som Kongressen og Repræsentanternes Hus har stemt for. Ifølge ham vil loven skade den amerikanske chipindustri. Sikkerhedsfirmaet JFrog har identificeret tusindvis af ondsindede AI-værktøjer. Ifølge analysen er omkring 10.000 skadelige udvidelser blevet listet i et katalog for AI-agenter, og malwaren kan stjæle adgangskoder og andre oplysninger fra Windows-maskiner."
-  },
-  {
    "titel": "Offers AI-bot holdt tale ved sin morders domsafsigelse",
    "quelle": "DR",
    "link": "https://www.dr.dk/nyheder/dr-lyd/reels/offers-ai-bot-holdt-tale-ved-sin-morders-domsafsigelse",
    "datum": "2026-12-23T04:10:00+00:00",
    "thema": "Robotter",
-   "text": "Artiklen beskriver, at det bliver nemmere at skabe AI-kopier, der ligner mennesker. Teknologien kan bruges til at genskabe afdøde familiemedlemmer og venner og til at bearbejde sorg. I USA brugte en kvinde den til at få sin døde bror til at tale ved domsafsigelsen over den mand, der selv havde dræbt ham."
+   "text": "Det bliver nemmere at skabe AI-kopier, der ligner mennesker. Teknologien kan bruges til at genskabe afdøde familiemedlemmer og venner og til at bearbejde sorg. I USA har en kvinde brugt den til at få sin afdøde bror til at fremstå som talende ved domsafsigelsen i sagen mod manden, der dræbte ham. Ingen af personerne nævnes ved navn."
   },
   {
    "titel": "Verne, Pony.ai og Uber planlægger robottaxier i Berlin fra 2027",
@@ -368,6 +406,14 @@
    "thema": "Selvkørende"
   },
   {
+   "titel": "Kina varsler modsvar over for USA",
+   "quelle": "Jyllands-Posten",
+   "link": "https://jyllands-posten.dk/international/ECE19949111/kina-varsler-modsvar-over-for-usa/",
+   "datum": "2026-12-21T23:02:00+00:00",
+   "thema": "Handel",
+   "text": "USA's Kongres har vedtaget et lovforslag, der stramme eksportkontrollen med avancerede mikrochips, som er vigtige for kunstig intelligens. Lovforslaget giver Kongressen beføjelser til at kontrollere eksporten af avancerede chips og kræver, at virksomhederne sporer deres chips for at bekæmpe smugling. Kina varsler et resolut modsvar, og handelsministeriet opfordrer USA til at standse det, det kalder en forkert praksis."
+  },
+  {
    "titel": "Plan for håndtering af datacentre er forsinket",
    "quelle": "DR",
    "link": "https://www.dr.dk/nyheder/politik/plan-haandtering-af-datacentre-er-forsinket",
@@ -420,7 +466,8 @@
    "quelle": "B.T.",
    "link": "https://www.bt.dk/udland/jensen-huang-sender-besked-til-ansatte-jeg-svigtede-jer",
    "datum": "2026-12-21T11:17:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Nvidias topchef, Jensen Huang, har sendt en nytårshilsen til de ansatte, hvor han beklager sine personlige fejl. Ifølge New York Times lover virksomheden at skærpe beskyttelsen af sin teknologi. Der ansættes en compliancechef, og et nyt udvalg under bestyrelsen skal føre tilsyn. USA indførte i 2022 begrænsninger for eksport af avancerede AI-chips til Kina af hensyn til national sikkerhed."
   },
   {
    "titel": "Jensen Huang efter utroskabsskandale: - Jeg fortryder inderligt mine fejl",
@@ -465,6 +512,14 @@
    "datum": "2026-12-21T07:42:00+00:00",
    "thema": "Danmark",
    "text": "Google har ifølge artiklen købt en grund i Danmark for et trecifret millionbeløb. Det er angiveligt ikke afgjort, om der skal opføres et datacenter på grunden. I 2020 etablerede techgiganten et stort datacenter i Taulov ved Fredericia. Virksomheden arbejder også på at udvide anlægget med en hal på 30.000 kvadratmeter."
+  },
+  {
+   "titel": "Dagens it-nyheder: 21. december 2026",
+   "quelle": "Computerworld",
+   "link": "https://www.computerworld.dk/live/44/dagens-it-nyheder-21-december-2026",
+   "datum": "2026-12-21T07:30:00+00:00",
+   "thema": "Pleje og hjem",
+   "text": "T-Systems har indgået en aftale med det catalanske selvstyre om at varetage dets digitale infrastruktur. Aftalen er værd 400 millioner euro, svarende til 2,9 milliarder danske kroner, og giver adgang til T-Systems' suveræne cloudplatform. Selskabet forventer, at 40 procent af selvstyrets tjenester og data ligger i platformen, når den er i drift i andet halvår 2027."
   },
   {
    "titel": "De skulle optimere en chip. I stedet skabte de kunst, poesi og holdt et bryllup",
@@ -521,7 +576,8 @@
    "quelle": "Ekstra Bladet",
    "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/robotplaeneklipper-stejl-skraaning-kant-2027/",
    "datum": "2026-12-20T16:00:00+00:00",
-   "thema": "Pleje og hjem"
+   "thema": "Pleje og hjem",
+   "text": "Artiklen beskriver, hvordan man vælger en robotplæneklipper til stejle skråninger og ujævnt terræn. Artiklen anbefaler at måle hældningen flere steder og om robotten kan vende ved kanter som bede, støttemure og stier. Modeller fra Segway, Mammotion, Worx og Husqvarna nævnes. Husqvarna oplyser for Automower 435X AWD NERA op til 70 procent inde i arbejdsområdet og 50 procent ved afgrænsningskablet."
   },
   {
    "titel": "Så meget har Google betalt for grunden til stort datacenterprojekt i Danmark",
@@ -530,115 +586,6 @@
    "datum": "2026-12-20T15:45:00+00:00",
    "thema": "Danmark",
    "text": "Google har betalt knap 100 millioner kroner for landbrugsjord i Kassø i Aabenraa Kommune, hvor selskabet agter at bygge et datacenter. Den største handel er med en landmand, der solgte knap 89 hektar for 68,58 millioner kroner. Det giver 775.000 kroner per hektar, mod en gennemsnitspris på 189.000 kroner. Ifølge AgriWatch løber den samlede handel op i 101,88 millioner kroner."
-  },
-  {
-   "titel": "Senatet vedtager pakke om eksportkontrol af AI-chips og sender den videre til Repræsentanternes Hus",
-   "quelle": "Unite.AI",
-   "link": "https://www.unite.ai/da/senate-passes-ai-chip-export-control-package-sending-it-to-house/",
-   "datum": "2026-12-20T10:14:00+00:00",
-   "thema": "Handel",
-   "text": "Senatet har ved enstemmigt samtykke vedtaget en pakke om eksportkontrol af chips, ifølge CNBC, og den er nu sendt videre til Repræsentanternes Hus. Lovgivningen skal begrænse Kinas adgang til den mest avancerede amerikanske AI-computerkapacitet. Da den vedtagne tekst ikke var tilgængelig, er de præcise krav endnu ikke bekræftet. Pakken samler elementer fra flere forslag."
-  },
-  {
-   "titel": "Robotgressklipper uten kantledning: 6 merker, 80 % stigning",
-   "quelle": "shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdlJkRGtqWHg0WVgwN1ZBMi15NEFtRDVIWUxBYk5hVDdVZ2dsMjh2QmoxTzRKdjhtcVp1TWZUTUQxbzhRYWZ1SE93ekJkVU5naGZXdmlyNWNIc3RNaUpGMGVYZ3puZTVjdmxOS3NILXY2bVItWUVMNFBuS1FpRGtULWpnSGxEZE1MMUJNNDc5bzlBcDlJLUlEMXR1V3dHQzloZ1BlY2RsNG50djdYT0lNdVJVdzlCUkp1SnJpSW9JTQ?oc=5",
-   "datum": "2026-12-20T06:15:08+00:00",
-   "thema": "Pleje og hjem"
-  },
-  {
-   "titel": "Kina tildeler digitale identifikatorer til roboter.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbGUtU2t6RTEzbmdPZW0tZU1Ia2pIb2JxeEV1WlJ2cDJaa1MyclB2ZVlRVl9MMmRjdVpTWUl6NklLMUpvREp6NWRsZWRDUWRjWGlHU3ZiVWF3cmw4bjlSZk83QTNkOW1ZMkt4TTREMFJsbkVuZGRhZGpRVUM2bkltRQ?oc=5",
-   "datum": "2026-12-20T04:13:48+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Tesla-app viser mulige Cybercab-muligheder, men Tesla har ikke bekræftet dem",
-   "quelle": "shattered.io",
-   "link": "https://shattered.io/tesla-app-4-64-0-cybercab-drop-off-four-options-zero-dates-dec-20/",
-   "datum": "2026-12-20T03:06:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Tesla har i appen version 4.64.0 tilføjet Cybercab-support i versionsnoterne, men har ikke forklaret, hvad det dækker, eller hvornår det kommer. En gennemgang af appens kode, ifølge Electric Vehicles, viste et flow for private ejere med fire muligheder: at finde parkering, køre hjem, køre rundt i nærheden og blive parkeret. Oplysningerne stammer fra kodeanalysen, ikke fra en officiel Tesla-meddelelse."
-  },
-  {
-   "titel": "Kinesisk humanoid robot forbløffer med en trippel salto uten tilløp.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQzR2a1pfTDAtRGNVcVNNOVpXSU5RZEx4ak5PQy1HOGttdXYzOVNZOXNPdTZfV2dnbXJzWWJia3IyS2doOEVVNGJrVnJZTGxMeXQ2UV9OcV8xcGNNc3cwbHpDcGVLRmVjUk40MUZub1hRUGY3TkhiLXEyUHZvQUJHaXpMZ0R4eGJ3cEdHQ0IzRV93blRUWTI1eGIwQ1Rna252MzkwZmRB?oc=5",
-   "datum": "2026-12-20T02:26:33+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Tesla taber sag i Californien om gennemsigtighed for Robotaxi",
-   "quelle": "TecnoAndroid",
-   "link": "https://www.tecnoandroid.it/news/tesla-robotaxi-sconfitta-in-california-sulla-riservatezza-2032264/",
-   "datum": "2026-12-20T02:21:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Den kaliforniske myndighed CPUC har vedtaget nye regler, der kræver, at operatører af selvkørende køretøjer offentliggør deres driftsområder. Tesla mente, at oplysningerne ville afsløre forretningshemmeligheder. Kommissionen valgte en mellemvej, hvor generelle data om brugsforhold offentliggøres, mens tekniske detaljer og algoritmer forbliver beskyttet. Ifølge DMV-lister fra november 2026 er Tesla Robotaxi kun godkendt til test med sikkerhedsfører om bord."
-  },
-  {
-   "titel": "Tesla taber i Californien om gennemsigtighed for robotaxier",
-   "quelle": "TecnoAndroid",
-   "link": "https://www.tecnoandroid.it/news/tesla-robotaxi-sconfitta-in-california-sulla-riservatezza-2032264/",
-   "datum": "2026-12-20T02:21:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Den californiske forsyningskommission CPUC har vedtaget nye regler, der kræver at operatører offentliggør oplysninger om det område, hvor deres selvkørende køretøjer må færdes. Tesla havde ifølge egen angivelse argumenteret for, at det ville afsløre forretningshemmeligheder. Ifølge officielle lister fra DMV er Tesla Robotaxi LLC ikke godkendt til kørsel uden menneskelig overvågning, kun test med sikkerhedsfører."
-  },
-  {
-   "titel": "Californien skærper krav om gennemsigtighed for selvkørende køretøjer",
-   "quelle": "TecnoAndroid",
-   "link": "https://www.tecnoandroid.it/news/tesla-robotaxi-sconfitta-in-california-sulla-riservatezza-2032264/",
-   "datum": "2026-12-20T02:21:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Den californiske kommission CPUC har godkendt nye regler, der kræver, at udbydere af selvkørende køretøjer offentliggør deres driftsområder. Ændringer godkendt af DMV skal meddeles inden for én arbejdsdag. Tesla mente, at offentliggørelse ville afsløre fortrolige oplysninger. Kommissionen offentliggør kun generelle data og beskytter tekniske detaljer. Tesla Robotaxi har ifølge DMV kun tilladelse til test med sikkerhedsfører."
-  },
-  {
-   "titel": "Tesla planlægger ny produktionshal til robotaxier i Grünheide ved Berlin",
-   "quelle": "DER SPIEGEL",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6",
-   "datum": "2026-12-20T00:31:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Tesla planlægger en ny produktionshal i Grünheide ved Berlin, hvor der på lang sigt kan bygges op til en million robotaxier. Fabrikken har i dag omkring 13.000 ansatte, og fabrikschef André Thierig regner med flere tusinde nye. Ifølge Tesla vil investeringen i hallen være cirka tre milliarder euro. Produktionen skal ifølge virksomheden starte i 2029."
-  },
-  {
-   "titel": "Tesla vil sælge førerløs Cybercab til private, men uheld rejser spørgsmål",
-   "quelle": "Mint",
-   "link": "https://www.livemint.com/companies/news/elon-musk-s-tesla-pushes-through-to-bring-29-990-driverless-cybercab-to-americans-but-crash-clouds-ambitions-11797738295228.html",
-   "datum": "2026-12-19T19:54:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Tesla forbereder salg af sine førerløse Cybercabs til udvalgte private købere, men et uheld i Texas og en igangværende sikkerhedsundersøgelse rejser nye spørgsmål. Bilen koster 29.990 dollar, og ejerne betaler 299 dollar om måneden for de selvkørende funktioner. Køreområdet er begrænset, og bilerne må ikke bruges kommercielt. Den amerikanske trafiksikkerhedsmyndighed undersøger, om bilen opfylder kravene uden bremsepedaler."
-  },
-  {
-   "titel": "Hvor er alle de andre kloge rumvæsner? Skræmmende teori mistænker kunstig intelligens",
-   "quelle": "videnskab",
-   "link": "https://videnskab.dk/rummet/hvor-er-alle-de-andre-kloge-rumvaesner-skraemmende-teori-mistaenker-kunstig-intelligens/",
-   "datum": "2026-12-19T16:00:00+00:00",
-   "thema": "Robotter",
-   "text": "Michael Garrett, leder af Jodrell Bank Centre for Astrophysics i Storbritannien, har i en artikel fra 2024 foreslået, at kunstig intelligens kan være løsningen på Fermis paradoks. Paradokset handler om, hvorfor vi ikke har set tegn på andre civilisationer, selv om universet er enormt. Garrett mener, at vi bør overveje, om andre arter har stået over for samme afgrund."
-  },
-  {
-   "titel": "Astribot viser kabeldrevne humanoide robotter på CES 2027",
-   "quelle": "Robotics & Automation News",
-   "link": "https://roboticsandautomationnews.com/2026/12/19/astribot-to-demonstrate-cable-driven-humanoid-robots-at-ces-2027/109070/",
-   "datum": "2026-12-19T14:48:00+00:00",
-   "thema": "Robotter",
-   "text": "Den kinesiske robotvirksomhed Astribot vil på CES 2027 vise to autonome demonstrationer. Humanoiden T1 skal spille bordluftishockey mod besøgende, og virksomheden oplyser en reaktionstid på cirka 0,3 sekunder. Robotten S1 skal tilberede drikke. Ifølge virksomheden gør kabeldrevne led bevægelserne fleksible. Virksomheden har kun en app-butik til sit styresystem og oplyser ordrer i tusindeklassen, men antal i drift er ikke angivet."
-  },
-  {
-   "titel": "Astribot viser kabeldrevne humanoide robotter på CES 2027",
-   "quelle": "Robotics & Automation News",
-   "link": "https://roboticsandautomationnews.com/2026/12/19/astribot-to-demonstrate-cable-driven-humanoid-robots-at-ces-2027/109070/",
-   "datum": "2026-12-19T14:48:00+00:00",
-   "thema": "Robotter",
-   "text": "Den kinesiske robotvirksomhed Astribot vil på CES 2027 vise to autonome demonstrationer. Den humanoide robot T1 spiller luftpuck mod besøgende, mens S1 tilbereder drikkevarer. Kabeldrevne led er inspireret af menneskelige sener ifølge virksomheden. Virksomheden oplyser, at reaktionstiden er cirka 0,3 sekunder. Astribot angiver ordrer i tusindeklassen, og messen afholdes i Las Vegas fra 6. til 9. januar."
-  },
-  {
-   "titel": "Astribot viser kabeldrevne humanoide robotter på CES 2027",
-   "quelle": "Robotics & Automation News",
-   "link": "https://roboticsandautomationnews.com/2026/12/19/astribot-to-demonstrate-cable-driven-humanoid-robots-at-ces-2027/109070/",
-   "datum": "2026-12-19T14:48:00+00:00",
-   "thema": "Robotter",
-   "text": "Kinesiske robotvirksomhed Astribot planlægger at vise to autonome anvendelser på CES 2027. Dens T1-robot skal spille lufthockey mod besøgende, og S1-robotten skal tilberede drinks. Ifølge virksomheden reagerer T1 på cirka 0,3 sekunder. Robotterne bruger kabler i stedet for motorer i hver led. Virksomheden oplyser bestillinger i tusindeklassen, men leverancerne er ikke angivet."
   }
  ]
 }
