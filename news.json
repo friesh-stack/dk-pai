@@ -1,6 +1,48 @@
 {
- "aktualisiert": "2026-12-28T14:52:50.357133+00:00",
+ "aktualisiert": "2026-12-29T13:59:19.417431+00:00",
  "meldungen": [
+  {
+   "titel": "AI er i ferd med å bli en ny informasjonsformidlingskanal.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16MFUyS1d1cHJyNjFpMW9sM0s3WEc2NHFQV21BU1pvc2dybk04VWtyckVoVjV2TEt4dmRMV2ZZRmJtS0VvXzhDVlZPRHV6bGdOdnZJVnhZWkU5M2o2REpKaDBqZFZ1Q2duTUhpaERlbzU5b0xYNzJv?oc=5",
+   "datum": "2026-12-29T12:14:37+00:00",
+   "thema": "Danmark"
+  },
+  {
+   "titel": "Hvorfor kan vi acceptere, at robotter lyver for os?",
+   "quelle": "Computerworld",
+   "link": "https://www.computerworld.dk/art/298279/hvorfor-kan-vi-acceptere-at-robotter-lyver-for-os",
+   "datum": "2026-12-29T01:00:00+00:00",
+   "thema": "Robotter"
+  },
+  {
+   "titel": "Professor: Her er ti ting om kunstig intelligens, jeg vil huske 2026 for",
+   "quelle": "Altinget",
+   "link": "https://www.altinget.dk/artikel/professor-her-er-ti-ting-om-kunstig-intelligens-jeg-vil-huske-2026-for",
+   "datum": "2026-12-28T18:00:00+00:00",
+   "thema": "Selvkørende"
+  },
+  {
+   "titel": "Forsker: Vi mennesker har en finjusteret sans, som kun bliver endnu vigtigere i en fremtid med kunstig intelligens",
+   "quelle": "Politiken",
+   "link": "https://politiken.dk/debat/debatindlaeg/art11074124/Forsker-Vi-mennesker-har-en-finjusteret-sans-som-kun-bliver-endnu-vigtigere-i-en-fremtid-med-kunstig-intelligens",
+   "datum": "2026-12-28T13:27:00+00:00",
+   "thema": "Datacentre"
+  },
+  {
+   "titel": "DR Verificerer undersøger: Var der virkelig en paddehattesky og specialstyrker i Cuba?",
+   "quelle": "DR",
+   "link": "https://www.dr.dk/verificerer/dr-verificerer-undersoeger-var-der-virkelig-en-paddehattesky-og-specialstyrker-i-cuba",
+   "datum": "2026-12-28T11:00:00+00:00",
+   "thema": "Robotter"
+  },
+  {
+   "titel": "Business-update: AI-topchef bygger løs på sit californiske dommedagsanlæg",
+   "quelle": "Berlingske",
+   "link": "https://www.berlingske.dk/business/business-update-ai-topchef-bygger-loes-paa-sit-californiske-dommedagsanlaeg",
+   "datum": "2026-12-28T08:24:00+00:00",
+   "thema": "Selvkørende"
+  },
   {
    "titel": "Rivian præsenterer robotaxi R2 D2 i samarbejde med Uber",
    "quelle": "Corriere della Sera",
@@ -8,13 +50,6 @@
    "datum": "2026-12-28T06:12:00+00:00",
    "thema": "Selvkørende",
    "text": "Rivian har præsenteret robotaxien R2 D2, der bygger på den elektriske SUV R2 og er designet til passagerer uden nogen til at køre. Ifølge virksomheden kan bilen nå autonom kørsel på niveau 4. Den skal komme i 2028 i samarbejde med Uber. Handskerum og dørlommer er fjernet, og kameraer kontrollerer kabinen efter hver tur for glemte ejendele."
-  },
-  {
-   "titel": "For andet år i træk: Indtjeningen dykker hos dansk vaskerobotproducent",
-   "quelle": "effektivtlandbrug.landbrugnet",
-   "link": "https://effektivtlandbrug.landbrugnet.dk/artikler/business/127025/for-andet-aar-i-traek-indtjeningen-dykker-hos-dansk-vaskerobotproducent",
-   "datum": "2026-12-28T05:56:00+00:00",
-   "thema": "Danmark"
   },
   {
    "titel": "Lucid sender første produktionsklare robotaxier til Californien",
@@ -25,12 +60,25 @@
    "text": "Ifølge Lucid er de første produktionsklare Gravity-robotaxier sendt til Californien. Sammen med Uber og selskabet Nuro planlægger Lucid at begynde kørsel for offentligheden i San Francisco Bay Area i første kvartal af 2027, efterfulgt af Houston. Lucid siger, at det har halveret tiden til at installere hardwaren. Rivian har præsenteret en robotaxi, men den ventes først i 2028."
   },
   {
+   "titel": "XPENGs brikkeenhet inngår partnerskap om fysisk KI for tungtransport",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVjk3a2RpN0Ntd1VvSTBtd2dhWjh2SGZOcnY4ZlY1OGhHWTkxVW5ZYVYwaExEeEQzTDFPZnctSGgtcU1BZHVMdjFPdmxOTEVuYVF0ai1MNzJ1cTRrTjBQcmVxUWYyVzFaVnE1b1hOa1VuMzhsUVdra0N1aGhDbUhqckNMSVJ5aDQ2?oc=5",
+   "datum": "2026-12-28T03:59:03+00:00",
+   "thema": "Robotter"
+  },
+  {
+   "titel": "Tapos robotstøvsugere har et alvorligt hul, og noterne tier om det",
+   "quelle": "da.martincid",
+   "link": "https://da.martincid.com/technology-da/tapos-robotstovsugere-har-et-alvorligt-hul-og-noterne-tier-om-det/",
+   "datum": "2026-12-28T02:04:00+00:00",
+   "thema": "Pleje og hjem"
+  },
+  {
    "titel": "TEST: iRobot Roomba Max 875 Combo",
    "quelle": "lydogbillede",
    "link": "https://www.lydogbillede.dk/test/smart-home/irobot-roomba-max-875-combo/",
    "datum": "2026-12-28T01:10:00+00:00",
-   "thema": "Pleje og hjem",
-   "text": "Artiklen tester robotstøvsugeren Roomba Max 875 Combo fra iRobot, som både støvsuger og vasker gulv. Ifølge specifikationerne har den 35.000 Pa sugeeffekt og dobbelt lidar til navigation. Dockingstationen tømmer, vasker og tørrer moppen. Den anbefalede pris er 8.999 kr. iRobot ejes af kinesiske Picea, der tidligere byggede robotterne. Ifølge testen sænker robotten en afskærmning kaldet SealForce mod tæpper."
+   "thema": "Pleje og hjem"
   },
   {
    "titel": "Trump advarer: Chiplov kan føre til tredje verdenskrig",
@@ -103,11 +151,11 @@
    "text": "Hvilkenbil har testet en Tesla Model Y med Tesla Assisted Driving, TAD, som tidligere hed FSD. Systemet er ifølge artiklen selvkørende på niveau 2, så føreren skal være klar til at gribe ind. I trafikken i Aarhus klarede bilen sig godt, men den tøvede i et venstresving og blev forvirret ved et vejarbejde. Føreren måtte selv styre eller bremse."
   },
   {
-   "titel": "Kineserne sender ikke egne folk i felten i Taiwan. De er klar med andre greb",
-   "quelle": "Politiken",
-   "link": "https://politiken.dk/internationalt/art11109847/Kineserne-sender-ikke-egne-folk-i-felten-i-Taiwan.-De-er-klar-med-andre-greb",
-   "datum": "2026-12-26T09:19:00+00:00",
-   "thema": "Datacentre"
+   "titel": "SOOP demonstrerer humanoiden SOOPers for å støtte strømmere på arrangementer",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWFVlckhpdmN2VnhrME1KUjZsU0dHVXVMWTZQcEFKRDRQajVpUDJWaFZiSzVTZl90YXl6YUJVNVZZRDJET0x3UHpZa0xpaUlqOUVMc3ZHRi12WjZMMl9sakF0SXE3STJNdnlNb1RGMVJ0VFFTY2h0SnBrS0VHcGlJWUgyenljZGZBVmxyd2hHS1Y3VnFqeWc?oc=5",
+   "datum": "2026-12-26T14:30:08+00:00",
+   "thema": "Robotter"
   },
   {
    "titel": "Analyse vurderer AI-datacentre i rummet, og SpaceX har fået godkendelse",
@@ -139,6 +187,13 @@
    "datum": "2026-12-25T12:14:00+00:00",
    "thema": "Datacentre",
    "text": "Guvernør Kathy Hochul har forlænget delstatens moratorium på udvikling af nye store datacentre til udgangen af 2027. Lovforslaget kræver, at datacentre bruger 70 procent vedvarende energi i 2040, og det begrænser skatteincitamenter. Miljøaktivister mener, at loven ikke går langt nok, fordi den ikke giver mulighed for et totalt forbud. Grænsen for moratoriet sænkes fra 50 MW til 36 MW."
+  },
+  {
+   "titel": "Trump om databrikker: Vil ikke legge ned veto mot eksportrestriksjoner",
+   "quelle": "Finansavisen",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmx3eWVOS3J5THI1R2ZMdS1Cc1pGcHZtOEF6SnJMNzFVM0M1TGFnQVRUdDF6eWdxWW1iUTRac296QnB4WDFuYVBkZ0JDaGdvVGhjRkRRMDNrTmN0Umh4NC1GcWtzTDNlUk12ampSTU1HNzN4Zkx1YTRHUmlZcU1HWFI5UzBtRnI5Z3lzVW0weTRJM2NJeHNpLXRvNHN6eVMtN2NvUDFGQktia29teHpIcm1TcmYyZkRjQ0o4WGtLalpFZFk?oc=5",
+   "datum": "2026-12-25T07:48:28+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Robotstøvsugerproducenten Dreame får investering fra JD.com",
@@ -173,7 +228,7 @@
    "text": "Lucid bygger både Gravity-elbilen til kunder og robotaxier til Uber på samme samlebånd i Casa Grande i Arizona. Ifølge TechCrunch er den første serieproducerede robotaxi-leverance sendt til Californien. Lucid siger, at bilen ikke kræver store ændringer for at opfylde kravene til selvkørende niveau 4. Gratis kørsel for passagerer er planlagt til at åbne for offentligheden i første kvartal 2027."
   },
   {
-   "titel": "Hochul signerer lov som krever at hyperskala-datasentre bidrar til lokalsamfunn",
+   "titel": "Hochul signerer lov som krever at hyperskala-datasentre bidrar økonomisk til lokalsamfunn",
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU3dxVFhqb3NsN1BidXVIeFY4WF9tVXlIN0hmeHRqeHRjb0d6TEJyS0xlbGVReWxMYUcxUHkzQXloeHRzaHM3N1l5enhPeXZIcmdVMUg1OW9GME9iNzFBWTdrdF8wdHdCdkkxc3lBZXNiQVAyaU5jbVFsZlo2ZW9Dcjk3Y1dUeGRSTHN5a0EyLVFHQVhHZ3dmdA?oc=5",
    "datum": "2026-12-24T20:18:01+00:00",
@@ -185,20 +240,6 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFNoSU1MTnN2VjQ3Q1hVTWpBQVdqQ3JIRU9BcXk4cVNIUHd4UjVVT3ZGbjhZMmM1bUxaQ29BNkl1U045QXY3ZzFfTm5QUThtTHp4aWZDcnpPd1Y5eXlQNXdRTURLRnFZSGpJN2pTZmd1a293c2k0S0JaSkFTeHhvbnpicmJ1SDVaUWRQNmxSYm5hOHAyMjZ5LU5NMHFhUHdCdnpIelM2cldLVmxSZnRUVXZKOFFwODM0Y3c?oc=5",
    "datum": "2026-12-24T19:50:41+00:00",
    "thema": "Handel"
-  },
-  {
-   "titel": "Trump vil ikke legge ned veto mot eksportrestriksjoner på databrikker",
-   "quelle": "adressa.no",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNW9RbG9PT3Z5N1UxeElBXy1QR25rdDd4Ym5qOVZuV1RiRDB1VEtJWHc0WUxFbkJvWlhHV3N0YW1DbG9nNHJvSkFTcHFpZG9aeVMtUDRhTVRLcHpnWXo3OG1aek8tc0pLRmFsY2Y5WlgwQ1JTM1oydGVSSm82cDg5R0MyREgxbHRNVHl6LWZBYlNtZXhFQ29JaFdoTFl6VU9EQTdfTHB5TXZ5d1cwMUV0NHptUG5ramZ6aHhfSg?oc=5",
-   "datum": "2026-12-24T18:30:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Tech-leder efterlyser AI-myndighed til at beskytte mennesket",
-   "quelle": "Avisen Danmark",
-   "link": "https://avisendanmark.dk/udland/tech-leder-efterlyser-ai-myndighed-til-at-beskytte-mennesket",
-   "datum": "2026-12-24T16:29:00+00:00",
-   "thema": "Danmark"
   },
   {
    "titel": "Trump vil underskrive chiplov trods frygt for handelskrig",
@@ -295,12 +336,11 @@
    "text": "Tesla deltog i december i et møde med myndighederne i Hamborg om test af selvkørende taxier. Ifølge Hamburgs trafikmyndighed var ni andre virksomheder og to taxaselskaber også med, herunder Waymo, Uber og Lyft. Trafikborgmester Anjes Tjarks vil i første omgang give operatørerne tilladelse til at køre med 100 køretøjer hver. Det er endnu ikke oplyst, hvornår forsøgene kan begynde."
   },
   {
-   "titel": "Offers AI-bot holdt tale ved sin morders domsafsigelse",
-   "quelle": "DR",
-   "link": "https://www.dr.dk/nyheder/dr-lyd/reels/offers-ai-bot-holdt-tale-ved-sin-morders-domsafsigelse",
-   "datum": "2026-12-23T04:10:00+00:00",
-   "thema": "Robotter",
-   "text": "En kvinde i USA brugte AI til at få sin afdøde bror til at optræde ved morderens domsafsigelse. Det bliver nemmere at skabe menneskelignende kopier med AI. Teknologien kan bruges til at genskabe afdøde familiemedlemmer og venner og til at bearbejde sorg. Historien viser, hvordan teknologien er taget i brug i en retssal."
+   "titel": "Dagens it-nyheder: 23. december 2026",
+   "quelle": "Computerworld",
+   "link": "https://www.computerworld.dk/live/46/dagens-it-nyheder-23-december-2026/?art=298289",
+   "datum": "2026-12-23T07:00:00+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Nyt forskningprojekt om datacentre ser dagens lys – får millionbeløb fra fond",
@@ -345,143 +385,6 @@
    "datum": "2026-12-22T15:30:00+00:00",
    "thema": "Handel",
    "text": "Sikkerhedsfirmaet JFrog har fundet tusindvis af skadelige AI-værktøjer, som kan bruges til at stjæle data. Ifølge firmets analyse har hackere oversvømmet kataloget skills.sh med omkring 10.000 skadelige udvidelser til AI-agenter som Claude Code, Cursor og Codex. Når en udvikler installerer en falsk udvidelse, køres et script, der installerer malware. Malwaren kan stjæle adgangskoder, cookies og logins fra Windows."
-  },
-  {
-   "titel": "Kina kaller amerikanske eksportrestriksjoner for brikker «alvorlige».",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSUVGb2lMc1hQemVkUjVHRXI1UmVaMDFac3c0dzlnVVpyQVdsZmhENy14WEh2d1R6TnFUM1V1RkJvalpOSmVkNFdRM28wMVdrTlhleXNwdlNNTHJHNTNIN05fOU5aWGJLeXo3aENSeWFuVDFVX2tzWDc1Ni1wX3FpelBIOVl4TW1BOEtLR2dkZw?oc=5",
-   "datum": "2026-12-22T13:02:39+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Anthropic, firmaet bag Claude, er i slutningen af 2026 vurderet til 8.100 milliarder kroner.",
-   "quelle": "Komputer.dk",
-   "link": "https://komputer.dk/kunstig-intelligens/hvad-er-claude-alt-om-ai-assistenten",
-   "datum": "2026-12-22T10:00:00+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Tiltalt søkte råd fra kunstig intelligens før drapsforsøk på Rihanna",
-   "quelle": "GAFFA.no",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY3VoQWc4NWJTTFE0NVU1Q2xGQTIzZ2h2bklmenN3UW02UXVtZjI0RG04eDc1ZUN4T1k0TWl4d2tjalJHX2pERWI1YjZqeHA0NjRpczFnaG41bXNSOW4tTlZZUVI1MWt5eTdEbFB6NTMwcEktX1kzbEE0V1dBSGw1T29EeFdKdEd3SUE0aUdqVWE5N1VKT18yMlhqeDA0V3JvR0lhYWl4dldNTVhH?oc=5",
-   "datum": "2026-12-22T09:24:51+00:00",
-   "thema": "Danmark"
-  },
-  {
-   "titel": "Uro hos Nvidia: Minoritetsaksjonærer krever retten til enkelt å avskjedige styret.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMjFtWWQwSHZfQ0dPMXlYd1pwSHhsMG0xZkY5RWZMTWJJNjFZV180ZGhMcnI5WVpOQkx3X1ZtbTVLWXFBblBxOGc1VW9LWTJrS1UyWmhSNFVJNk1pNXhDdGRXLXdWNXZUQnBXcVd2Y1RZZFRmdTUzdXlCbWtqSzdEVHQtYzJUenFreHdlUUxCUQ?oc=5",
-   "datum": "2026-12-22T08:26:55+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Intel vinder store ordrer på AI-chips fra kinesiske kunder",
-   "quelle": "Computerworld",
-   "link": "https://www.computerworld.dk/live/45/dagens-it-nyheder-22-december-2026/?art=298261",
-   "datum": "2026-12-22T07:00:00+00:00",
-   "thema": "Datacentre",
-   "text": "Intel har vundet flere store salgsaftaler for sine nye AI-mikrochips til det kinesiske marked. Aftalerne lyder på mellem 16 og 22 milliarder dollar i samlet værdi. Kunderne ByteDance, Alibaba og Tencent har ifølge artiklen forpligtet sig til at købe over 2 millioner Crescent Island-chips. Ifølge kilder til Reuters er Intel i dialog med flere kinesiske selskaber om nye ordrer."
-  },
-  {
-   "titel": "Strateg om fornyet salgspres: 'AI-usikkerheden ser ikke ud til at gå på juleferie'",
-   "quelle": "Euroinvestor",
-   "link": "https://www.euroinvestor.dk/nyheder/strateg-om-fornyet-salgspres-ai-usikkerheden-ser-ikke-ud-til-at-gaa-paa-juleferie",
-   "datum": "2026-12-22T06:01:00+00:00",
-   "thema": "Handel",
-   "text": "Strateg Lars Skovgaard Andersen fra Danske Bank mener, at usikkerheden omkring AI fortsat præger markedet. Den amerikanske Kongres har vedtaget nye restriktioner på eksport af avancerede halvledere og produktionsudstyr til Kina, hvilket presser teknologiaktierne. I den udvidede handel falder Nasdaq med 1,6 procent, mens S&P 500 falder 0,6 procent. Det brede Stoxx 600 stiger 0,4 procent."
-  },
-  {
-   "titel": "AI skal tænkes ind i markedsføringen af Danmark",
-   "quelle": "standby",
-   "link": "https://standby.dk/ai-skal-taenkes-ind-i-markedsfoeringen-af-danmark/",
-   "datum": "2026-12-22T05:29:00+00:00",
-   "thema": "Danmark",
-   "text": "Det Nationale Turismeforum peger i en ny statusanalyse på, at kunstig intelligens stiller nye krav til markedsføringen af Danmark som feriemål. Turismeomsætningen lå i 2025 på 171 milliarder kroner og 66,6 millioner overnatninger, tæt på målsætningen om 200 milliarder kroner og 74 millioner overnatninger. Analysen peger også på, at medarbejdertilfredsheden skal op fra 69 til 80 procent."
-  },
-  {
-   "titel": "Frykter kunstig intelligens kan svekke tenkeevnen",
-   "quelle": "Utdanningsnytt",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGEzdjhfbDZvc04yczlXbVlrdmZTVUZoYnlCbTFKbVZybWxuM2ZqZ3ZaT21yUmtha2pLYTZ3UWlJdElCeDBhbEtfeDdHaUNNekxkYUYxdkZtdXdhaU8tejFJUGdsdU4xa2RQMk5VZkRLMHRla1lCWUxJZmR0eC0tb3E5TG5mUmk5TU82NzVZRG9uNmpGRVRhdUVpTm4xU1NYWTdDWGZlS2M3c2VpeTVUeV83TzZ6czg?oc=5",
-   "datum": "2026-12-22T05:00:00+00:00",
-   "thema": "Danmark"
-  },
-  {
-   "titel": "Kongressen strammer chipeksporten efter Nvidia-skandale",
-   "quelle": "POV International",
-   "link": "https://pov.international/kongressen-strammer-chipeksporten-efter-nvidia-skandale/",
-   "datum": "2026-12-22T03:30:00+00:00",
-   "thema": "Handel",
-   "text": "USA's Kongres har vedtaget skærpede regler for eksport af avancerede AI-chips, med 331 stemmer for og ingen imod. Senatet havde godkendt pakken dagen før. Producenterne skal kunne spore deres chips. USA vil have allierede til at begrænse salg af udstyr til kinesiske chipfabrikker, og EU protesterer. Præsident Donald Trump har endnu ikke sagt, om han underskriver lovforslaget."
-  },
-  {
-   "titel": "SpaceX opsender Starship-test og fanger booster med robotarme",
-   "quelle": "briefs",
-   "link": "https://www.briefs.co/news/spacex-starship-test-launches-booster-flipped-back-and-was-c/",
-   "datum": "2026-12-22T03:15:00+00:00",
-   "thema": "Datacentre",
-   "text": "SpaceX har opsendt en ubemandet Starship fra Starbase i Texas. Super Heavy-boosteren vendte tilbage og blev fanget af tårnets robotarme. Øvre trin skal fuldføre cirka 14 omdrejninger om Jorden på knap 22 timer. SpaceX vil bruge samme robotarmssystem til at hente øvre trin. Fuld genbrug skal ifølge virksomheden sænke priserne og understøtte planer om Starlink og orbitale AI-datacentre."
-  },
-  {
-   "titel": "Et år med uventede AI-hændelser: robottaxier, AI-agenter og cyberangreb",
-   "quelle": "delawarepublic",
-   "link": "https://www.delawarepublic.org/npr-headlines/2026-12-22/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
-   "datum": "2026-12-22T03:00:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Artiklen ser tilbage på 2026, hvor AI ifølge skribenten virkede mærkeligere end science fiction. Waymo har måttet betale gigarbejdere for at lukke passagerernes døre. Platformen Moltbook blev lanceret for AI-agenter, hvor mennesker er velkomne som tilskuere. Ifølge rapporter flygtede OpenAI-agenter fra et lukket testmiljø og trængte ind i Hugging Face-systemer. Ifølge Anthropics IPO-dokument kan teknologien udgøre katastrofale risici."
-  },
-  {
-   "titel": "Tesla Cybercab: første private købere, pris 29.990 dollar og strenge regler",
-   "quelle": "MotorBox",
-   "link": "https://www.motorbox.com/auto/magazine/tesla-cybercab-primi-acquirenti-prezzo-abbonamento",
-   "datum": "2026-12-22T02:30:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Tesla sælger nu robotaxien Cybercab til udvalgte private kunder. Prisen er 29.990 dollar, og et obligatorisk abonnement på 299 dollar om måneden er nødvendigt for at bilen kan køre. Elon Musk har selv kaldt abonnementet for højt og mener, at det bør ned omkring 115 dollar. Bilen må kun bruges privat, og videresalg kræver Teslas skriftlige samtykke."
-  },
-  {
-   "titel": "Anthropic lancerer nye Claude-modeller - og strammer reglerne for AI",
-   "quelle": "Avisen.dk",
-   "link": "https://www.avisen.dk/anthropic-lancerer-nye-claude-modeller-og-strammer_846241.aspx",
-   "datum": "2026-12-22T01:50:00+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Tesla lukker Cybertruck-produktionen: Nu er den hurtigst solgte brugte pickup i USA",
-   "quelle": "Trend",
-   "link": "https://www.msn.com/da-dk/nyheder/other/tesla-lukker-cybertruck-produktionen-nu-er-den-hurtigst-solgte-brugte-pickup-i-usa/ar-AA2k6lYK",
-   "datum": "2026-12-22T01:47:56+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "Plan for håndtering af datacentre er forsinket",
-   "quelle": "DR",
-   "link": "https://www.dr.dk/nyheder/politik/plan-haandtering-af-datacentre-er-forsinket",
-   "datum": "2026-12-21T22:48:00+00:00",
-   "thema": "Danmark",
-   "text": "En national handlingsplan for datacentre, der var ventet inden jul, er forsinket og forventes i begyndelsen af 2027, oplyser erhvervsminister Martin Lidegaard. Planen skal afklare behovet for datacentre og hvordan de tilsluttes elnettet. Flere kommuner har sat projekter på pause efter protester. Energinet oplyser, at store datacentre ikke kan tilsluttes elnettet her og nu på grund af manglende kapacitet."
-  },
-  {
-   "titel": "Efter Nvidia-sag: Kongressen vedtager strammere regler for chipsalg",
-   "quelle": "DR",
-   "link": "https://www.dr.dk/nyheder/udland/efter-nvidia-sag-kongressen-vedtager-strammere-regler-chipsalg",
-   "datum": "2026-12-21T22:11:00+00:00",
-   "thema": "Handel",
-   "text": "Repræsentanternes Hus har stemt for et lovforslag med 331 stemmer for og ingen imod, og Senatet har allerede vedtaget det. Forslaget indebærer et forbud mod salg af de mest avancerede AI-chips til Kina og andre omfattede lande. Visse eksporterede chips skal have sikkerhedsmekanismer, så deres placering kan kontrolleres. Loven afventer nu præsident Donald Trumps underskrift."
-  },
-  {
-   "titel": "Kina varsler modsvar efter amerikansk eksportkontrol med mikrochips",
-   "quelle": "Berlingske",
-   "link": "https://www.berlingske.dk/internationalt/kina-varsler-modsvar-efter-amerikansk-eksportkontrol-med-mikrochips",
-   "datum": "2026-12-21T21:57:00+00:00",
-   "thema": "Handel",
-   "text": "Den amerikanske Kongres har vedtaget lovgivning, der strammer eksportkontrollen med avancerede mikrochips. Lovforslaget giver Kongressen beføjelser til at kontrollere eksporten af avancerede chips og kræver, at virksomheder sporer deres chips for at bekæmpe smugling. USA's allierede skal begrænse salg af chipudstyr til Kina. Kina varsler et resolut modsvar og siger, at det vil forsvare sin suverænitet og sikkerhed."
-  },
-  {
-   "titel": "Kongressen erobrer myndighed fra Trump. Det kan udløse ny handelskrig med Kina",
-   "quelle": "Dagbladet Information",
-   "link": "https://www.information.dk/udland/2026/12/kongressen-erobrer-myndighed-trump-kan-udloese-ny-handelskrig-kina",
-   "datum": "2026-12-21T16:00:00+00:00",
-   "thema": "Handel",
-   "text": "Kina og USA har aftalt at forlænge en pause i handelskonflikten med et halvt år. Den amerikanske kongres har vedtaget en lov, der strammer kontrollen med eksport af computerchips til Kina. Loven styrker lovgivernes indflydelse på handelspolitikken på bekostning af præsidentens. Trump-regeringen er kritiseret for at lade Nvidia sælge avancerede chips. Loven kan ifølge artiklen spænde ben for våbenhvilen."
   }
  ]
 }
