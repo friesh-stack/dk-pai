@@ -1,6 +1,52 @@
 {
- "aktualisiert": "2026-12-30T13:12:06.672424+00:00",
+ "aktualisiert": "2026-12-31T13:29:45.951108+00:00",
  "meldungen": [
+  {
+   "titel": "VinDynamics utplasserer den humanoide roboten Dyno på Vincom kjøpesentre.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSDJMNXJMTksxcDJoQ3lWSkdwNHBwak9XMHRucDZBdTdKOVo3OGI0QUxEU2pUX1RNQjZ1T1g0Vm1sRHJWcmM2RWRETHdkcnlHODZWUmY1cXdGNVZfRE1uOVJhWDIxZDRlYnRwRmVlUDhDcG5ZeG5INkRLMThEOTFZeW5ZT1BVZUJlUnRqZXotZktuTkdtLXJyU1ZrQWpmZi00SU95RWh4YmNrU1Bo?oc=5",
+   "datum": "2026-12-31T07:25:46+00:00",
+   "thema": "Robotter"
+  },
+  {
+   "titel": "Tesla kan vende tilbage til vækst i leverancer i 2026",
+   "quelle": "Báo Mới",
+   "link": "https://baomoi.com/tesla-sap-cham-dut-da-giam-doanh-so-c56894807.epi",
+   "datum": "2026-12-31T03:31:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Tesla kan ifølge analytikeres prognoser vende tilbage til vækst i leverancer i 2026 efter tre års fald. Visible Alpha citeres for et estimat på cirka 479.000 biler i fjerde kvartal, en stigning på 14,6 procent. Europa fremhæves som et lyspunkt, mens salget i Kina er svagt. Investorer fokuserer mere på selvkørende teknologi, robotaxi og Cybercab end på bilsalget alene."
+  },
+  {
+   "titel": "AI-forskerens bedste gæt: Hvad sker der med kunstig intelligens i 2027 – og de næste mange år?",
+   "quelle": "videnskab",
+   "link": "https://videnskab.dk/teknologi/ai-forskerens-bedste-gaet-hvad-sker-der-med-kunstig-intelligens-i-2027-og-de-naeste-mange-aar/",
+   "datum": "2026-12-30T16:00:00+00:00",
+   "thema": "Robotter",
+   "text": "Forfatteren forklarer, at ingen med sikkerhed kan forudsige udviklingen af kunstig intelligens. En rapport fra 2025, AI 2027, forudsagde blandt andet superintelligens i 2027. Forfatteren vurderer selv at økonomien snarere kan bremse udviklingen blandt andet gennem økonomisk udmattelse, folkelig modstand og et teknisk plateau. Det kan lede til en decentralisering, hvor flere nye aktører kommer ind på markedet."
+  },
+  {
+   "titel": "Tesla søger udvidelse af fabrikken i Tyskland og satser på Cybercab",
+   "quelle": "FormulaPassion.it",
+   "link": "https://www.formulapassion.it/auto/auto-news/tesla-produzione-espansione-gigafactory-germania",
+   "datum": "2026-12-30T15:30:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Tesla har indsendt en ansøgning til miljømyndigheden i Brandenburg om en anden delvis godkendelse til udvidelse af sin fabrik i Gruenheide ved Berlin. Tesla har planer om at investere cirka tre milliarder euro i en ny produktionshal. Den førerløse bil Cybercab står centralt i udvidelsen, som ifølge Ansa kan produceres i op til en million eksemplarer i Gruenheide."
+  },
+  {
+   "titel": "Tesla tar en U-sving: Europeiske kjøpere tilbake",
+   "quelle": "Finansavisen",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ0s0X3dHX2NSNnd1NzhzWEJNWGpZN0FaS0pXWnFLUXBYamhmek5Tc3FkX2FOQnR1aUxUWVI5MFZQYWVsU3VnM2tLQzNmaVlpYWp6Y3ROb3RZQTlYblRnV01Jd19NN2hYekFNYXVqaGRzR3NkYjBNMGVjcGpKNmEtY19mOTUwUVJYR3U5MnBweUlLZzdUZlNfRW9KanV5NGFtRnc?oc=5",
+   "datum": "2026-12-30T13:30:15+00:00",
+   "thema": "Selvkørende"
+  },
+  {
+   "titel": "Selvkørende biler er kommet til Danmark – nu skal de testes",
+   "quelle": "mobilsiden",
+   "link": "https://mobilsiden.dk/nyheder/opkoblede-biler/elbilteknologier/selvkoerende-biler-er-kommet-til-danmark-nu-skal-de-testes/",
+   "datum": "2026-12-30T08:05:00+00:00",
+   "thema": "Selvkørende",
+   "text": "GreenMobility har fået de første WeRide GXR-biler til test i København, Frederiksberg, Gentofte og dele af Amager. Bilerne kortlægger området med en operatør bag rattet, så ture kan ikke bestilles endnu. Selskabet sigter efter at åbne for offentligheden i første halvår af 2027, men direktøren kan ikke sætte en dato på. Myndighedsgodkendelse mangler endnu."
+  },
   {
    "titel": "VinMotion setter et globalt preg med sin transkontinentale robotkontrollteknologi.",
    "quelle": "Vietnam.vn",
@@ -23,6 +69,13 @@
    "thema": "Robotter"
   },
   {
+   "titel": "XPENGs administrerende direktør tror humanoidroboter vil gi større overskudd enn bilvirksomheten innen fire år",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY2VwYkRNS2k0c2MxcXhxTWhyakszM096QllPTW9lWnNTQVh1eU1zTDE5eEFjZWxEeUhoOUl0czVaSTBwMlZYVlhnY1dYRU4xYTFsRVVwZXdlRl8tUVNhUUlTYmtZNjZCM3lwb1BWTF9ndVBjSk5NNFJqOEZLQ2xKTmZrcnRFQ1NoSEdoclc3R3FyeEdLNEktU053?oc=5",
+   "datum": "2026-12-30T02:01:02+00:00",
+   "thema": "Robotter"
+  },
+  {
    "titel": "Turkisblå taxatur til 26 kroner vækker bekymring på Christiansborg",
    "quelle": "DR",
    "link": "https://www.dr.dk/nyheder/indland/turkisblaa-taxatur-til-26-kroner-vaekker-bekymring-paa-christiansborg",
@@ -34,7 +87,8 @@
    "quelle": "Bornholm.nu",
    "link": "https://bornholm.nu/nyheder/kommunale-robotter-udbetaler-loentilskud/145197",
    "datum": "2026-12-29T17:27:00+00:00",
-   "thema": "Robotter"
+   "thema": "Robotter",
+   "text": "Dele af arbejdet med at beregne og udbetale fleksløntilskud og løntilskud til virksomheder på Bornholm er overtaget af robotter. Det fremgår af en orientering fra den kommunale administration til Social- og Beskæftigelsesudvalget. Computerprogrammer udfører en række rutineprægede administrative opgaver. Artiklen oplyser ikke, hvor mange sager eller hvor store beløb det drejer sig om."
   },
   {
    "titel": "Over 22 000 humanoide roboter er produsert, men deres økonomiske effektivitet er fortsatt et debattemne.",
@@ -56,6 +110,29 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16MFUyS1d1cHJyNjFpMW9sM0s3WEc2NHFQV21BU1pvc2dybk04VWtyckVoVjV2TEt4dmRMV2ZZRmJtS0VvXzhDVlZPRHV6bGdOdnZJVnhZWkU5M2o2REpKaDBqZFZ1Q2duTUhpaERlbzU5b0xYNzJv?oc=5",
    "datum": "2026-12-29T12:14:37+00:00",
    "thema": "Danmark"
+  },
+  {
+   "titel": "Ekspert med dyster USA–melding: 'Får enorme konsekvenser for os alle'",
+   "quelle": "B.T.",
+   "link": "https://www.msn.com/da-dk/nyheder/other/ekspert-med-dyster-usa-melding-fÃ¥r-enorme-konsekvenser-for-os-alle/ar-AA2ky2BR",
+   "datum": "2026-12-29T07:04:15+00:00",
+   "thema": "Robotter"
+  },
+  {
+   "titel": "Musk, Zuckerberg, Altman og Amodei skal vidne for amerikansk kongres om AI",
+   "quelle": "The Guardian",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+   "datum": "2026-12-29T04:25:00+00:00",
+   "thema": "Datacentre",
+   "text": "Fem fremtrædende teknologiledere, herunder Elon Musk, Mark Zuckerberg og Sam Altman, skal vidne for den amerikanske kongres den 9. februar. Frank Pallone, der bliver formand for udvalget for energi og handel, siger at amerikanerne ønsker klare regler for kunstig intelligens. Lovgiverne har foreslået uafhængige sikkerhedstests, beskyttelse af forbrugere og arbejdere samt værn mod AI-baseret cyberangreb."
+  },
+  {
+   "titel": "Google og Hydro-Québec uenige om højere elpriser til datacentre",
+   "quelle": "The Globe and Mail",
+   "link": "https://www.theglobeandmail.com/canada/article-google-hydro-quebec-battle-data-centre-power-rates/",
+   "datum": "2026-12-29T02:00:00+00:00",
+   "thema": "Datacentre",
+   "text": "Google har planlagt et datacenter syd for Montreal siden 2021, men byggeriet er endnu ikke startet. Hydro-Québec vil fordoble den elpris, som store datacentre skal betale, og mener at overskuddet af el er forsvundet. Ifølge Google er det uretfærdigt at udpege én sektor, og selskabet har modsat sig forslaget under høringer."
   },
   {
    "titel": "Hvorfor kan vi acceptere, at robotter lyver for os?",
@@ -83,7 +160,8 @@
    "quelle": "DR",
    "link": "https://www.dr.dk/verificerer/dr-verificerer-undersoeger-var-der-virkelig-en-paddehattesky-og-specialstyrker-i-cuba",
    "datum": "2026-12-28T11:00:00+00:00",
-   "thema": "Robotter"
+   "thema": "Robotter",
+   "text": "DR Verificerer har fundet AI-genererede og ægte videoer, der deles i forbindelse med USA's angreb i Cuba. Ifølge TRT News stammer en video, der skulle vise Havana, fra et iransk missilangreb mod Israel i oktober 2024. En anden video af amerikanske specialstyrker har tidligere været delt i forbindelse med Venezuela. Den ligner scener fra computerspillet Arma 3."
   },
   {
    "titel": "Business-update: AI-topchef bygger løs på sit californiske dommedagsanlæg",
@@ -120,14 +198,16 @@
    "quelle": "da.martincid",
    "link": "https://da.martincid.com/technology-da/tapos-robotstovsugere-har-et-alvorligt-hul-og-noterne-tier-om-det/",
    "datum": "2026-12-28T02:04:00+00:00",
-   "thema": "Pleje og hjem"
+   "thema": "Pleje og hjem",
+   "text": "TP-Link har rettet tre sikkerhedshuller i fire Tapo-robotstøvsugere, blandt andet et hul som virksomheden vurderer til 8,5 ud af 10. Ifølge TP-Link kan det give en angriber fuld kontrol, men kun hvis angriberen allerede er på samme lokale netværk med høj adgang. Opdateringsnoterne nævner kun forbedret sikkerhed og stabilitet. Ejere kan opdatere via Tapo-appen under Me og Firmware Update."
   },
   {
    "titel": "TEST: iRobot Roomba Max 875 Combo",
    "quelle": "lydogbillede",
    "link": "https://www.lydogbillede.dk/test/smart-home/irobot-roomba-max-875-combo/",
    "datum": "2026-12-28T01:10:00+00:00",
-   "thema": "Pleje og hjem"
+   "thema": "Pleje og hjem",
+   "text": "Testen omhandler iRobot Roomba Max 875 Combo, en robotstøvsuger og gulvvasker med selvtømmende dock. Testeren skriver, at robotten fjernede næsten alle hundehår fra en smudsmåtte efter én tur. Producenten oplyser en sugeeffekt på 35.000 Pa, men testeren påpeger, at tallet ikke siger, hvor meget der når ned i tæppet. iRobot ejes nu af kinesiske Picea. Vejl. pris er 8.999 kr."
   },
   {
    "titel": "Trump advarer: Chiplov kan føre til tredje verdenskrig",
@@ -150,7 +230,16 @@
    "quelle": "Dagbladet Information",
    "link": "https://www.information.dk/2026/12/nytaarsspecial-ai-indtoget-2026-laerte-vaere-mennesker",
    "datum": "2026-12-27T16:00:00+00:00",
-   "thema": "Robotter"
+   "thema": "Robotter",
+   "text": "Anders Søgaard, professor ved Københavns Universitet, samler i en nytårsspecial op på AI-året 2026. Han mener ikke, at AI's løsning af matematiske gåder betyder, at den er blevet klogere end mennesker. Det er lettere at lære en robot at slå en skakmester end at hælde et glas vand op. Han har skrevet en bog om kunstig intelligens i 1980'erne."
+  },
+  {
+   "titel": "Data Center Frontier gør status over sine forudsigelser for datacentre i 2026",
+   "quelle": "Data Center Frontier",
+   "link": "https://www.datacenterfrontier.com/machine-learning/article/55427153/scorecard-looking-back-at-data-center-frontiers-2026-industry-predictions",
+   "datum": "2026-12-27T16:00:00+00:00",
+   "thema": "Datacentre",
+   "text": "Data Center Frontier gør status over sine forudsigelser for 2026. Mange prognoser om fysisk infrastruktur blev bekræftet, mens den finansielle side blev mere kompleks. I marts samlede Det Hvide Hus AI-virksomheder om et Ratepayer Protection Pledge. Ifølge Data Center Watch blev 45 projekter til næsten 68 milliarder dollar blokeret eller forsinket i andet kvartal på grund af lokal modstand."
   },
   {
    "titel": "Skal blogger klippe sig skaldet? Viral strid om Musk-væddemål",
@@ -191,6 +280,14 @@
    "text": "Shattered beskriver en forklaring fra Jalopnik, offentliggjort 27. december 2026, om forskellen mellem selvkørende og autonome biler. Ifølge Jalopnik er det ofte ord, folk bruger om hinanden. Forskellen ligger i, hvor meget kontrol køretøjet har, og om en fører skal være til stede. Artiklen peger også på NHTSA, som bruger betegnelsen automatiske kørselssystemer og undgår ordet selvkørende."
   },
   {
+   "titel": "Anthropic-ingeniør siger, at den kontrollerende elite ikke behøver at være menneskelig",
+   "quelle": "OfficeChai",
+   "link": "https://officechai.com/ai/the-elite-who-are-in-control-dont-need-to-be-human-anthropic-employee-michael-graczyk/",
+   "datum": "2026-12-26T23:34:00+00:00",
+   "thema": "Datacentre",
+   "text": "En ingeniør hos Anthropic skrev på X, at den elite, der har kontrollen, ikke behøver at være mennesker. Ifølge ingeniøren er det at overlade civilisationen til en tilpasset superintelligens ikke grundlæggende anderledes end den overdragelse, mennesker allerede foretager i det moderne samfund. Andre brugere kritiserede synspunktet og påpegede, at mennesker i dag kan tage magten tilbage gennem politik eller strejker."
+  },
+  {
    "titel": "Kawasakis topchef: Humanoide robotter er næsten meningsløse på fabrikken",
    "quelle": "da.martincid",
    "link": "https://da.martincid.com/technology-da/kawasakis-topchef-humanoide-robotter-er-naesten-meningslose-pa-fabrikken/",
@@ -212,6 +309,14 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWFVlckhpdmN2VnhrME1KUjZsU0dHVXVMWTZQcEFKRDRQajVpUDJWaFZiSzVTZl90YXl6YUJVNVZZRDJET0x3UHpZa0xpaUlqOUVMc3ZHRi12WjZMMl9sakF0SXE3STJNdnlNb1RGMVJ0VFFTY2h0SnBrS0VHcGlJWUgyenljZGZBVmxyd2hHS1Y3VnFqeWc?oc=5",
    "datum": "2026-12-26T14:30:08+00:00",
    "thema": "Robotter"
+  },
+  {
+   "titel": "Kina varsler modtiltag mod ny amerikansk lov om databrikker",
+   "quelle": "E24",
+   "link": "https://e24.no/internasjonal-oekonomi/i/JnE8Eb/kina-varsler-mottiltak-mot-usas-brikkelov",
+   "datum": "2026-12-26T13:39:00+00:00",
+   "thema": "Handel",
+   "text": "Kinas myndigheder lover at beskytte landets interesser efter, at den amerikanske kongres har vedtaget strengere eksportkontrol med databrikker. Handelsministeriet advarer om kaos i forsyningskæder og siger, at USA må bære ansvaret. Teknologianalytiker Dan Ives anslår, at 15 til 20 procent af Nvidias brikkesalg kan blive berørt i værste fald. Også hollandske ASML kan blive ramt."
   },
   {
    "titel": "Analyse vurderer AI-datacentre i rummet, og SpaceX har fået godkendelse",
@@ -296,46 +401,6 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFNoSU1MTnN2VjQ3Q1hVTWpBQVdqQ3JIRU9BcXk4cVNIUHd4UjVVT3ZGbjhZMmM1bUxaQ29BNkl1U045QXY3ZzFfTm5QUThtTHp4aWZDcnpPd1Y5eXlQNXdRTURLRnFZSGpJN2pTZmd1a293c2k0S0JaSkFTeHhvbnpicmJ1SDVaUWRQNmxSYm5hOHAyMjZ5LU5NMHFhUHdCdnpIelM2cldLVmxSZnRUVXZKOFFwODM0Y3c?oc=5",
    "datum": "2026-12-24T19:50:41+00:00",
    "thema": "Handel"
-  },
-  {
-   "titel": "Trump vil underskrive chiplov trods frygt for handelskrig",
-   "quelle": "DR",
-   "link": "https://www.dr.dk/nyheder/udland/trump-vil-underskrive-chiplov-trods-frygt-handelskrig",
-   "datum": "2026-12-24T10:43:00+00:00",
-   "thema": "Handel",
-   "text": "USA's præsident Donald Trump vil underskrive et lovforslag om strammere kontrol med eksport af avancerede mikrochips og chipproduktionsudstyr, så snart det sendes til ham. Han mener, at loven vil skabe mange problemer. Kina har varslet et modsvar, og ifølge Reuters overvejer landet restriktioner på sjældne jordarter, herunder et totalt eksportforbud. Formanden for EU-Kommissionen har kritiseret lovforslaget."
-  },
-  {
-   "titel": "Datacentre på havet kan mindske miljøskader, hævder virksomheder",
-   "quelle": "The Guardian",
-   "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-   "datum": "2026-12-24T06:07:00+00:00",
-   "thema": "Datacentre",
-   "text": "Virksomheder, der bygger datacentre på havet, hævder, at det kan mindske skaderne fra datacentre på land. Eksperter peger på lokale risici for fugle og hvaler. Panthalassa bygger flydende noder drevet af bølgeenergi. Pilotnoden skal ifølge selskabet ud i Stillehavet i januar. CEO'en håber dog på tusindvis af noder i den sydlige halvkugle."
-  },
-  {
-   "titel": "Tech-boss advarer mod akut situation: AI er nu »klogere end mennesker på flere vigtige områder«",
-   "quelle": "Berlingske",
-   "link": "https://www.berlingske.dk/business/tech-boss-advarer-mod-akut-situation-aier-nu-klogere-end-mennesker-paa-flere-vigtige-omraader",
-   "datum": "2026-12-24T04:05:00+00:00",
-   "thema": "Danmark",
-   "text": "OpenAIs topchef kalder den nuværende situation for AI et kritisk tidspunkt. Han opfordrer den amerikanske regering til at gribe ind. Ifølge ham er kunstig intelligens nu blevet klogere end mennesker på flere vigtige områder. Det er hans egen vurdering, som artiklen gengiver. Artiklen omtaler ikke yderligere, hvad indgriben skulle indebære."
-  },
-  {
-   "titel": "TSMC er næsten fuldt udnyttet, da AI-datacentre øger efterspørgslen",
-   "quelle": "Wccftech",
-   "link": "https://wccftech.com/tsmc-2nm-3nm-5nm-nodes-hit-97-percent-utilization-ai-demand/",
-   "datum": "2026-12-24T03:56:00+00:00",
-   "thema": "Datacentre",
-   "text": "Ifølge estimater er TSMCs samlede kapacitetsudnyttelse steget til 97 procent, drevet af efterspørgsel fra AI-datacentre. DigiTimes skriver, at det efterlader næsten ingen plads til sene ordrer. Store AI- og mobilkunder har booket 2nm- og 3nm-linjerne frem til 2027, og TSMC hæver priserne. Branchemeldinger peger på, at prisen på avancerede noder stiger med 5 til 10 procent i 2027."
-  },
-  {
-   "titel": "MediaMarkt ejer vil redde kriseramte Dreame",
-   "quelle": "recordere",
-   "link": "https://www.recordere.dk/2026/12/mediamarkt-ejer-vil-redde-kriseramte-dreame/",
-   "datum": "2026-12-24T02:21:00+00:00",
-   "thema": "Pleje og hjem",
-   "text": "Den kinesiske robotproducent Dreame er havnet i økonomiske problemer. Ifølge The Paper har e-handelsgiganten JD.com besluttet at investere i virksomheden for at hjælpe den gennem krisen. JD.com overtog i november kontrollen med Ceconomy, der ejer MediaMarkt og Saturn. Leverancerne faldt fra 1,67 millioner til 973.000 robotstøvsugere fra andet til tredje kvartal, et fald på 41,8 procent."
   }
  ]
 }
