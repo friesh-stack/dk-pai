@@ -1,6 +1,37 @@
 {
- "aktualisiert": "2027-01-01T13:58:07.674071+00:00",
+ "aktualisiert": "2027-01-02T12:39:26.612677+00:00",
  "meldungen": [
+  {
+   "titel": "Tesla viser video af humanoid robot Optimus Gen 3 med autonome opgaver",
+   "quelle": "Analytics Insight",
+   "link": "https://www.analyticsinsight.net/news/tesla-optimus-gen-3-shows-autonomous-robot-capabilities",
+   "datum": "2027-01-02T04:10:00+00:00",
+   "thema": "Robotter",
+   "text": "Tesla har offentliggjort en video med den humanoide robot Optimus Gen 3. Videoen viser to robotter, der spiller fodbold én mod én, bærer en sofa og samler genstande op fra hylder. Tesla oplyser, at handlingerne er autonome og styres af robotternes egne kameraer og AI. Virksomheden har ikke offentliggjort uafhængige testresultater, endelig pris eller en bekræftet udgivelsesdato."
+  },
+  {
+   "titel": "Datacentre skifter til 800 volt jævnstrøm for at håndtere AI-servere",
+   "quelle": "The Register",
+   "link": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741",
+   "datum": "2027-01-02T02:15:00+00:00",
+   "thema": "Datacentre",
+   "text": "Datacentre planlægger overgang til 800 volt jævnstrøm, fordi AI-servere kræver stadig mere strøm. Nvidia fremfører den påstand, at ordningen forenkler fordelingen og kræver færre omformningstrin. Blackwell-grafikprocessorer kan bruge op til 1.200 watt hver, mens traditionelle racks typisk ligger på 10 kW. Steve Carlini fra Schneider Electric peger på strømforsyningen som hovedudfordringen. Infineon mener, at racks kan nå 600 kW."
+  },
+  {
+   "titel": "Vi cruiser direkte mod afgrunden, mens vi laver sjove billeder af os selv",
+   "quelle": "Berlingske",
+   "link": "https://www.berlingske.dk/synspunkter/vi-cruiser-direkte-mod-afgrunden-mens-vi-laver-sjove-billeder-af-os-selv",
+   "datum": "2027-01-01T16:00:00+00:00",
+   "thema": "Selvkørende"
+  },
+  {
+   "titel": "Hård lobbykamp mod AI-regulering i amerikanske delstater",
+   "quelle": "The Guardian",
+   "link": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+   "datum": "2027-01-01T07:02:00+00:00",
+   "thema": "Datacentre",
+   "text": "Lobbyarbejdet om AI-regulering i USA intensiveres, mens delstaterne fremsætter flere lovforslag. I Californien finansierede branchegruppen Chamber of Progress reklametavler, der modsatte sig SB 7, en lov om oplysningspligt ved AI i ansættelser. Gruppen argumenterede i annoncerne, at loven ville skade små virksomheder. Guvernør Gavin Newsom nedlagde veto, og i september 2026 underskrev han en smallere version, SB 947."
+  },
   {
    "titel": "Ejer af Tesla Cybercab uden rat fortæller om kørselsbegrænsninger",
    "quelle": "Les Numériques",
@@ -10,19 +41,18 @@
    "text": "Marques Brownlee, en amerikansk techvideoproducent, har fået en Tesla Cybercab uden rat til knap 30.000 dollar. Han fortæller, at bilen ikke kører på motorveje, over 80 km/h eller i kraftig regn og under -2 °C. Ifølge ham har bilen fejl og er ikke klar til offentligheden. Bilen kræver et abonnement på 299 dollar om måneden."
   },
   {
+   "titel": "AI kan gøre det sværere at skelne mellem historiske fakta og fiktion",
+   "quelle": "Kristeligt Dagblad",
+   "link": "https://www.kristeligt-dagblad.dk/danmark/ai-kan-goere-det-svaerere-skelne-mellem-historiske-fakta-og-fiktion",
+   "datum": "2027-01-01T04:01:00+00:00",
+   "thema": "Danmark"
+  },
+  {
    "titel": "Kronik: 30 år med ældreråd - fra græsrod til robotter og kampen for nærdemokratiet",
    "quelle": "Nordjyske",
    "link": "https://nordjyske.dk/nyheder/nordjylland/kronik-30-aar-med-aeldreraad-fra-graesrod-til-robotter-og-kampen-for-naerdemokratiet/6291823",
    "datum": "2027-01-01T03:30:00+00:00",
    "thema": "Robotter"
-  },
-  {
-   "titel": "Journalist tester Teslas Cybercab i Dallas",
-   "quelle": "Insider",
-   "link": "https://www.businessinsider.com/tesla-cybercab-dallas-experience-2027-1",
-   "datum": "2027-01-01T02:00:00+00:00",
-   "thema": "Selvkørende",
-   "text": "En journalist testede Teslas Cybercab i Dallas og fandt turen jævn. Bilen bremsede hårdt, da et egern løb ud på vejen, men dyret kom over. Turen kostede 7,24 dollar. Bilen kører ikke på motorveje, og ifølge nogle anmeldere er hastigheden begrænset til 50 miles i timen. Den kører i afgrænsede områder, og børn under 13 år må ikke med."
   },
   {
    "titel": "Elon Musks nedtur på Wall Street: Næstværste nogensinde",
@@ -93,6 +123,14 @@
    "thema": "Selvkørende"
   },
   {
+   "titel": "Microsofts AI-chef er 'dybt rystet' og kommer med spådomme for AI for næste år",
+   "quelle": "DR",
+   "link": "https://www.dr.dk/nyheder/viden/teknologi/microsofts-ai-chef-er-dybt-rystet-og-kommer-med-spaadomme-ai-naeste-aar",
+   "datum": "2026-12-30T11:32:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Microsofts AI-chef Mustafa Suleyman skriver på X, at AI vil overgå menneskelig intelligens i 2027. Han beskriver teknologien som en fremmed intelligens, der kan blive et problem, og opfordrer USA og Kina til at samarbejde om retningslinjer. Han forudser over 100.000 AI-robotter i fabrikker og lagre næste år. Techjournalist Nikolaj Sonne kommenterer og peger på elregningen som en begrænsning."
+  },
+  {
    "titel": "Selvkørende biler er kommet til Danmark – nu skal de testes",
    "quelle": "mobilsiden",
    "link": "https://mobilsiden.dk/nyheder/opkoblede-biler/elbilteknologier/selvkoerende-biler-er-kommet-til-danmark-nu-skal-de-testes/",
@@ -136,14 +174,6 @@
    "thema": "Selvkørende"
   },
   {
-   "titel": "Computerprogrammer udfører en række rutineprægede administrative opgaver",
-   "quelle": "Bornholm.nu",
-   "link": "https://bornholm.nu/nyheder/kommunale-robotter-udbetaler-loentilskud/145197",
-   "datum": "2026-12-29T17:27:00+00:00",
-   "thema": "Robotter",
-   "text": "En del af arbejdet med at beregne og udbetale fleksløntilskud og løntilskud til virksomheder på Bornholm er overtaget af robotter. Ifølge en orientering fra den kommunale administration til Social- og Beskæftigelsesudvalget er der tale om rutineprægede administrative opgaver. Nyheden er bragt af avisen Bornholm.nu."
-  },
-  {
    "titel": "Over 22 000 humanoide roboter er produsert, men deres økonomiske effektivitet er fortsatt et debattemne.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNV9XNXlraVNLZ0c3cUktMEdGa1pyM1lFczVHb1k3RndPY1pTNzl2RjZWZkVZYW84UWxqOTJnM05FRU5LUkxfc0tkQVVveFlyejkySmptanZGYUJSV3JXNVVRXzhuaWJscF9TbWF4Nkd1c20yMXMyVm0zajhGbmw5TFpxMEIzMUVqb3BNMVlXWmZ5RWgzVTN6a1A5VlNoR1hT?oc=5",
@@ -170,13 +200,6 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wT2RqV1VqbTdTUmhrYWRfS3BudmlKUldsT2dZY2g5M25FTEdnaGVuMnItbnR4eVdyMHVtbjF5M2RFQXdfRDNBUkNmWUxpdWdMeHF4VXg1dHJVSEJXdXVNbFc4NWcwODN1MEhqeTBCLWpaUDY5UkE?oc=5",
    "datum": "2026-12-29T08:00:00+00:00",
    "thema": "Selvkørende"
-  },
-  {
-   "titel": "Ekspert med dyster USA–melding: 'Får enorme konsekvenser for os alle'",
-   "quelle": "B.T.",
-   "link": "https://www.msn.com/da-dk/nyheder/other/ekspert-med-dyster-usa-melding-fÃ¥r-enorme-konsekvenser-for-os-alle/ar-AA2ky2BR",
-   "datum": "2026-12-29T07:04:15+00:00",
-   "thema": "Robotter"
   },
   {
    "titel": "Musk, Zuckerberg, Altman og Amodei skal vidne for amerikansk kongres om AI",
@@ -260,6 +283,22 @@
    "datum": "2026-12-28T03:35:00+00:00",
    "thema": "Handel",
    "text": "Kinas udkast til lov om kunstig intelligens fik sin første behandling i den stående komité i den 14. nationale folkekongres 28. december 2026. Lovforslaget har 81 artikler og skal kombinere støtte til udvikling med tilsyn gennem hele livscyklussen. Udkastet omfatter juridisk ansvar for manglende overholdelse af sikkerhedsforpliktelser. Det er endnu ikke vedtaget, og den fulde tekst er ikke offentliggjort."
+  },
+  {
+   "titel": "Kinas udkast til KI-lov foreslår tilsyn gennem hele livscyklussen og sikkerhedsansvar",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/no/chinas-draft-ai-law-proposes-lifecycle-oversight-and-safety-liability/",
+   "datum": "2026-12-28T03:35:00+00:00",
+   "thema": "Handel",
+   "text": "Kinas udkast til lov om kunstig intelligens fik første behandling i Den stående komité i den 14. nationale folkekongres 28. december 2026. Lovforslaget har 81 artikler og skal kombinere støtte til udvikling med sikkerhedstilsyn gennem hele livscyklussen. Det omfatter ansvar ved manglende opfyldelse af sikkerhedsforpligtelser. Loven er endnu ikke vedtaget, og hele teksten er ikke offentliggjort."
+  },
+  {
+   "titel": "Tesla klar med 2027-nyheder: Cybercab og stor Model Y",
+   "quelle": "meremobil",
+   "link": "https://meremobil.dk/2026/12/tesla-klar-med-2027-nyheder-cybercab-og-stor-model-y/",
+   "datum": "2026-12-28T03:15:00+00:00",
+   "thema": "Danmark",
+   "text": "Ifølge Tesla foretages flere ændringer i sit amerikanske modelprogram i 2027. Cybertruck produceres kun til udgangen af sommeren 2027, hvorefter fabrikken i Texas skal give plads til den selvkørende Cybercab. Bilen koster 29.990 dollars og har hverken rat eller pedaler. Den kan kun leveres i udvalgte byer i Florida og Texas. Model Y L lanceres i USA til 63.990 dollars."
   },
   {
    "titel": "Tapos robotstøvsugere har et alvorligt hul, og noterne tier om det",
@@ -375,29 +414,6 @@
    "datum": "2026-12-26T13:39:00+00:00",
    "thema": "Handel",
    "text": "Kinas myndigheder lover at beskytte landets interesser efter, at den amerikanske kongres har vedtaget strengere eksportkontrol med databrikker. Handelsministeriet advarer om kaos i forsyningskæder og siger, at USA må bære ansvaret. Teknologianalytiker Dan Ives anslår, at 15 til 20 procent af Nvidias brikkesalg kan blive berørt i værste fald. Også hollandske ASML kan blive ramt."
-  },
-  {
-   "titel": "Analyse vurderer AI-datacentre i rummet, og SpaceX har fået godkendelse",
-   "quelle": "Yahoo Finance",
-   "link": "https://finance.yahoo.com/technology/ai/articles/data-centers-space-could-worth-150000077.html",
-   "datum": "2026-12-26T07:00:00+00:00",
-   "thema": "Datacentre",
-   "text": "Boston Consulting Group vurderer i sin mest sandsynlige model, at rumbaserede datacentre i 2040 kan få 10 til 15 procent af markedet for AI-datacentre, svarende til 240 til 320 milliarder dollars årligt. SpaceX har fået betinget godkendelse fra FCC til op til en million satellitter. Hver satellit kræver computere, strøm og kommunikation."
-  },
-  {
-   "titel": "Hva skal den første AI-roboten «kvinnelige politibetjenten» i Ninh Binh gjøre?",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOTNDNGE0a1lJN0h5ald0SVhZTFNCX1pKTVpJaFVZTi15TlpXdHJQTzBzUWRGT09USWpueDNJbkphbmVvSkdnQS1PNmFEdW9wc2x6d0ZlRERsUzdXZUFkVEtleHU3Ml9vWDNvb2NXX2FrMVpSUzBLMlFKdm1vTl9ValI3SzdPZEpGWEVqWWJiVk1RV2tMVzU2cg?oc=5",
-   "datum": "2026-12-26T02:16:11+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Japan fjerner krav om rat i førerløse køretøjer fra 27. december",
-   "quelle": "shattered.io",
-   "link": "https://shattered.io/japan-drops-steering-wheel-rule-dec-27-cybercab-not-approved-6-kmh-dec-26/",
-   "datum": "2026-12-26T02:15:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Japans transportministerium MLIT har offentliggjort ændringer i sikkerhedsstandarderne, der gælder fra 27. december 2026. Kvalificerede førerløse køretøjer behøver ikke rat, pedaler eller bakspejle. Køretøjet skal kunne flyttes i hånden med højst 6 km/t. Ændringen godkender ikke Teslas Cybercab i Japan. Ifølge Teslarati har Japan ikke godkendt køretøjet, og Tesla har ikke oplyst en lanceringsplan for landet."
   }
  ]
 }
